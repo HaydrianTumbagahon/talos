@@ -1,16 +1,16 @@
-# React + Vite
+# Talos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Talos is a fictional technology blogging website and editorial studio, built as a portfolio demo.
+Its journal covers six desks: AI, WEB, APPS, JOBS, AUDIO, and GAMING.
 
-Currently, two official plugins are available:
+## Build
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The site is built with React, Vite, React Router, Tailwind CSS v4, GSAP, and Lenis. Article
+pages render sanitized Markdown. Editorial data is delivered as static JSON rather than fetched
+from third-party APIs in the browser.
 
-## React Compiler
+The feed pipeline gathers public technology stories and job listings, normalizes them into
+committed data files, and refreshes them on a schedule. The site includes a journal index,
+article pages, six topic desks, a jobs sample, and studio information.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Talos is fictional. Made by HADES.DEV. Inspired by the "Nostalgia" poster by Echo.
