@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:11:35.616Z",
+  "generatedAt": "2026-12-16T05:58:57.142Z",
   "sources": [
     {
       "name": "Dev.to (ai)",
@@ -23,8 +23,8 @@
     },
     {
       "name": "Dev.to (programming)",
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Dev.to (javascript)",
@@ -33,11 +33,6 @@
     },
     {
       "name": "Dev.to (react)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (artificial intelligence)",
       "ok": true,
       "count": 30
     },
@@ -52,7 +47,7 @@
       "count": 30
     },
     {
-      "name": "Hacker News (developer tools)",
+      "name": "Hacker News (artificial intelligence)",
       "ok": true,
       "count": 30
     },
@@ -67,14 +62,14 @@
       "count": 30
     },
     {
-      "name": "Hacker News (browser)",
+      "name": "Hacker News (developer tools)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Eurogamer",
+      "name": "Hacker News (browser)",
       "ok": true,
-      "count": 40
+      "count": 30
     },
     {
       "name": "What Hi-Fi",
@@ -85,6 +80,11 @@
       "name": "Headfonics",
       "ok": false,
       "count": 0
+    },
+    {
+      "name": "Eurogamer",
+      "ok": true,
+      "count": 40
     },
     {
       "name": "Engadget Audio",
@@ -104,7 +104,7 @@
     {
       "name": "Remotive",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "name": "Arbeitnow",
