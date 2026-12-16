@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T05:58:57.142Z",
+  "generatedAt": "2026-12-16T17:18:50.150Z",
   "sources": [
     {
-      "name": "Dev.to (ai)",
+      "name": "Dev.to (mobile)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (mobile)",
+      "name": "Dev.to (ai)",
       "ok": true,
       "count": 30
     },
@@ -22,12 +22,12 @@
       "count": 30
     },
     {
-      "name": "Dev.to (programming)",
+      "name": "Dev.to (javascript)",
       "ok": false,
       "count": 0
     },
     {
-      "name": "Dev.to (javascript)",
+      "name": "Dev.to (programming)",
       "ok": true,
       "count": 30
     },
@@ -37,27 +37,12 @@
       "count": 30
     },
     {
-      "name": "Hacker News (mobile development)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (web development)",
-      "ok": true,
-      "count": 30
-    },
-    {
       "name": "Hacker News (artificial intelligence)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Hacker News (javascript)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (machine learning)",
+      "name": "Hacker News (mobile development)",
       "ok": true,
       "count": 30
     },
@@ -67,9 +52,29 @@
       "count": 30
     },
     {
+      "name": "Hacker News (web development)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (machine learning)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (javascript)",
+      "ok": true,
+      "count": 30
+    },
+    {
       "name": "Hacker News (browser)",
       "ok": true,
       "count": 30
+    },
+    {
+      "name": "Eurogamer",
+      "ok": true,
+      "count": 40
     },
     {
       "name": "What Hi-Fi",
@@ -82,19 +87,14 @@
       "count": 0
     },
     {
-      "name": "Eurogamer",
+      "name": "Ars Technica Gaming",
       "ok": true,
-      "count": 40
+      "count": 20
     },
     {
       "name": "Engadget Audio",
       "ok": false,
       "count": 0
-    },
-    {
-      "name": "Ars Technica Gaming",
-      "ok": true,
-      "count": 20
     },
     {
       "name": "Rock Paper Shotgun",
@@ -104,7 +104,7 @@
     {
       "name": "Remotive",
       "ok": true,
-      "count": 11
+      "count": 12
     },
     {
       "name": "Arbeitnow",
