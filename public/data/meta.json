@@ -1,18 +1,13 @@
 {
-  "generatedAt": "2026-12-17T13:13:43.048Z",
+  "generatedAt": "2026-12-17T22:09:19.161Z",
   "sources": [
-    {
-      "name": "Dev.to (ai)",
-      "ok": true,
-      "count": 30
-    },
     {
       "name": "Dev.to (mobile)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (webdev)",
+      "name": "Dev.to (ai)",
       "ok": true,
       "count": 30
     },
@@ -22,9 +17,9 @@
       "count": 30
     },
     {
-      "name": "Dev.to (javascript)",
-      "ok": false,
-      "count": 0
+      "name": "Dev.to (webdev)",
+      "ok": true,
+      "count": 30
     },
     {
       "name": "Dev.to (programming)",
@@ -32,9 +27,14 @@
       "count": 30
     },
     {
-      "name": "Dev.to (react)",
+      "name": "Dev.to (javascript)",
       "ok": false,
       "count": 0
+    },
+    {
+      "name": "Dev.to (react)",
+      "ok": true,
+      "count": 30
     },
     {
       "name": "Hacker News (web development)",
@@ -52,12 +52,12 @@
       "count": 30
     },
     {
-      "name": "Hacker News (javascript)",
+      "name": "Hacker News (developer tools)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Hacker News (developer tools)",
+      "name": "Hacker News (javascript)",
       "ok": true,
       "count": 30
     },
@@ -82,14 +82,14 @@
       "count": 0
     },
     {
-      "name": "Eurogamer",
-      "ok": true,
-      "count": 40
-    },
-    {
       "name": "Engadget Audio",
       "ok": false,
       "count": 0
+    },
+    {
+      "name": "Eurogamer",
+      "ok": true,
+      "count": 40
     },
     {
       "name": "Ars Technica Gaming",
