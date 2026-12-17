@@ -1,18 +1,13 @@
 {
-  "generatedAt": "2026-12-16T17:18:50.150Z",
+  "generatedAt": "2026-12-17T00:10:12.010Z",
   "sources": [
-    {
-      "name": "Dev.to (mobile)",
-      "ok": true,
-      "count": 30
-    },
     {
       "name": "Dev.to (ai)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (webdev)",
+      "name": "Dev.to (mobile)",
       "ok": true,
       "count": 30
     },
@@ -22,9 +17,9 @@
       "count": 30
     },
     {
-      "name": "Dev.to (javascript)",
-      "ok": false,
-      "count": 0
+      "name": "Dev.to (webdev)",
+      "ok": true,
+      "count": 30
     },
     {
       "name": "Dev.to (programming)",
@@ -32,7 +27,17 @@
       "count": 30
     },
     {
+      "name": "Dev.to (javascript)",
+      "ok": true,
+      "count": 30
+    },
+    {
       "name": "Dev.to (react)",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Hacker News (web development)",
       "ok": true,
       "count": 30
     },
@@ -47,22 +52,17 @@
       "count": 30
     },
     {
-      "name": "Hacker News (developer tools)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (web development)",
-      "ok": true,
-      "count": 30
-    },
-    {
       "name": "Hacker News (machine learning)",
       "ok": true,
       "count": 30
     },
     {
       "name": "Hacker News (javascript)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (developer tools)",
       "ok": true,
       "count": 30
     },
@@ -82,14 +82,14 @@
       "count": 40
     },
     {
-      "name": "Headfonics",
-      "ok": false,
-      "count": 0
-    },
-    {
       "name": "Ars Technica Gaming",
       "ok": true,
       "count": 20
+    },
+    {
+      "name": "Headfonics",
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Engadget Audio",
