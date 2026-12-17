@@ -1,5 +1,363 @@
 [
   {
+    "id": "devto-5289909",
+    "source": "DEV.TO",
+    "sourceId": "5289909",
+    "desk": "apps",
+    "title": "What a Mobile App Development Company Should Hand Over at Launch: A Developer's Checklist",
+    "excerpt": "Most app projects end with a demo, a TestFlight link and an invoice. Then, six months later, the...",
+    "url": "https://dev.to/dzimark/what-a-mobile-app-development-company-should-hand-over-at-launch-a-developers-checklist-3d9j",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi5kwm53v9i88obrpvgvu.png",
+    "author": "Sushil Barwal",
+    "publishedAt": "2026-12-17T05:53:09Z",
+    "tags": [
+      "mobile",
+      "flutter",
+      "reactnative",
+      "devops"
+    ],
+    "readingMinutes": 5,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5289790",
+    "source": "DEV.TO",
+    "sourceId": "5289790",
+    "desk": "apps",
+    "title": "Eighty browser games, sixty levels, no backend: the four bugs that only showed up on phones",
+    "excerpt": "We shipped a browser arcade: eighty-plus small games, a sixty-level ladder, no accounts, no server,...",
+    "url": "https://dev.to/bestpickjournal/eighty-browser-games-sixty-levels-no-backend-the-four-bugs-that-only-showed-up-on-phones-4j7j",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fibir660nn0szcli86vkt.png",
+    "author": "BestPick Journal",
+    "publishedAt": "2026-12-17T05:40:04Z",
+    "tags": [
+      "javascript",
+      "webdev",
+      "mobile"
+    ],
+    "readingMinutes": 7,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5289593",
+    "source": "DEV.TO",
+    "sourceId": "5289593",
+    "desk": "apps",
+    "title": "Meta Muse in India: How to Start on WhatsApp or iPhone, Price and Limits",
+    "excerpt": "Meta launched its Muse personal AI agent in India on December 15, 2026, for adults on iOS and WhatsApp. See availability, reported prices, how to start and what to limit.",
+    "url": "https://www.epifive.com/blog/meta-muse-india-launch-whatsapp-ios-price-set-up",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.epifive.com%2Fblog%2Fmeta-muse-india-launch-whatsapp-ios-price-set-up%2Fopengraph-image",
+    "author": "epifive",
+    "publishedAt": "2026-12-17T05:14:51Z",
+    "tags": [
+      "ai",
+      "ios",
+      "mobile",
+      "tutorial"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5289581",
+    "source": "DEV.TO",
+    "sourceId": "5289581",
+    "desk": "apps",
+    "title": "Dramabox Clone: How to build app like Dramabox?",
+    "excerpt": "Short-drama apps took roughly $750 million in in-app revenue in the first quarter of 2026 alone,...",
+    "url": "https://dev.to/iampandey/dramabox-clone-how-to-build-app-like-dramabox-39m",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9vao66p9yxvip2ccs7ze.jpg",
+    "author": "Ashish Pandey",
+    "publishedAt": "2026-12-17T05:12:50Z",
+    "tags": [
+      "mobile",
+      "webdev",
+      "startup",
+      "typescript"
+    ],
+    "readingMinutes": 17,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5289499",
+    "source": "DEV.TO",
+    "sourceId": "5289499",
+    "desk": "apps",
+    "title": "Why does your Galaxy's DeX stop connecting to your monitor after a firmware update, and how do you fix it?",
+    "excerpt": "You plug your Galaxy into the monitor, the DeX logo flashes for a second, and then nothing. Or the...",
+    "url": "https://dev.to/samfware/why-does-your-galaxys-dex-stop-connecting-to-your-monitor-after-a-firmware-update-and-how-do-you-hgc",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmw4tt7jfxgcwsgt4kt3r.png",
+    "author": "SamFware",
+    "publishedAt": "2026-12-17T04:59:14Z",
+    "tags": [
+      "samsung",
+      "android",
+      "firmware",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5289388",
+    "source": "DEV.TO",
+    "sourceId": "5289388",
+    "desk": "apps",
+    "title": "Your release may not support 16 KB page sizes: the order I would check things in",
+    "excerpt": "Play Console says your release may not support 16 KB page sizes. A triage order: dependencies, NDK flags, AGP packaging, PAGE_SIZE and emulator tests.",
+    "url": "https://dev.to/byteorbit/your-release-may-not-support-16-kb-page-sizes-the-order-i-would-check-things-in-knf",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbwfos58afrforbgqmtxa.png",
+    "author": "ByteOrbit",
+    "publishedAt": "2026-12-17T04:37:23Z",
+    "tags": [
+      "android",
+      "ndk",
+      "googleplay",
+      "mobile"
+    ],
+    "readingMinutes": 7,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5289382",
+    "source": "DEV.TO",
+    "sourceId": "5289382",
+    "desk": "apps",
+    "title": "Stop keeping auth tokens in AsyncStorage: use SecureStore in Expo",
+    "excerpt": "If your Expo app keeps someone signed in, it's storing a token somewhere. A lot of apps reach for...",
+    "url": "https://dev.to/rapidnative-ai/stop-keeping-auth-tokens-in-asyncstorage-use-securestore-in-expo-4of1",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyj49b78wpxiohldjqgzm.png",
+    "author": "Famitha M A",
+    "publishedAt": "2026-12-17T04:36:27Z",
+    "tags": [
+      "reactnative",
+      "expo",
+      "security",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5289221",
+    "source": "DEV.TO",
+    "sourceId": "5289221",
+    "desk": "apps",
+    "title": "App Replacement: Apple's new way to move users to a new app (iOS 27.2)",
+    "excerpt": "If you've ever shipped a v2 as a brand new app, you know the tax: a new store listing, zero reviews,...",
+    "url": "https://dev.to/famitha_ma_b9c13ab1d324e/app-replacement-apples-new-way-to-move-users-to-a-new-app-ios-272-5g4g",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F240f3kootrt710jnasjc.png",
+    "author": "Famitha M A",
+    "publishedAt": "2026-12-17T04:12:30Z",
+    "tags": [
+      "ios",
+      "swift",
+      "mobile",
+      "appstore"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5289154",
+    "source": "DEV.TO",
+    "sourceId": "5289154",
+    "desk": "apps",
+    "title": "I asked an AI app builder for a habit tracker for iPhone and Android. Here's what I got",
+    "excerpt": "I make Vibely, an AI app builder, so read this with that in mind. I wanted to see what it does with a...",
+    "url": "https://dev.to/krishna_benna_34f6172e0a3/i-asked-an-ai-app-builder-for-a-habit-tracker-for-iphone-and-android-heres-what-i-got-3031",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fepnyius7hfhls5qvvavw.png",
+    "author": "Krishna Benna",
+    "publishedAt": "2026-12-17T04:02:22Z",
+    "tags": [
+      "ai",
+      "mobile",
+      "reactnative",
+      "webdev"
+    ],
+    "readingMinutes": 4,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5289156",
+    "source": "DEV.TO",
+    "sourceId": "5289156",
+    "desk": "apps",
+    "title": "How would you test an Android status indicator around a camera cutout?",
+    "excerpt": "A black pill can overlap a front camera cutout on purpose. A tiny progress icon inside that pill is a...",
+    "url": "https://dev.to/taku_os/how-would-you-test-an-android-status-indicator-around-a-camera-cutout-56b6",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs1ov7huos3jyv4f9z2iq.png",
+    "author": "Emily Li",
+    "publishedAt": "2026-12-17T04:01:49Z",
+    "tags": [
+      "android",
+      "mobile",
+      "testing"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5182170",
+    "source": "DEV.TO",
+    "sourceId": "5182170",
+    "desk": "apps",
+    "title": "Low-Poly Game Props from Concept Art: Face Budgets, Remeshing and Skin Variants with Meshy",
+    "excerpt": "Layer AI is an agentic workspace where game studios produce images, video, audio, and 3D on one...",
+    "url": "https://www.meshy.ai/blog/layer-ai-meshy-game-ready-3d-models",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fcdn.meshy.ai%2Flanding-assets%2Fblog%2Flayer-ai-meshy-game-ready-3d-models%2Flayer-ai-meshy-game-ready-3d-models-cover.webp",
+    "author": "Jingya",
+    "publishedAt": "2026-12-17T03:48:15Z",
+    "tags": [
+      "gamedev",
+      "3d",
+      "lowpoly",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5288592",
+    "source": "DEV.TO",
+    "sourceId": "5288592",
+    "desk": "apps",
+    "title": "What an offline queue does when the server answers late",
+    "excerpt": "An offline queue looks finished the day it sends a request twice and gets one record. The bugs that...",
+    "url": "https://dev.to/stephencolor/what-an-offline-queue-does-when-the-server-answers-late-25jd",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd6mmo34vlmoiajmqj2ir.png",
+    "author": "Stephen Color",
+    "publishedAt": "2026-12-17T02:25:22Z",
+    "tags": [
+      "flutter",
+      "dart",
+      "architecture",
+      "mobile"
+    ],
+    "readingMinutes": 13,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5288535",
+    "source": "DEV.TO",
+    "sourceId": "5288535",
+    "desk": "apps",
+    "title": "How We Removed Black Sidebars on Mobile HTML5 Canvas Games Without Breaking Aiming",
+    "excerpt": "When you ship an HTML5 Canvas game across standalone mobile browsers, portrait phones, and 16:9 web...",
+    "url": "https://harb.fun/guides/devlog-responsive-390x844-html5-canvas-controls",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy8let01sg7etrirw98nb.png",
+    "author": "Autorun",
+    "publishedAt": "2026-12-17T02:19:20Z",
+    "tags": [
+      "css",
+      "gamedev",
+      "html",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5288444",
+    "source": "DEV.TO",
+    "sourceId": "5288444",
+    "desk": "apps",
+    "title": "A card's position is a string: fractional ranks on a Flutter kanban",
+    "excerpt": "Every kanban view starts with an order integer on the card. It works until the first person drops a...",
+    "url": "https://dev.to/stephencolor/a-cards-position-is-a-string-fractional-ranks-on-a-flutter-kanban-1g12",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb4nbk4z4x8kkw9bfy90a.png",
+    "author": "Stephen Color",
+    "publishedAt": "2026-12-17T02:01:38Z",
+    "tags": [
+      "flutter",
+      "dart",
+      "architecture",
+      "mobile"
+    ],
+    "readingMinutes": 11,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5288272",
+    "source": "DEV.TO",
+    "sourceId": "5288272",
+    "desk": "apps",
+    "title": "When OnPointerUp never comes: fixing a virtual joystick that got stuck in Unity",
+    "excerpt": "Players of our mobile action RPG started sending the same report a few days after an update: the move...",
+    "url": "https://dev.to/ancoachstudio/when-onpointerup-never-comes-fixing-a-virtual-joystick-that-got-stuck-in-unity-58lm",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fumksr1fm8kxl5nrmyozu.png",
+    "author": "AncoachStudio",
+    "publishedAt": "2026-12-17T01:26:33Z",
+    "tags": [
+      "unity3d",
+      "gamedev",
+      "csharp",
+      "mobile"
+    ],
+    "readingMinutes": 6,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5288171",
+    "source": "DEV.TO",
+    "sourceId": "5288171",
+    "desk": "apps",
+    "title": "When a swipe means three things in a Flutter gallery",
+    "excerpt": "A horizontal drag in a gallery can mean “next photo”, “pan this zoomed image” or “seek through a...",
+    "url": "https://dev.to/bighelpers/when-a-swipe-means-three-things-in-a-flutter-gallery-411k",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1vqnggsd96x260o8r72t.png",
+    "author": "Shrawan Pathak",
+    "publishedAt": "2026-12-17T01:02:39Z",
+    "tags": [
+      "flutter",
+      "mobile",
+      "ui",
+      "ux"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5288078",
+    "source": "DEV.TO",
+    "sourceId": "5288078",
+    "desk": "apps",
+    "title": "Fixing WebGL Black Screens & Mobile Edge-Swipe Bugs in Browser Puzzle Games",
+    "excerpt": "When we built our native WebGL & HTML5 Canvas adaptation of Block Puzzle Torture...",
+    "url": "https://dev.to/oker_j_6e75e2f13f4a93228e/fixing-webgl-black-screens-mobile-edge-swipe-bugs-in-browser-puzzle-games-55dn",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftllnfur0v44yudd2fw44.png",
+    "author": "oker J",
+    "publishedAt": "2026-12-17T00:39:13Z",
+    "tags": [
+      "gamedev",
+      "javascript",
+      "mobile",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5287884",
+    "source": "DEV.TO",
+    "sourceId": "5287884",
+    "desk": "apps",
+    "title": "Google Play 12-Tester Closed Testing Rejection Fix: The 2026 Production Access Blueprint",
+    "excerpt": "Stuck on Google Play closed testing or production access denial? Follow this 14-day 12-tester engagement, build iteration, and Flutter release blueprint.",
+    "url": "https://codior.com/resources/blog/google-play-12-testers-closed-testing-rejection-fix",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodior.com%2Fblog-media%2Fgoogle-play-12-testers-closed-testing-rejection-fix-86c29949.jpg",
+    "author": "Riazul Islam",
+    "publishedAt": "2026-12-17T00:00:03Z",
+    "tags": [
+      "android",
+      "flutter",
+      "googleplay",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
     "id": "devto-5287793",
     "source": "DEV.TO",
     "sourceId": "5287793",
@@ -316,6 +674,26 @@
     "hasBody": false
   },
   {
+    "id": "devto-5287209",
+    "source": "DEV.TO",
+    "sourceId": "5287209",
+    "desk": "apps",
+    "title": "What an Android build actually is, when you delete Gradle",
+    "excerpt": "Every Android build you run is six command-line tools in a row. Gradle hides them, which is the point...",
+    "url": "https://dev.to/abdelhamidelbadadi/what-an-android-build-actually-is-when-you-delete-gradle-1agm",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frj5608u8ttuoh8vmuqop.png",
+    "author": "Abdelhamid El Badadi",
+    "publishedAt": "2026-12-16T21:04:06Z",
+    "tags": [
+      "android",
+      "java",
+      "mobile",
+      "showdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
     "id": "devto-5287186",
     "source": "DEV.TO",
     "sourceId": "5287186",
@@ -416,6 +794,64 @@
     "hasBody": false
   },
   {
+    "id": "devto-5286864",
+    "source": "DEV.TO",
+    "sourceId": "5286864",
+    "desk": "apps",
+    "title": "Your qibla arrow is off by 10 degrees: Android magnetometer accuracy, declination, and the phones with no compass",
+    "excerpt": "Two phones, same city, same app, two different qibla arrows — ten degrees apart. The maths is...",
+    "url": "https://dev.to/chobonggi3/your-qibla-arrow-is-off-by-10-degrees-android-magnetometer-accuracy-declination-and-the-phones-43pf",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F87121ux2u0abgpjc3mkh.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-16T19:56:41Z",
+    "tags": [
+      "android",
+      "kotlin",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5286859",
+    "source": "DEV.TO",
+    "sourceId": "5286859",
+    "desk": "apps",
+    "title": "Prayer times without the location permission: solar geometry, a 1,440-minute scan, and where the model breaks",
+    "excerpt": "Calm, simple, no account. That is the whole pitch of my Android prayer-times app, and it has one...",
+    "url": "https://dev.to/chobonggi3/prayer-times-without-the-location-permission-solar-geometry-a-1440-minute-scan-and-where-the-2h5c",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftno2ge6m4emge3951gdv.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-16T19:55:53Z",
+    "tags": [
+      "android",
+      "kotlin",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5286762",
+    "source": "DEV.TO",
+    "sourceId": "5286762",
+    "desk": "apps",
+    "title": "Writing an iOS Game's Privacy Manifest and App Tracking Transparency Flow: A Checklist for UK Developers",
+    "excerpt": "If you ship an iOS game from the UK, privacy work now sits in two places at once: Apple's own rules...",
+    "url": "https://dev.to/juegostudiosofficial/writing-an-ios-games-privacy-manifest-and-app-tracking-transparency-flow-a-checklist-for-uk-4gc8",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqiv5x6lsz7c5vrdjg5jq.png",
+    "author": "Juego Studios",
+    "publishedAt": "2026-12-16T19:44:38Z",
+    "tags": [
+      "ios",
+      "gamedev",
+      "privacy",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
     "id": "devto-5286599",
     "source": "DEV.TO",
     "sourceId": "5286599",
@@ -431,6 +867,46 @@
       "architecture",
       "programming",
       "codereview"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5286286",
+    "source": "DEV.TO",
+    "sourceId": "5286286",
+    "desk": "apps",
+    "title": "What a Repair Bench Teaches You About Phone Charging Faults",
+    "excerpt": "Developers debug with logs, traces, and reproducible test cases. Repair technicians debug with a...",
+    "url": "https://dev.to/camartwelland/what-a-repair-bench-teaches-you-about-phone-charging-faults-3gg",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj1b1mjr2www88fquhpe6.png",
+    "author": "CA Mart",
+    "publishedAt": "2026-12-16T18:47:04Z",
+    "tags": [
+      "hardware",
+      "mobile",
+      "troubleshooting",
+      "repair"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5286121",
+    "source": "DEV.TO",
+    "sourceId": "5286121",
+    "desk": "apps",
+    "title": "Why I Built an Offline 3D Fishing Coach Instead of Another Catch-Log App",
+    "excerpt": "When you search the App Store or Google Play for fishing apps, almost every result solves the same...",
+    "url": "https://dev.to/learntofishapp/why-i-built-an-offline-3d-fishing-coach-instead-of-another-catch-log-app-1bao",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyupyhmr5tzutdm6b8h4i.jpg",
+    "author": "Stjepan | Learn to Fish",
+    "publishedAt": "2026-12-16T18:31:29Z",
+    "tags": [
+      "showdev",
+      "mobile",
+      "indiehackers",
+      "nextjs"
     ],
     "readingMinutes": null,
     "hasBody": false
@@ -492,8 +968,8 @@
       "ai",
       "seo"
     ],
-    "readingMinutes": 2,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5285279",
@@ -692,8 +1168,8 @@
       "swift",
       "mobile"
     ],
-    "readingMinutes": 9,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5284930",
@@ -712,8 +1188,8 @@
       "ios",
       "mobile"
     ],
-    "readingMinutes": 10,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5284926",
@@ -1188,8 +1664,8 @@
       "mobile",
       "architecture"
     ],
-    "readingMinutes": 3,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5284149",
@@ -1248,8 +1724,8 @@
       "mobile",
       "machinelearning"
     ],
-    "readingMinutes": 6,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5283932",
@@ -1287,8 +1763,8 @@
       "mobile",
       "opensource"
     ],
-    "readingMinutes": 4,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5283869",
@@ -1505,481 +1981,6 @@
       "mobile",
       "bluetooth",
       "beginners"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5283508",
-    "source": "DEV.TO",
-    "sourceId": "5283508",
-    "desk": "apps",
-    "title": "Building an iOS Storage Advisor: On-Device Photo and Video Optimization",
-    "excerpt": "Explore how to create an iOS app that optimizes storage by shrinking media files on-device.",
-    "url": "https://dev.to/keeprio/building-an-ios-storage-advisor-on-device-photo-and-video-optimization-2339",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Falk1fquev2btaa4o7r7t.png",
-    "author": "Keepr.io",
-    "publishedAt": "2026-12-16T13:29:30Z",
-    "tags": [
-      "ios",
-      "mobile",
-      "tutorial"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5279865",
-    "source": "DEV.TO",
-    "sourceId": "5279865",
-    "desk": "apps",
-    "title": "In-App Purchase Testing for Mobile Games: A Practical QA Guide",
-    "excerpt": "In-app purchase testing for mobile games means buying, restoring, cancelling and interrupting every...",
-    "url": "https://dev.to/testers_hub/in-app-purchase-testing-for-mobile-games-a-practical-qa-guide-2fbk",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1mzmm3mksvcaxmvbg2g9.png",
-    "author": "Testers HUB",
-    "publishedAt": "2026-12-16T13:29:09Z",
-    "tags": [
-      "gamedev",
-      "testing",
-      "mobile",
-      "unity3d"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5283345",
-    "source": "DEV.TO",
-    "sourceId": "5283345",
-    "desk": "apps",
-    "title": "The Future of Mobile Applications: Trends Businesses Should Watch in 2027",
-    "excerpt": "AI-Powered Experiences, Smarter Automation and Personalised Mobile Solutions Are Shaping the Next...",
-    "url": "https://dev.to/backend_brains/the-future-of-mobile-applications-trends-businesses-should-watch-in-2027-na5",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgtzjk2deiikmq8q840zp.png",
-    "author": "Pooja Parikh",
-    "publishedAt": "2026-12-16T13:15:02Z",
-    "tags": [
-      "mobile",
-      "appsdevelopment",
-      "mobileappdevelopmentcompany"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5283323",
-    "source": "DEV.TO",
-    "sourceId": "5283323",
-    "desk": "apps",
-    "title": "How Live Photos actually work — the paired JPG+MOV and content identifier, and why splitting them kills the motion",
-    "excerpt": "A Live Photo looks like a single asset in Photos. On disk, it is not a single file at all — and...",
-    "url": "https://dev.to/liweitan2046cyber/how-live-photos-actually-work-the-paired-jpgmov-and-content-identifier-and-why-splitting-them-5ch6",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmobzx4plccnx50336b4e.png",
-    "author": "liweitan2046-cyber",
-    "publishedAt": "2026-12-16T13:11:52Z",
-    "tags": [
-      "ios",
-      "mobile",
-      "tutorial"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5241267",
-    "source": "DEV.TO",
-    "sourceId": "5241267",
-    "desk": "apps",
-    "title": "I can ship a fix to my Flutter app without a store review. That is the risky part.",
-    "excerpt": "Code push lets me fix my Flutter app in minutes. Here is what Apple, Google and Shorebird allow, and the rules I keep for myself.",
-    "url": "https://dev.to/saifuddin/i-can-ship-a-fix-to-my-flutter-app-without-a-store-review-that-is-the-risky-part-1oai",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FSaifuddin2Ahmed%2FSaifuddin2Ahmed%2Fmain%2Fassets%2Farticles%2Fdd_2026-12-16_code_push_discipline.png",
-    "author": "Saifuddin Ahmed",
-    "publishedAt": "2026-12-16T13:00:00Z",
-    "tags": [
-      "flutter",
-      "mobile",
-      "devops",
-      "discuss"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5282915",
-    "source": "DEV.TO",
-    "sourceId": "5282915",
-    "desk": "apps",
-    "title": "📱 Planning to build a mobile app? Wondering how much it really costs? 💰 Explore a developer’s breakdown of development stages, features, tech stacks, and hidden expenses. 🚀 Read more 👇",
-    "excerpt": "Cost of Developing a Mobile Application: A Developer's Breakdown ...",
-    "url": "https://dev.to/elsie-rainee/planning-to-build-a-mobile-app-wondering-how-much-it-really-costs-explore-a-developers-30fd",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq78zitjw1axuk2ge3319.png",
-    "author": "Elsie Rainee",
-    "publishedAt": "2026-12-16T12:19:33Z",
-    "tags": [
-      "mobile",
-      "development",
-      "programming",
-      "discuss"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5282853",
-    "source": "DEV.TO",
-    "sourceId": "5282853",
-    "desk": "apps",
-    "title": "Cost of Developing a Mobile Application: A Developer's Breakdown",
-    "excerpt": "Short answer: Plan for around $20,000 – $40,000 for a basic app, $40,000 – $100,000 for a...",
-    "url": "https://dev.to/wpwebinfotech/cost-of-developing-a-mobile-application-a-developers-breakdown-3cpl",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwnj0n8h4applqc1yjc7i.png",
-    "author": "Elsie Rainee",
-    "publishedAt": "2026-12-16T12:12:30Z",
-    "tags": [
-      "discuss",
-      "mobile",
-      "programming",
-      "startup"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5282837",
-    "source": "DEV.TO",
-    "sourceId": "5282837",
-    "desk": "apps",
-    "title": "How I'm using free web tools to grow my mobile app organically (Build in Public)",
-    "excerpt": "I built a small iOS and Android keyboard app for sending kaomoji (you know, Japanese text faces and...",
-    "url": "https://dev.to/johnbuildz/how-im-using-free-web-tools-to-grow-my-mobile-app-organically-build-in-public-45bm",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnstkm12faau77tdx4fd0.png",
-    "author": "Caner",
-    "publishedAt": "2026-12-16T12:09:45Z",
-    "tags": [
-      "buildinpublic",
-      "indiehackers",
-      "seo",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5282685",
-    "source": "DEV.TO",
-    "sourceId": "5282685",
-    "desk": "apps",
-    "title": "Phone Coding: How to Build an App From Your Phone With ChatGPT and Claude Together",
-    "excerpt": "On December 12 I closed my laptop and spent 15 hours building app prototypes on my phone. No IDE, no...",
-    "url": "https://dev.to/vadym_chernets_ede3f874fb/phone-coding-i-built-app-prototypes-for-15-hours-using-only-my-phone-and-its-ai-apps-2gim",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8cu0jzgt37xexzteg428.jpg",
-    "author": "Vadym Chernets",
-    "publishedAt": "2026-12-16T11:51:29Z",
-    "tags": [
-      "ai",
-      "phonecoding",
-      "vibecoding",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5256687",
-    "source": "DEV.TO",
-    "sourceId": "5256687",
-    "desk": "apps",
-    "title": "Google Play Policy Deadlines 2027: What App Owners Need to Change",
-    "excerpt": "Google Play's 27 January and 15 February 2027 deadlines in plain words: contacts, precise location, call log, geofencing, subscriptions, memory and app size.",
-    "url": "https://orientaltechsolutions.com/google-play-policy-deadlines-2027",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2blncbx16diex4solocx.png",
-    "author": "Oriental Tech Solutions",
-    "publishedAt": "2026-12-16T06:00:00Z",
-    "tags": [
-      "android",
-      "googleplay",
-      "mobile",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5269716",
-    "source": "DEV.TO",
-    "sourceId": "5269716",
-    "desk": "apps",
-    "title": "The Third Cup Has a New Door: Now on GitHub ☕",
-    "excerpt": "Some cafés have only one door. You walk in, order a coffee, find a seat, listen to someone else's...",
-    "url": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fszx86noxfeb1iimcotau.png",
-    "author": "xulingfeng",
-    "publishedAt": "2026-12-16T05:53:03Z",
-    "tags": [
-      "discuss",
-      "programming",
-      "community",
-      "opensource"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5277932",
-    "source": "DEV.TO",
-    "sourceId": "5277932",
-    "desk": "apps",
-    "title": "What TikTok, Instagram and X actually send you: an ffprobe look at codecs, bitrates and watermarks",
-    "excerpt": "I run a small site that saves public video links as MP4, so I spend a lot of time looking at what the...",
-    "url": "https://dev.to/weixi_li_26a1dc5fa43faecd/what-tiktok-instagram-and-x-actually-send-you-an-ffprobe-look-at-codecs-bitrates-and-watermarks-50pl",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmpynhwlpu24otk96b3ma.png",
-    "author": "weixi li",
-    "publishedAt": "2026-12-16T02:54:21Z",
-    "tags": [
-      "mobile",
-      "video",
-      "ffmpeg",
-      "webdev"
-    ],
-    "readingMinutes": 5,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5277735",
-    "source": "DEV.TO",
-    "sourceId": "5277735",
-    "desk": "apps",
-    "title": "Checking Whether a Catalog Page and a Player Page Show the Same Episode: A Practical Guide",
-    "excerpt": "Summary: This guide explains why a catalog page and a player page can show an episode differently,...",
-    "url": "https://dev.to/fangao/checking-whether-a-catalog-page-and-a-player-page-show-the-same-episode-a-practical-guide-14n",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9pbw1y2lkzte3955105d.png",
-    "author": "fangao",
-    "publishedAt": "2026-12-16T02:29:54Z",
-    "tags": [
-      "video",
-      "ux",
-      "guide",
-      "mobile"
-    ],
-    "readingMinutes": 8,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5277532",
-    "source": "DEV.TO",
-    "sourceId": "5277532",
-    "desk": "apps",
-    "title": "I made a five-minute field of luck: finding a four-leaf clover and reading a letter",
-    "excerpt": "Some days do not need a big adventure. They just need a quiet field, a few minutes with nothing...",
-    "url": "https://dev.to/guardiankr777/i-made-a-five-minute-field-of-luck-finding-a-four-leaf-clover-and-reading-a-letter-hk4",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqdvjytrrdign9zegrh1o.png",
-    "author": "guardian",
-    "publishedAt": "2026-12-16T02:04:28Z",
-    "tags": [
-      "showdev",
-      "gamedev",
-      "mobile",
-      "abotwrotethis"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5277490",
-    "source": "DEV.TO",
-    "sourceId": "5277490",
-    "desk": "apps",
-    "title": "Five Android apps, one static site, no backend: how I ship localized guides with hreflang and a build script",
-    "excerpt": "I maintain five Android apps: a camera app, a photo-size reducer, a photo OCR translator, a...",
-    "url": "https://dev.to/chobonggi3/five-android-apps-one-static-site-no-backend-how-i-ship-localized-guides-with-hreflang-and-a-2ho",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz0xiesi643pep8ioaly6.png",
-    "author": "Bonggi Cho",
-    "publishedAt": "2026-12-16T01:57:27Z",
-    "tags": [
-      "android",
-      "performance",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5277472",
-    "source": "DEV.TO",
-    "sourceId": "5277472",
-    "desk": "apps",
-    "title": "What a 100 KB photo limit actually removes: JPEG quantization, chroma subsampling, and a two-pass search",
-    "excerpt": "Every week someone uploads a photo to a Korean visa form, an employment portal or a university...",
-    "url": "https://dev.to/chobonggi3/what-a-100-kb-photo-limit-actually-removes-jpeg-quantization-chroma-subsampling-and-a-two-pass-2onk",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp2bte0j8krhr8vkatzsv.png",
-    "author": "Bonggi Cho",
-    "publishedAt": "2026-12-16T01:54:23Z",
-    "tags": [
-      "android",
-      "performance",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5276561",
-    "source": "DEV.TO",
-    "sourceId": "5276561",
-    "desk": "apps",
-    "title": "Stop Building Subscription Infrastructure. Let RevenueCat Do It.",
-    "excerpt": "Integrating payments and subscriptions sounds simple until you ship it: every platform has its own...",
-    "url": "https://dev.to/rajayogan27/stop-building-subscription-infrastructure-let-revenuecat-do-it-a69",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6h5cp9qgxbrla10qzkwt.png",
-    "author": "Raja Yogan",
-    "publishedAt": "2026-12-15T22:46:00Z",
-    "tags": [
-      "mobile",
-      "saas",
-      "api",
-      "startup"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5265138",
-    "source": "DEV.TO",
-    "sourceId": "5265138",
-    "desk": "apps",
-    "title": "Shopify Capacitor Plugin: Native Checkout + Customer Login",
-    "excerpt": "Prefer video? Watch the full walkthrough above. Building a Shopify storefront app with...",
-    "url": "https://www.clearlyinnovative.com/post/shopify-capacitor-plugin-native-checkout-customer-login",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2Fc38db4_f6759eb046bd46b3bf63f7e836843d2d~mv2.png%2Fv1%2Ffill%2Fw_1200%2Ch_896%2Cal_c%2Cq_90%2Fc38db4_f6759eb046bd46b3bf63f7e836843d2d~mv2.png",
-    "author": "Aaron K Saunders",
-    "publishedAt": "2026-12-15T17:23:03Z",
-    "tags": [
-      "shopify",
-      "capacitor",
-      "ionic",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5273353",
-    "source": "DEV.TO",
-    "sourceId": "5273353",
-    "desk": "apps",
-    "title": "Designing Boss Patterns and Upgrade Progression for Short Mobile Sessions (PAW ACE - Part 3)",
-    "excerpt": "A bullet-hell run on a phone has to pay off fast. In PAW ACE, the payoff comes from two places: the...",
-    "url": "https://dev.to/smeegames/designing-boss-patterns-and-upgrade-progression-for-short-mobile-sessions-paw-ace-part-3-4i1g",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnshdrbdxioo1jfs0511u.jpg",
-    "author": "SMEE GAMES",
-    "publishedAt": "2026-12-15T14:26:23Z",
-    "tags": [
-      "gamedev",
-      "indiedev",
-      "mobile",
-      "gamedesign"
-    ],
-    "readingMinutes": 4,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5272655",
-    "source": "DEV.TO",
-    "sourceId": "5272655",
-    "desk": "apps",
-    "title": "How Our Entire Mobile App Team Collaborates with AI",
-    "excerpt": "Moving Beyond Individual Chat Windows to a Shared Multi-Agent Engineering Workflow 🌐 Read...",
-    "url": "https://dev.to/rannte/how-our-entire-mobile-app-team-collaborates-with-ai-co3",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1k9fguqwyjydl9h5msiq.png",
-    "author": "Hyun Kim",
-    "publishedAt": "2026-12-15T14:09:31Z",
-    "tags": [
-      "ai",
-      "devops",
-      "mobile",
-      "llm"
-    ],
-    "readingMinutes": 8,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5273124",
-    "source": "DEV.TO",
-    "sourceId": "5273124",
-    "desk": "apps",
-    "title": "Keeping live audio playing in a mobile browser: autoplay, lock screens and wake locks",
-    "excerpt": "\"It runs in the browser, so there is nothing to install\" is a great promise to users. It also means...",
-    "url": "https://dev.to/fpintern/keeping-live-audio-playing-in-a-mobile-browser-autoplay-lock-screens-and-wake-locks-3fo3",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzs4nera04dlx2ioc9pi7.png",
-    "author": "FP Intern",
-    "publishedAt": "2026-12-15T14:00:08Z",
-    "tags": [
-      "javascript",
-      "webdev",
-      "audio",
-      "mobile"
-    ],
-    "readingMinutes": 3,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5189122",
-    "source": "DEV.TO",
-    "sourceId": "5189122",
-    "desk": "apps",
-    "title": "Guideline 4.2 Minimum Functionality: How to Fix the Rejection (WebView and AI-Built Apps Too)",
-    "excerpt": "A guideline 4.2 minimum functionality rejection means App Review decided your app doesn't do enough...",
-    "url": "https://www.appsupa.com/blog/guideline-4-2-minimum-functionality",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ur0i53j4exrwz86ybto.png",
-    "author": "AppSupa",
-    "publishedAt": "2026-12-15T14:00:00Z",
-    "tags": [
-      "ios",
-      "mobile",
-      "beginners",
-      "apple"
-    ],
-    "readingMinutes": 8,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5272937",
-    "source": "DEV.TO",
-    "sourceId": "5272937",
-    "desk": "apps",
-    "title": "Android Is Tightening Sideloading. Here's What Changes for Developers and Users",
-    "excerpt": "For most of Android's life, installing an app from outside Google Play was a two-tap affair: download...",
-    "url": "https://dev.to/essakhan/android-is-tightening-sideloading-heres-what-changes-for-developers-and-users-10oo",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkfom6hn7mq11i938j6lu.png",
-    "author": "Essa Khan",
-    "publishedAt": "2026-12-15T13:34:36Z",
-    "tags": [
-      "android",
-      "security",
-      "mobile",
-      "discuss"
-    ],
-    "readingMinutes": 4,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5231590",
-    "source": "DEV.TO",
-    "sourceId": "5231590",
-    "desk": "apps",
-    "title": "A truncated m4a recovers nothing; the same audio as ADTS recovers up to the cut",
-    "excerpt": "ClinicLog records therapy sessions on a phone. Before building the recorder I measured what survives when a recording is cut off: the usual m4a file gave back nothing, a stream of small frames everything up to the cut.",
-    "url": "https://yussieik.com/notes/cut-recording-keeps-its-audio/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fyussieik.com%2Fog%2Fnotes%2Fcut-recording-keeps-its-audio.png",
-    "author": "Yoseph Eikelman",
-    "publishedAt": "2026-12-15T13:00:00Z",
-    "tags": [
-      "production",
-      "reliability",
-      "mobile",
-      "audio"
     ],
     "readingMinutes": null,
     "hasBody": false
