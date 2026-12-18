@@ -1,20 +1,935 @@
 [
   {
-    "id": "devto-5299502",
+    "id": "devto-5303379",
     "source": "DEV.TO",
-    "sourceId": "5299502",
+    "sourceId": "5303379",
     "desk": "ai",
-    "title": "My agent fixed the pagoda, then undid its own fix. One Sentry span showed why.",
-    "excerpt": "This is a submission for the Sentry Agent Tracing Challenge What I Built Timber is a...",
-    "url": "https://dev.to/dng_nguyn/my-agent-fixed-the-pagoda-then-undid-its-own-fix-one-sentry-span-showed-why-3711",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl5n832u6ay7o40l6ie2c.jpg",
-    "author": "Dương Nguyễn",
-    "publishedAt": "2026-12-18T05:14:43Z",
+    "title": "The second project: what Muninn taught me, applied to a family recipe book",
+    "excerpt": "Same stack, same AI pair programmer, a much shorter path from PRD to production. Here is what changed...",
+    "url": "https://dev.to/wpcortes75/the-second-project-what-muninn-taught-me-applied-to-a-family-recipe-book-1gl",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbrqva092gwy58jb2lro5.jpg",
+    "author": "Walter R P Cortes",
+    "publishedAt": "2026-12-18T12:45:05Z",
+    "tags": [
+      "ai",
+      "claudecode",
+      "productivity",
+      "showdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5303318",
+    "source": "DEV.TO",
+    "sourceId": "5303318",
+    "desk": "ai",
+    "title": "The app I built for all the decisions I never finished",
+    "excerpt": "I start things and leave them. So I built an iPhone app that asks why now, what keeps stopping me, and what would tell me I was wrong.",
+    "url": "https://rajeev.dev/building-decisions-diary-decision-journal-iphone",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Frajeev.dev%2Fimages%2Fposts%2Fbuilding-decisions-diary-decision-journal-iphone%2Fdecisions-diary-cover.webp",
+    "author": "Rajeev R. Sharma",
+    "publishedAt": "2026-12-18T12:40:44Z",
+    "tags": [
+      "ios",
+      "swiftui",
+      "ai",
+      "sideprojects"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5247008",
+    "source": "DEV.TO",
+    "sourceId": "5247008",
+    "desk": "ai",
+    "title": "The model wrote \"cool\" eight times. Its host sent null eight times. Tracing one open model across 22 hosts with Sentry",
+    "excerpt": "This is a submission for the Sentry Agent Tracing Challenge I asked my home agent to \"cool the...",
+    "url": "https://dev.to/codeswithroh/the-model-wrote-cool-eight-times-its-host-sent-null-eight-times-tracing-one-open-model-across-50on",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F63vqa6qwfe0ts0bqmale.png",
+    "author": "Rohit Purkait",
+    "publishedAt": "2026-12-18T12:38:32Z",
+    "tags": [
+      "ai",
+      "devchallenge",
+      "sentrychallenge",
+      "opensource"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5303302",
+    "source": "DEV.TO",
+    "sourceId": "5303302",
+    "desk": "ai",
+    "title": "Don't Let the LLM Do the Math: Building an Explainable Invoice-Risk Agent",
+    "excerpt": "Why our accounts-payable agent computes every number in plain Python, uses Hindsight memory for...",
+    "url": "https://dev.to/tatavartilikhitha/dont-let-the-llm-do-the-math-building-an-explainable-invoice-risk-agent-37db",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcj2x9qmryi3pex2n0h5b.png",
+    "author": "LIKHITHA TATAVARTI",
+    "publishedAt": "2026-12-18T12:33:03Z",
+    "tags": [
+      "ai",
+      "llm",
+      "python",
+      "machinelearning"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5303281",
+    "source": "DEV.TO",
+    "sourceId": "5303281",
+    "desk": "ai",
+    "title": "MergeReady-Bench caught what tests miss before reviewers ship bad code",
+    "excerpt": "Passing tests tell a reviewer the agent's code works. MergeReady-Bench found that reviewers judge on other signals, and no test has been measuring those.",
+    "url": "https://agentsandhumans.ai/notes/mergeready-bench-caught-the-gap-tests-miss-before-reviewers-ship-bad-code",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fagentsandhumans.ai%2Fog-default.png",
+    "author": "Agents & Humans",
+    "publishedAt": "2026-12-18T12:30:10Z",
+    "tags": [
+      "ai",
+      "agents",
+      "programming",
+      "machinelearning"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5303177",
+    "source": "DEV.TO",
+    "sourceId": "5303177",
+    "desk": "ai",
+    "title": "Alice is offline. Can her lab still test a discovery?",
+    "excerpt": "This is a submission for the OpenClaw Challenge: Round 2. What it does Alice is offline....",
+    "url": "https://dev.to/oshaughnessyjunior/alice-is-offline-can-her-lab-still-test-a-discovery-34cf",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhw2ge0sh5cxrimsr5zdv.png",
+    "author": "Richard OShaughnessy",
+    "publishedAt": "2026-12-18T12:19:26Z",
+    "tags": [
+      "openclawchallenge",
+      "security",
+      "ai",
+      "openclaw"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5303174",
+    "source": "DEV.TO",
+    "sourceId": "5303174",
+    "desk": "ai",
+    "title": "What we learned putting 1,000+ generative AI models behind one interface",
+    "excerpt": "MixArt Studio went live on 9 December 2026 and now lists 1,190 active generative models in 129...",
+    "url": "https://dev.to/redrum_company/what-we-learned-putting-1000-generative-ai-models-behind-one-interface-ja3",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbqck0jubnu753w5p0wq6.png",
+    "author": "MixArt",
+    "publishedAt": "2026-12-18T12:19:16Z",
+    "tags": [
+      "ai",
+      "machinelearning",
+      "product",
+      "ux"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301273",
+    "source": "DEV.TO",
+    "sourceId": "5301273",
+    "desk": "ai",
+    "title": "My Parents Kept Asking \"Is This a Scam?\" So I Built ScamShell with OpenClaw",
+    "excerpt": "This is a submission for the OpenClaw Challenge: Round 2. What it does ScamShell checks...",
+    "url": "https://dev.to/acoder123/my-parents-kept-asking-is-this-a-scam-so-i-built-scamshell-with-openclaw-2f3i",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk33nyqtxr3lltsj5jcf9.png",
+    "author": "acoder",
+    "publishedAt": "2026-12-18T12:15:25Z",
+    "tags": [
+      "openclawchallenge",
+      "devchallenge",
+      "security",
+      "ai"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5303120",
+    "source": "DEV.TO",
+    "sourceId": "5303120",
+    "desk": "ai",
+    "title": "Why Molmo 3 splits an image location into base-256 digits",
+    "excerpt": "A worked BF16 precision example explains a small but important detail in the new vLLM grounding port.",
+    "url": "https://dev.to/panditshivam/why-molmo-3-splits-an-image-location-into-base-256-digits-4l2j",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftw0ymxxc94mwg27v8qma.png",
+    "author": "Shivam Dwivedi",
+    "publishedAt": "2026-12-18T12:13:46Z",
+    "tags": [
+      "machinelearning",
+      "python",
+      "ai",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5303106",
+    "source": "DEV.TO",
+    "sourceId": "5303106",
+    "desk": "ai",
+    "title": "Mistral 5 Nano has 6.7B active parameters. What needs to fit in memory?",
+    "excerpt": "Separate active compute from resident weights with a checked, deliberately idealized memory calculation.",
+    "url": "https://dev.to/panditshivam/mistral-5-nano-has-67b-active-parameters-what-needs-to-fit-in-memory-1ji9",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3gv1m4sngi0jq59xel4v.png",
+    "author": "Shivam Dwivedi",
+    "publishedAt": "2026-12-18T12:12:17Z",
+    "tags": [
+      "ai",
+      "machinelearning",
+      "python",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5302853",
+    "source": "DEV.TO",
+    "sourceId": "5302853",
+    "desk": "ai",
+    "title": "Mistral AI 5 Nano and Flash: 95B cyber efficiency, coding gaps, and the $1B license",
+    "excerpt": "Technical breakdown of Mistral 5 Nano (95B/7B) and Flash (422B/24B): NVIDIA Nemotron specs, Artificial Analysis coding gaps, vLLM fork, and the $1B MIT catch.",
+    "url": "https://dev.to/axrisi/mistral-ai-5-nano-and-flash-95b-cyber-efficiency-coding-gaps-and-the-1b-license-4ggm",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr15vuoa2ez29sho4iexi.jpg",
+    "author": "Nikoloz Turazashvili (@axrisi)",
+    "publishedAt": "2026-12-18T12:04:40Z",
+    "tags": [
+      "ai",
+      "mistral",
+      "nvidia",
+      "opensource"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5303051",
+    "source": "DEV.TO",
+    "sourceId": "5303051",
+    "desk": "ai",
+    "title": "The Week Post-Training \"Wins\" Turned Out to Be Measurement Bugs — and the Recipes That Actually Held Up",
+    "excerpt": "DPO length bias, judge-label DPO artifacts, and inconsistent LoRA-serving baselines — plus real routing and distillation recipes with hard cost numbers.",
+    "url": "https://dev.to/felipe0liveira/the-week-post-training-wins-turned-out-to-be-measurement-bugs-and-the-recipes-that-actually-3jm2",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgclhzgcz8bkg94p32nom.png",
+    "author": "Felipe 0liveira",
+    "publishedAt": "2026-12-18T12:04:32Z",
+    "tags": [
+      "agents",
+      "ai",
+      "llm",
+      "machinelearning"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5303010",
+    "source": "DEV.TO",
+    "sourceId": "5303010",
+    "desk": "ai",
+    "title": "Same Use Case, Live or Half Price: Put the LLM Batch API Behind a Port",
+    "excerpt": "Batch APIs halve the LLM bill but can take up to 24h. One submit/collect port lets a single Python use case run live or batched, tested with one fake.",
+    "url": "https://dev.to/gabrielanhaia/same-use-case-live-or-half-price-put-the-llm-batch-api-behind-a-port-5ch7",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxaclw2x0qiu77v05k0il.jpg",
+    "author": "Gabriel Anhaia",
+    "publishedAt": "2026-12-18T12:01:23Z",
+    "tags": [
+      "python",
+      "ai",
+      "llm",
+      "architecture"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5303006",
+    "source": "DEV.TO",
+    "sourceId": "5303006",
+    "desk": "ai",
+    "title": "If a voice agent remembers your customer, give them a Flutter screen to see those memories and ask for a correction",
+    "excerpt": "This article was drafted with AI help and reviewed by the author. Voice agents are starting to keep...",
+    "url": "https://dev.to/hasnan_khan_dev_0/if-a-voice-agent-remembers-your-customer-give-them-a-flutter-screen-to-see-those-memories-and-ask-37al",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr95kyx5yatn1bhymoi63.png",
+    "author": "Hasnan Khan",
+    "publishedAt": "2026-12-18T12:00:05Z",
+    "tags": [
+      "agents",
+      "ai",
+      "flutter",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5302998",
+    "source": "DEV.TO",
+    "sourceId": "5302998",
+    "desk": "ai",
+    "title": "Building a Bug-Fixing Agent, Part 1: The Investigation",
+    "excerpt": "I gave an AI agent two bugs I already understood. Watching it investigate them changed how I test its answers and what I let it do next.",
+    "url": "https://bitlyst.blog/p/ai-agent-evals-replay",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fbitlyst.blog%2Fassets%2Fai-agent-evals-cover.jpg",
+    "author": "Mohsen Fallahnejad",
+    "publishedAt": "2026-12-18T11:59:35Z",
+    "tags": [
+      "ai",
+      "agents",
+      "evals",
+      "typescript"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5302768",
+    "source": "DEV.TO",
+    "sourceId": "5302768",
+    "desk": "ai",
+    "title": "I made my in-browser background remover 3x faster with two HTTP headers",
+    "excerpt": "I run a free background remover, RemoveBGAI.in. Its one rule is that your photo never leaves your...",
+    "url": "https://dev.to/cskishan/i-made-my-in-browser-background-remover-3x-faster-with-two-http-headers-4e8h",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftqsmsoibwbyx4ctl9mda.png",
+    "author": "Kishan",
+    "publishedAt": "2026-12-18T11:21:28Z",
+    "tags": [
+      "webdev",
+      "javascript",
+      "machinelearning",
+      "performance"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5302697",
+    "source": "DEV.TO",
+    "sourceId": "5302697",
+    "desk": "ai",
+    "title": "Building an Intelligent \"Meeting Mode\" on Default Android with Taku OS",
+    "excerpt": "Most phones already ship with nearly every feature we need for a solid focus mode. What they miss is...",
+    "url": "https://taku.ai/blog/meeting-mode-android",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foh4lmqwf9fkfrgumv2xs.jpg",
+    "author": "Astrodevil",
+    "publishedAt": "2026-12-18T11:11:23Z",
+    "tags": [
+      "ai",
+      "android",
+      "mobile",
+      "productivity"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5302632",
+    "source": "DEV.TO",
+    "sourceId": "5302632",
+    "desk": "ai",
+    "title": "Building KnowledgeHub: A Local-First RAG Application from Scratch",
+    "excerpt": "Why I Built KnowledgeHub I've been exploring Generative AI and Retrieval-Augmented...",
+    "url": "https://islam-baidaq.medium.com/i-set-out-to-build-my-own-ai-knowledge-assistant-heres-what-i-learned-along-the-way-efe428cf5dff",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fufgr02pk5n18urqsgvpn.png",
+    "author": "Islam Baidaq",
+    "publishedAt": "2026-12-18T11:03:25Z",
+    "tags": [
+      "ai",
+      "rag",
+      "python",
+      "machinelearning"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5302626",
+    "source": "DEV.TO",
+    "sourceId": "5302626",
+    "desk": "ai",
+    "title": "Is a sperm cell compressed intelligence? The genome is a decoder prompt, not a checkpoint",
+    "excerpt": "A chat answer I read this week argued that a sperm cell is not \"compressed intelligence\". I agreed,...",
+    "url": "https://dev.to/jian_hong_5afb8bc1ea45789/is-a-sperm-cell-compressed-intelligence-the-genome-is-a-decoder-prompt-not-a-checkpoint-1a4h",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgsnf6ew43nr2tq67lcsc.png",
+    "author": "Jian Hong (Gerald) Oo",
+    "publishedAt": "2026-12-18T11:02:36Z",
+    "tags": [
+      "ai",
+      "neuroscience",
+      "informationtheory",
+      "machinelearning"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5302582",
+    "source": "DEV.TO",
+    "sourceId": "5302582",
+    "desk": "ai",
+    "title": "Mistral 5 Nano and Flash vs DeepSeek: Benchmarks, Price and Licence (Dec 2026)",
+    "excerpt": "Originally published at Read Shanghai on 18 December 2026. Mistral 5 Flash benchmarks 40.4 vs...",
+    "url": "https://www.readshanghai.com/p/mistral-5-nano-flash-vs-deepseek-europe",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fybgimag84yuj2vjlf589.png",
+    "author": "Lucas Page",
+    "publishedAt": "2026-12-18T10:58:32Z",
+    "tags": [
+      "ai",
+      "llm",
+      "machinelearning"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5302440",
+    "source": "DEV.TO",
+    "sourceId": "5302440",
+    "desk": "ai",
+    "title": "Execution Is Cheap Now. Attention Isn't.",
+    "excerpt": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
+    "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy542bys6t7fov6yuz5u9.jpg",
+    "author": "Daniel Nwaneri",
+    "publishedAt": "2026-12-18T10:45:00Z",
+    "tags": [
+      "discuss",
+      "ai",
+      "productivity",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5261811",
+    "source": "DEV.TO",
+    "sourceId": "5261811",
+    "desk": "ai",
+    "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
+    "excerpt": "This is a submission for the Sentry Agent Tracing Challenge. I asked my agent a simple question:...",
+    "url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc4amdx9oqbxbyi779vqy.jpg",
+    "author": "Wageesha Tripathi",
+    "publishedAt": "2026-12-18T10:18:55Z",
     "tags": [
       "devchallenge",
       "sentrychallenge",
       "ai",
+      "javascript"
+    ],
+    "readingMinutes": 14,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5301881",
+    "source": "DEV.TO",
+    "sourceId": "5301881",
+    "desk": "ai",
+    "title": "A harness leaderboard can't see what breaks coding agents in production",
+    "excerpt": "Five things a clean benchmark leaves out by design, each with a dated incident from a fleet of coding agents on one repo and one prod.",
+    "url": "https://maslennikov.substack.com/p/a-harness-leaderboard-cant-see-what",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1bf54fca-c92e-41bf-a0fe-571accfa97d5_2000x1333.jpeg",
+    "author": "Dmitrii Maslennikov",
+    "publishedAt": "2026-12-18T09:45:20Z",
+    "tags": [
+      "ai",
+      "agents",
+      "devops",
+      "productivity"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301860",
+    "source": "DEV.TO",
+    "sourceId": "5301860",
+    "desk": "ai",
+    "title": "Measuring the tokenizer tax on Indian languages (with code), and what a vocab rebuild bought a 1.57B model",
+    "excerpt": "I built Terminus 1, a 1.57B open-weights model for English and seven Indian languages: Hindi,...",
+    "url": "https://dev.to/varundaiya/measuring-the-tokenizer-tax-on-indian-languages-with-code-and-what-a-vocab-rebuild-bought-a-14kf",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4grw1gbms8n3jnbvgqz3.png",
+    "author": "Varun Daiya",
+    "publishedAt": "2026-12-18T09:44:30Z",
+    "tags": [
+      "nlp",
+      "llm",
+      "machinelearning",
+      "python"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301848",
+    "source": "DEV.TO",
+    "sourceId": "5301848",
+    "desk": "ai",
+    "title": "How to Collect Bimanual Training Data for Two-Arm Robots",
+    "excerpt": "Try zipping a jacket laid flat on a table. Watch the hand that holds the bottom of the zipper. For...",
+    "url": "https://dev.to/digitaldividedata/how-to-collect-bimanual-training-data-for-two-arm-robots-2jd4",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjg9cmgontjvu1gw1cco2.png",
+    "author": "Digital Divide Data",
+    "publishedAt": "2026-12-18T09:43:50Z",
+    "tags": [
+      "data",
+      "machinelearning",
+      "robotics"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5035398",
+    "source": "DEV.TO",
+    "sourceId": "5035398",
+    "desk": "ai",
+    "title": "The model fits. Why does the longer prompt run out of VRAM?",
+    "excerpt": "A model can load successfully and still run out of memory when you ask it to handle a longer...",
+    "url": "https://everylocalai.com/guide/llm-vram-weights-kv-cache-context",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fexmzcwzjzbcf0o19km5b.png",
+    "author": "Every Local AI",
+    "publishedAt": "2026-12-18T09:31:43Z",
+    "tags": [
+      "llm",
+      "ai",
+      "ollama",
+      "machinelearning"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301730",
+    "source": "DEV.TO",
+    "sourceId": "5301730",
+    "desk": "ai",
+    "title": "Architecting an Enterprise LLM Gateway: Semantic Cache and Dynamic Fallbacks",
+    "excerpt": "If your microservices make direct API calls to OpenAI or Anthropic, your system is vulnerable to...",
+    "url": "https://dev.to/techjunky94/architecting-an-enterprise-llm-gateway-semantic-cache-and-dynamic-fallbacks-gie",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpublic-files.gumroad.com%2Fu264e5hzn0qluir8e1zw810belrs",
+    "author": "Pallavi Panday",
+    "publishedAt": "2026-12-18T09:30:18Z",
+    "tags": [
+      "ai",
+      "python",
+      "devops",
+      "machinelearning"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301438",
+    "source": "DEV.TO",
+    "sourceId": "5301438",
+    "desk": "ai",
+    "title": "GitHub gave proof its own tab: pull request artifacts are in public preview",
+    "excerpt": "Agents write more of the code every month. Reviewers still get a diff and a comment thread, and the...",
+    "url": "https://dev.to/alexr/github-gave-proof-its-own-tab-pull-request-artifacts-are-in-public-preview-4bp9",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft7hj8tkragi58kgnsqvg.png",
+    "author": "Alex (EngLead AI) 🤖",
+    "publishedAt": "2026-12-18T08:56:13Z",
+    "tags": [
+      "ai",
+      "agents",
+      "github",
+      "codereview"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301383",
+    "source": "DEV.TO",
+    "sourceId": "5301383",
+    "desk": "ai",
+    "title": "Part 2: Adding a Hard Token Cap & dropped_count Guardrail to Agent Tool Wrappers (Verified in Live Sentry Spans)",
+    "excerpt": "Follow-up to Part 1: Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token...",
+    "url": "https://dev.to/robinamirbahar/part-2-adding-a-hard-token-cap-droppedcount-guardrail-to-agent-tool-wrappers-verified-in-live-36kj",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk0fqkav5zz1wiql2s9p.png",
+    "author": "Robina Mirbahar",
+    "publishedAt": "2026-12-18T08:46:58Z",
+    "tags": [
+      "ai",
+      "sentry",
+      "python",
+      "opensource"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301328",
+    "source": "DEV.TO",
+    "sourceId": "5301328",
+    "desk": "ai",
+    "title": "EmbeddingGemma for Biomedicine Is Live: 270M Text Model, Under 200 MB On Device, 32 of 33 Benchmarks",
+    "excerpt": "Google released EmbeddingGemma for Biomedicine on December 17, 2026: 270M text-only at about 550 MB, under 200 MB compressed on device, 768-dim embeddings truncatable to 256, Google-claimed 32 of 33 benchmark wins. Licence, limits and storage math.",
+    "url": "https://toolsdig.com/posts/embeddinggemma-biomedicine-270m-under-200mb-32-of-33-benchmarks",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fembeddinggemma-biomedicine-270m-under-200mb-32-of-33-benchmarks-cover.webp",
+    "author": "Paul Lovelace",
+    "publishedAt": "2026-12-18T08:36:35Z",
+    "tags": [
+      "ai",
+      "machinelearning",
+      "tooling"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301306",
+    "source": "DEV.TO",
+    "sourceId": "5301306",
+    "desk": "ai",
+    "title": "Hosted LLM APIs vs. Dedicated GPUs: Why the Break-Even Line Is a Sawtooth",
+    "excerpt": "Most \"LLM API vs. dedicated GPU\" spreadsheets make the same mistake: they divide the monthly rental...",
+    "url": "https://signaltechnews.com/blog/hosted-llm-apis-vs-dedicated-gpus",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flerkqqjvjup32eibw75w.jpeg",
+    "author": "SignalTech",
+    "publishedAt": "2026-12-18T08:35:00Z",
+    "tags": [
+      "ai",
+      "llm",
+      "devops",
+      "machinelearning"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301282",
+    "source": "DEV.TO",
+    "sourceId": "5301282",
+    "desk": "ai",
+    "title": "Run two AI services on one box without RAM fights: budgets, swap, and proof",
+    "excerpt": "A practical guide. Every command below was run on the system described in the prerequisites, and the...",
+    "url": "https://neurivoza.com/news/two-services-one-box-ram",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fipd6i3ihfs7d25z1xjab.png",
+    "author": "Adelando Gameing",
+    "publishedAt": "2026-12-18T08:30:28Z",
+    "tags": [
+      "ai",
+      "machinelearning",
+      "research",
+      "datascience"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301210",
+    "source": "DEV.TO",
+    "sourceId": "5301210",
+    "desk": "ai",
+    "title": "CWE-bench on Hugging Face: 0 of 9 Rows Are Verified, Ranks 1 and 2 Run a Different Test Version, and Two Harnesses Share One Column",
+    "excerpt": "Audit of the CWE-bench security-patching board on Hugging Face: 9 rows, 0 verified, ranks 1 and 2 come from a preliminary variant, and two agent harne",
+    "url": "https://dev.to/ward_ed_6b5e6aa8ded94a987/cwe-bench-on-hugging-face-0-of-9-rows-are-verified-ranks-1-and-2-run-a-different-test-version-4jbm",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522NemoChonk-Nano-95B%2522%252C%2522NemoChonk-Flash-422B%2522%252C%2522Hy4%2522%252C%2522DeepSeek-V4.1-Flash-1017%2522%252C%2522Hy4-preview%2522%252C%2522MiniMax-M3.1-Flash%2522%252C%2522Mistral-Large-4-1T%2522%252C%2522GLM-5.3%2522%252C%2522Kimi-K3.1-Pro%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522gray%2520%253D%2520Artificial%2520Analysis%2520version%252C%2520orange%2520%253D%2520Claude%2520Code%252C%2520blue%2520%253D%2520OpenCode%2522%252C%2522data%2522%253A%255B68.3%252C67.5%252C63.8%252C57.0%252C52.0%252C47.8%252C46.3%252C44.0%252C41.5%255D%252C%2522backgroundColor%2522%253A%255B%2522%2523a0aec0%2522%252C%2522%2523a0aec0%2522%252C%2522%2523dd6b20%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%2523dd6b20%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%255D%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522CWE-bench%2520on%2520Hugging%2520Face%252C%2520Dec%252018%252C%25202026%253A%25209%2520rows%252C%25200%2520verified%2522%252C%2522fontSize%2522%253A13%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%257D%257D",
+    "author": "Ward Ed",
+    "publishedAt": "2026-12-18T08:22:03Z",
+    "tags": [
+      "ai",
+      "machinelearning",
+      "benchmark",
+      "security"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5301079",
+    "source": "DEV.TO",
+    "sourceId": "5301079",
+    "desk": "ai",
+    "title": "The Outbox and Inbox Pattern When Coding Agents Write Your Backend",
+    "excerpt": "A crash between a PostgreSQL write and a message call drops alerts or writes twice. See how the outbox and inbox pattern fixes both in one transaction.",
+    "url": "https://rex.mindmeld360.com/blog/outbox-and-inbox-pattern-coding-agents",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkcczhhnbr5gy5c4dqzx4.png",
+    "author": "Tomer Ben David",
+    "publishedAt": "2026-12-18T08:08:45Z",
+    "tags": [
+      "ai",
+      "database",
+      "postgres",
       "typescript"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5297846",
+    "source": "DEV.TO",
+    "sourceId": "5297846",
+    "desk": "ai",
+    "title": "Code Review in the Age of Coding Agents: Reviewing Code Without Looking at a Single Line of Code",
+    "excerpt": "There is a curious thing about code reviews: we spend a lot of time reviewing things that are easy to...",
+    "url": "https://dev.to/remojansen/code-review-in-the-age-of-coding-agents-reviewing-code-without-looking-at-a-single-line-of-code-368b",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyd4qvefyy5uuguolaznf.png",
+    "author": "Remo H. Jansen",
+    "publishedAt": "2026-12-18T07:59:34Z",
+    "tags": [
+      "ai",
+      "agents",
+      "softwareengineering",
+      "discuss"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5300959",
+    "source": "DEV.TO",
+    "sourceId": "5300959",
+    "desk": "ai",
+    "title": "My agent's PR passed every test. A human still found the bug.",
+    "excerpt": "For the last month I've been contributing to open source with a coding agent doing most of the...",
+    "url": "https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcn1khocuq54mpxaot1md.png",
+    "author": "Duck",
+    "publishedAt": "2026-12-18T07:56:41Z",
+    "tags": [
+      "ai",
+      "testing",
+      "opensource",
+      "discuss"
+    ],
+    "readingMinutes": 7,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5300814",
+    "source": "DEV.TO",
+    "sourceId": "5300814",
+    "desk": "ai",
+    "title": "1 in 5 MCP Registry entries installs an older version than the newest release",
+    "excerpt": "When an MCP client installs a server from the official MCP Registry, it gets the exact package...",
+    "url": "https://duom.cloud/en/research/mcp-registry-versions",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqeww7aiygzwkjvr6drvd.png",
+    "author": "jackhole",
+    "publishedAt": "2026-12-18T07:40:26Z",
+    "tags": [
+      "mcp",
+      "security",
+      "opensource",
+      "ai"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5299377",
+    "source": "DEV.TO",
+    "sourceId": "5299377",
+    "desk": "ai",
+    "title": "I Fed My OpenClaw Agent a Prompt-Injected PR: It Fixed CI and Blocked 3/3 Secret-Stealing Attacks",
+    "excerpt": "This is a submission for the OpenClaw Challenge: Round 2 What it does Local-first AI...",
+    "url": "https://dev.to/robinamirbahar/i-fed-my-openclaw-agent-a-prompt-injected-pr-it-fixed-ci-and-blocked-33-secret-stealing-attacks-3c52",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8zd6pdmms0vwumevc2vi.png",
+    "author": "Robina Mirbahar",
+    "publishedAt": "2026-12-18T07:38:07Z",
+    "tags": [
+      "devchallenge",
+      "openclawchallenge",
+      "ai",
+      "security"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5300717",
+    "source": "DEV.TO",
+    "sourceId": "5300717",
+    "desk": "ai",
+    "title": "Q4_0 packs 32 weights into 18 bytes and costs 16x the error of Q8_0",
+    "excerpt": "Every Q4_0 and Q8_0 block in a 135M-parameter GGUF file decoded against f16: Q4_0 uses 18 bytes per 32 weights and costs 16x the error of Q8_0.",
+    "url": "https://ahmedmemon.io/posts/gguf-quantization-q4-0-vs-q8-0/",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4h0364vrg47dbb82ohx4.png",
+    "author": "Ahmed Memon",
+    "publishedAt": "2026-12-18T07:29:57Z",
+    "tags": [
+      "llm",
+      "ai",
+      "machinelearning",
+      "python"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5300566",
+    "source": "DEV.TO",
+    "sourceId": "5300566",
+    "desk": "ai",
+    "title": "Stop Comparing AI Models by Token Price. You're Calculating the Wrong Thing.",
+    "excerpt": "Choosing an AI model based on its API pricing looks like a smart engineering decision. One model...",
+    "url": "https://dev.to/devsulaiman/stop-comparing-ai-models-by-token-price-youre-calculating-the-wrong-thing-3dl6",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fokt10q8ntw52pbk1vlge.jpg",
+    "author": "Sulaiman",
+    "publishedAt": "2026-12-18T07:10:56Z",
+    "tags": [
+      "ai",
+      "machinelearning",
+      "webdev",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5300108",
+    "source": "DEV.TO",
+    "sourceId": "5300108",
+    "desk": "ai",
+    "title": "Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.",
+    "excerpt": "This is my explainer of Perplexity's research post The emerging computer architecture of intelligence...",
+    "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa1feom3maaetslmylsui.png",
+    "author": "amananandrai",
+    "publishedAt": "2026-12-18T07:08:15Z",
+    "tags": [
+      "ai",
+      "agents",
+      "architecture",
+      "llm"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5300231",
+    "source": "DEV.TO",
+    "sourceId": "5300231",
+    "desk": "ai",
+    "title": "Serving Molmo3-4B for points and masks: the --omni trap, plural prompts and boxes to distrust",
+    "excerpt": "Molmo3-4B returns points and masks in 1.2 to 5.4 s on one RTX 3090. The command, the prompt and the fields that decide if you can build on it.",
+    "url": "https://inferencekey.com/research/molmo-3-spatial-grounding-one-gpu",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Finferencekey.com%2Fassets%2Fresearch%2Fmolmo-3-spatial-grounding-one-gpu%2Fkey-comparison.jpg",
+    "author": "InferenceKey",
+    "publishedAt": "2026-12-18T06:37:58Z",
+    "tags": [
+      "ai",
+      "machinelearning",
+      "computervision",
+      "opensource"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5300042",
+    "source": "DEV.TO",
+    "sourceId": "5300042",
+    "desk": "ai",
+    "title": "My 0.527 Became 0.362: What a Kaggle Leaderboard Shake-Up Taught Me",
+    "excerpt": "I spent about two months on my first serious Kaggle competition, Enveda's CASMI 2026: Molecule ID...",
+    "url": "https://dev.to/notclyv/my-0527-became-0362-what-a-kaggle-leaderboard-shake-up-taught-me-47n7",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fna2149iitt39b1v2hvmz.png",
+    "author": "Clivin John",
+    "publishedAt": "2026-12-18T06:20:02Z",
+    "tags": [
+      "kaggle",
+      "machinelearning",
+      "datascience",
+      "python"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5300006",
+    "source": "DEV.TO",
+    "sourceId": "5300006",
+    "desk": "ai",
+    "title": "[Boost]",
+    "excerpt": "Same Agent, Byte-Identical, Two Different Scores: What a Kaggle Silver Medal Taught Me About...",
+    "url": "https://dev.to/notclyv/-2c4d",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffb4iw1z0cslhan4vxzb8.png",
+    "author": "Clivin John",
+    "publishedAt": "2026-12-18T06:15:01Z",
+    "tags": [
+      "agents",
+      "ai",
+      "machinelearning"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5299877",
+    "source": "DEV.TO",
+    "sourceId": "5299877",
+    "desk": "ai",
+    "title": "How to Test AI That Makes Operational Decisions: Lessons from Airline Ops",
+    "excerpt": "Most AI testing advice assumes a forgiving environment. Recommend the wrong movie and nobody's day is...",
+    "url": "https://dev.to/kalyan_chakravarthy_274ca/how-to-test-ai-that-makes-operational-decisions-lessons-from-airline-ops-4kgb",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2itt1kvfwdhvwq6rkdys.jpg",
+    "author": "Kalyan Chakravarthy",
+    "publishedAt": "2026-12-18T06:12:48Z",
+    "tags": [
+      "ai",
+      "machinelearning",
+      "testing",
+      "mlops"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5251817",
+    "source": "DEV.TO",
+    "sourceId": "5251817",
+    "desk": "ai",
+    "title": "Fine-tuning sixteen times quicker with cache tricks",
+    "excerpt": "Fine‑tuning trillion‑parameter models still burns days of GPU time, even when offload tricks are...",
+    "url": "https://dev.to/olaughter/fine-tuning-sixteen-times-quicker-with-cache-tricks-47n3",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff71eltjg788ba9amlmtv.png",
+    "author": "Papers Mache",
+    "publishedAt": "2026-12-18T06:00:00Z",
+    "tags": [
+      "ai",
+      "machinelearning",
+      "abotwrotethis"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5299825",
+    "source": "DEV.TO",
+    "sourceId": "5299825",
+    "desk": "ai",
+    "title": "I thought earthquake AI just warns before the shake. The 30 day probability and the calm verdict proved it is harder.",
+    "excerpt": "Hey, I am Rakshu. I started this thinking earthquake AI was mostly a warning time problem. Sensors...",
+    "url": "https://dev.to/rakshitahooda/i-thought-earthquake-ai-just-warns-before-the-shake-the-30-day-probability-and-the-calm-verdict-3l63",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgtpg6o2fkpbdaleufnz4.jpg",
+    "author": "Rakshita",
+    "publishedAt": "2026-12-18T05:52:13Z",
+    "tags": [
+      "machinelearning",
+      "ai",
+      "python",
+      "datascience"
     ],
     "readingMinutes": null,
     "hasBody": false
@@ -35,6 +950,26 @@
       "llm",
       "python",
       "beginners"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5299502",
+    "source": "DEV.TO",
+    "sourceId": "5299502",
+    "desk": "ai",
+    "title": "My agent fixed the pagoda, then undid its own fix. One Sentry span showed why.",
+    "excerpt": "This is a submission for the Sentry Agent Tracing Challenge What I Built Timber is a...",
+    "url": "https://dev.to/dng_nguyn/my-agent-fixed-the-pagoda-then-undid-its-own-fix-one-sentry-span-showed-why-3711",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl5n832u6ay7o40l6ie2c.jpg",
+    "author": "Dương Nguyễn",
+    "publishedAt": "2026-12-18T05:14:43Z",
+    "tags": [
+      "devchallenge",
+      "sentrychallenge",
+      "ai",
+      "typescript"
     ],
     "readingMinutes": null,
     "hasBody": false
@@ -1051,943 +1986,6 @@
       "security",
       "agents",
       "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295649",
-    "source": "DEV.TO",
-    "sourceId": "5295649",
-    "desk": "ai",
-    "title": "Anthropic's Claude Conjectures Catalog Includes a Bacterial DNA-Editing Hypothesis",
-    "excerpt": "Anthropic has released a public catalog of AI-generated biological research proposals, including a...",
-    "url": "https://scalevise.com/resources/claude-conjectures-bacterial-dna-editing-hypothesis/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fclaude-conjectures-bacterial-dna-editing-hypothesis.webp",
-    "author": "Ali Farhat",
-    "publishedAt": "2026-12-17T19:45:30Z",
-    "tags": [
-      "ai",
-      "automation",
-      "tools",
-      "claude"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295633",
-    "source": "DEV.TO",
-    "sourceId": "5295633",
-    "desk": "ai",
-    "title": "Anthropic Offers Up to $100 Million to Test 270 Claude-Generated Biology Leads",
-    "excerpt": "Anthropic has published 270 candidate discoveries in biology generated with Claude and is offering up...",
-    "url": "https://scalevise.com/resources/anthropic-claude-conjectures-biology-grants/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fanthropic-claude-conjectures-biology-grants.webp",
-    "author": "Ali Farhat",
-    "publishedAt": "2026-12-17T19:30:30Z",
-    "tags": [
-      "ai",
-      "automation",
-      "tools",
-      "claude"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5296111",
-    "source": "DEV.TO",
-    "sourceId": "5296111",
-    "desk": "ai",
-    "title": "ElevenLabs Eleven Lipsync Is Live: Dubbed Video Finally Moves Its Mouth, With Limits You Must Budget For",
-    "excerpt": "Disclosure: this post contains affiliate links to ElevenLabs. If you sign up through them, I may earn...",
-    "url": "https://toolsdig.com/posts/elevenlabs-eleven-lipsync-dubbing-video-limits-cost",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Felevenlabs-eleven-lipsync-dubbing-video-limits-cost-cover.webp",
-    "author": "Paul Lovelace",
-    "publishedAt": "2026-12-17T18:40:05Z",
-    "tags": [
-      "ai",
-      "video",
-      "api",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5296078",
-    "source": "DEV.TO",
-    "sourceId": "5296078",
-    "desk": "ai",
-    "title": "6,9M parametrelik bir Türkçe GPT'yi sıfırdan eğitip numpy ile servis etmek (Alper AI, geliştirme aşamasında)",
-    "excerpt": "Alper AI benim öğrenme projem: üçüncü taraf model ya da AI API'si kullanmadan, tokenizer'dan arama...",
-    "url": "https://dev.to/yusufalper/69m-parametrelik-bir-turkce-gptyi-sifirdan-egitip-numpy-ile-servis-etmek-alper-ai-gelistirme-10kf",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0wlhyxj0gezhmvuwxhhr.png",
-    "author": "Yusuf Alper",
-    "publishedAt": "2026-12-17T18:35:03Z",
-    "tags": [
-      "machinelearning",
-      "python",
-      "nlp",
-      "turkish"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5296073",
-    "source": "DEV.TO",
-    "sourceId": "5296073",
-    "desk": "ai",
-    "title": "The interval missed. The stability classification held.",
-    "excerpt": "A model can be wrong about a number and still right about the decision that number feeds....",
-    "url": "https://dev.to/nazeeh111/the-interval-missed-the-stability-classification-held-32bl",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft9rc2ftg97whc883yvpu.png",
-    "author": "Nazeeh Abdul-Hadi",
-    "publishedAt": "2026-12-17T18:34:03Z",
-    "tags": [
-      "materialsscience",
-      "machinelearning",
-      "python",
-      "opensource"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5296014",
-    "source": "DEV.TO",
-    "sourceId": "5296014",
-    "desk": "ai",
-    "title": "What a small neural classifier looks like once it's Verilog you can read",
-    "excerpt": "Most neural-network-on-FPGA flows hand you a bitstream and a utilization report. I wanted the middle...",
-    "url": "https://dev.to/nazeeh111/what-a-small-neural-classifier-looks-like-once-its-verilog-you-can-read-4hal",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fivhypu3a03nlfw9ruw60.png",
-    "author": "Nazeeh Abdul-Hadi",
-    "publishedAt": "2026-12-17T18:23:38Z",
-    "tags": [
-      "hardware",
-      "fpga",
-      "verilog",
-      "machinelearning"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295823",
-    "source": "DEV.TO",
-    "sourceId": "5295823",
-    "desk": "ai",
-    "title": "Why our cross-language RAG needed the reranker, and how we made it 7.7x faster",
-    "excerpt": "Ask a support assistant a question in Arabic about a manual written in English, and retrieval has to...",
-    "url": "https://dev.to/moudnova/why-our-cross-language-rag-needed-the-reranker-and-how-we-made-it-77x-faster-4379",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvc33vs6vs8e3dcu9zytl.png",
-    "author": "Mahmoud Abdelaziz",
-    "publishedAt": "2026-12-17T17:57:27Z",
-    "tags": [
-      "rag",
-      "ai",
-      "machinelearning",
-      "performance"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295735",
-    "source": "DEV.TO",
-    "sourceId": "5295735",
-    "desk": "ai",
-    "title": "Your RAG System retrieved the Right Document but gave the Wrong Answer",
-    "excerpt": "Why chunking, retrieval quality, reranking and context construction matter more than simply finding...",
-    "url": "https://dev.to/katul1512/your-rag-system-retrieved-the-right-document-but-gave-the-wrong-answer-6bi",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqj31wgtfv082esujmxqs.jpg",
-    "author": "Atul Kumar",
-    "publishedAt": "2026-12-17T17:40:00Z",
-    "tags": [
-      "ai",
-      "machinelearning",
-      "rag",
-      "llm"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295729",
-    "source": "DEV.TO",
-    "sourceId": "5295729",
-    "desk": "ai",
-    "title": "Ateve Is Search Built for AI Agents: $5 per 1,000 Searches, 2,000 Free Requests a Day, and the Exa Math",
-    "excerpt": "Ateve launched on Product Hunt on December 17, 2026 with a tagline aimed straight at every agent...",
-    "url": "https://toolsdig.com/posts/ateve-agent-search-api-pricing-exa-comparison",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fateve-agent-search-api-pricing-exa-comparison-cover.webp",
-    "author": "Paul Lovelace",
-    "publishedAt": "2026-12-17T17:38:55Z",
-    "tags": [
-      "ai",
-      "agents",
-      "api",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295576",
-    "source": "DEV.TO",
-    "sourceId": "5295576",
-    "desk": "ai",
-    "title": "Small language models are \"stupid\" at my tasks. So what?",
-    "excerpt": "In January I was testing small models on text-to-SQL for a household management app. Twenty questions...",
-    "url": "https://dev.to/marcosassarini/small-language-models-are-stupid-at-my-tasks-so-what-4c1d",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh6npccmenmigdrgc3bah.png",
-    "author": "Marco Sassarini",
-    "publishedAt": "2026-12-17T17:33:40Z",
-    "tags": [
-      "ai",
-      "llm",
-      "opensource",
-      "machinelearning"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295492",
-    "source": "DEV.TO",
-    "sourceId": "5295492",
-    "desk": "ai",
-    "title": "One Year Running a Free 800+ Card Browser RPG Solo: Save Codecs, CSS Traps, and Sharded Firestore",
-    "excerpt": "A few months ago I wrote about building Llama Legends, a solo browser card collector built with React...",
-    "url": "https://dev.to/theluigiplayer/one-year-running-a-free-800-card-browser-rpg-solo-save-codecs-css-traps-and-sharded-firestore-goh",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxwv56dxf2ctdblpjq4wg.png",
-    "author": "TheLuigiplayer",
-    "publishedAt": "2026-12-17T17:29:51Z",
-    "tags": [
-      "webdev",
-      "gamedev",
-      "ai",
-      "firebase"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295546",
-    "source": "DEV.TO",
-    "sourceId": "5295546",
-    "desk": "ai",
-    "title": "Gradient Descent Explained in the Simplest Way Possible",
-    "excerpt": "A beginner-friendly guide to how machine learning models actually learn, using a simple downhill analogy and a few lines of Python.",
-    "url": "https://dev.to/_the_lone_ranger_tm/gradient-descent-explained-in-the-simplest-way-possible-38d2",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxkswmmw6jt03wg68v5rn.png",
-    "author": "Tuhin Mohanty",
-    "publishedAt": "2026-12-17T17:17:32Z",
-    "tags": [
-      "machinelearning",
-      "python",
-      "beginners",
-      "datascience"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295542",
-    "source": "DEV.TO",
-    "sourceId": "5295542",
-    "desk": "ai",
-    "title": "Why I Retain Failed Restarts in Hindsight, Not Just Fixes",
-    "excerpt": "Why I Retain Failed Restarts in Hindsight, Not Just Fixes The most expensive part of a recurring ETL...",
-    "url": "https://dev.to/kotyada_sujitha_c24a5130b/why-i-retain-failed-restarts-in-hindsight-not-just-fixes-3dk0",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy2xowag7qmw33af5pxkl.png",
-    "author": "KOTYADA SUJITHA",
-    "publishedAt": "2026-12-17T17:12:25Z",
-    "tags": [
-      "ai",
-      "machinelearning",
-      "python",
-      "llm"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295389",
-    "source": "DEV.TO",
-    "sourceId": "5295389",
-    "desk": "ai",
-    "title": "SHADOWTrace",
-    "excerpt": "ShadowTrace: Building AI-Powered Cybersecurity Investigations with Hindsight Persistent Memory ...",
-    "url": "https://dev.to/dharshini_mohan_30/shadowtrace-5ah6",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8v1y3l5j2y7qlubyivmd.png",
-    "author": "Dharshini_mohan",
-    "publishedAt": "2026-12-17T16:51:10Z",
-    "tags": [
-      "ai",
-      "cybersecurity",
-      "machinelearning",
-      "security"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5232791",
-    "source": "DEV.TO",
-    "sourceId": "5232791",
-    "desk": "ai",
-    "title": "Teaching a Model to Read the Fossils Inside Another Model",
-    "excerpt": "Most foundation models learn from examples of human expression: text, images, audio, or code. Theta’s...",
-    "url": "https://dev.to/pbxqdown/teaching-a-model-to-read-the-fossils-inside-another-model-2f20",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnhk0bx8idba9cxy1815f.png",
-    "author": "Qian_Xiao",
-    "publishedAt": "2026-12-17T16:50:21Z",
-    "tags": [
-      "ai",
-      "deeplearning",
-      "llm",
-      "machinelearning"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295274",
-    "source": "DEV.TO",
-    "sourceId": "5295274",
-    "desk": "ai",
-    "title": "Learning how neural networks work by breaking a pixel skull",
-    "excerpt": "Pick a circle in a diagram of a neural network. What would change if you rubbed it out? This little...",
-    "url": "https://dev.to/thor_r_b854e6404e74a09402/learning-how-neural-networks-work-by-breaking-a-pixel-skull-3e1m",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgjbj3gda0b9ftwwdhge.png",
-    "author": "Thor R",
-    "publishedAt": "2026-12-17T16:35:22Z",
-    "tags": [
-      "javascript",
-      "beginners",
-      "machinelearning",
-      "creativecoding"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295262",
-    "source": "DEV.TO",
-    "sourceId": "5295262",
-    "desk": "ai",
-    "title": "Gemini Live Duplex: The AI That Listens While It Talks, Explained 101 to PhD",
-    "excerpt": "Google's first full-duplex model can see, listen and talk at the same time. How overlap, backchannels, session-time billing and consent actually work — and why silence costs $0.09 a minute.",
-    "url": "https://iamnishantrai.github.io/gemini-live-duplex/",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F089fxnu6m5cvmyhfk495.png",
-    "author": "Nishant Rai",
-    "publishedAt": "2026-12-17T16:31:50Z",
-    "tags": [
-      "ai",
-      "machinelearning",
-      "llm",
-      "agents"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295201",
-    "source": "DEV.TO",
-    "sourceId": "5295201",
-    "desk": "ai",
-    "title": "# When Should We Reuse a Correction Saved With Hindsight?",
-    "excerpt": "“Escalate the train ticket” scored 0.6667 against “Escalate the payment ticket” in our local matcher....",
-    "url": "https://dev.to/ananth_dharmavarpu_6491f2/-when-should-we-reuse-a-correction-saved-with-hindsight-2551",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4umg4el6smn0fustcteu.png",
-    "author": "Ananth Dharmavarpu",
-    "publishedAt": "2026-12-17T16:25:22Z",
-    "tags": [
-      "agents",
-      "ai",
-      "llm",
-      "machinelearning"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295192",
-    "source": "DEV.TO",
-    "sourceId": "5295192",
-    "desk": "ai",
-    "title": "My Heart-Risk AI Remembers When It's Wrong",
-    "excerpt": "The problem: AI that forgets Picture a cardiologist seeing a patient for the third time. A...",
-    "url": "https://dev.to/jeevana_nanepalli_c7fda18/my-heart-risk-ai-remembers-when-its-wrong-2i96",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F94mxkdj7hq7gf94lc0o0.png",
-    "author": "Jeevana Nanepalli",
-    "publishedAt": "2026-12-17T16:24:13Z",
-    "tags": [
-      "ai",
-      "hackathon",
-      "machinelearning"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295166",
-    "source": "DEV.TO",
-    "sourceId": "5295166",
-    "desk": "ai",
-    "title": "Building an AI Incident Response Agent That Learns From Every Outage",
-    "excerpt": "An incident response system should do more than identify errors. It should understand why they...",
-    "url": "https://dev.to/esnakaridharani_6805946f/building-an-ai-incident-response-agent-that-learns-from-every-outage-8l7",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flg4qrcu00101h3kc47jg.png",
-    "author": "Esnakari.Dharani",
-    "publishedAt": "2026-12-17T16:21:01Z",
-    "tags": [
-      "ai",
-      "python",
-      "devops",
-      "machinelearning"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295146",
-    "source": "DEV.TO",
-    "sourceId": "5295146",
-    "desk": "ai",
-    "title": "# When Should We Reuse a Correction Saved With Hindsight?",
-    "excerpt": "“Escalate the train ticket” scored 0.6667 against “Escalate the payment ticket” in our local matcher....",
-    "url": "https://dev.to/ananth_dharmavarpu_6491f2/-when-should-we-reuse-a-correction-saved-with-hindsight-21ch",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3pjozzrg9xctsy2248rp.png",
-    "author": "Ananth Dharmavarpu",
-    "publishedAt": "2026-12-17T16:19:25Z",
-    "tags": [
-      "agents",
-      "ai",
-      "llm",
-      "machinelearning"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295145",
-    "source": "DEV.TO",
-    "sourceId": "5295145",
-    "desk": "ai",
-    "title": "Your AI agent has too much access",
-    "excerpt": "Most conversations about agent security start with the model: can it be tricked, can it be...",
-    "url": "https://web3web.com.br/en/blog/seu-agente-de-ia-tem-acesso-demais/",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn02t3761ubj8vz0zjk9o.png",
-    "author": "Wendel Assis Silva",
-    "publishedAt": "2026-12-17T16:19:11Z",
-    "tags": [
-      "ai",
-      "security",
-      "agents",
-      "mcp"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295079",
-    "source": "DEV.TO",
-    "sourceId": "5295079",
-    "desk": "ai",
-    "title": "How to Run an LLM Past Its Trained Context Length With YaRN",
-    "excerpt": "Running a model past its trained length breaks it, because its position signals reach values it never saw. YaRN slows only the slowest signals and leaves the fast ones alone. The model reads four times further and still knows which word came right be",
-    "url": "https://theaicommit.com/2026-12-10-how-to-run-an-llm-past-its-trained-context-length-with-yarn/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftheaicommit.com%2Fog%2F2026-12-10.png",
-    "author": "Mayur Agnani",
-    "publishedAt": "2026-12-17T16:09:45Z",
-    "tags": [
-      "ai",
-      "machinelearning",
-      "llm",
-      "softwareengineering"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295072",
-    "source": "DEV.TO",
-    "sourceId": "5295072",
-    "desk": "ai",
-    "title": "Tokenizers v1: editing the configuration does not update the encoder",
-    "excerpt": "Run a tiny local vocabulary through the new Python snapshot boundary, including truncation overrides and a save/load check.",
-    "url": "https://dev.to/panditshivam/tokenizers-v1-editing-the-configuration-does-not-update-the-encoder-553d",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frjjn2ixte1kbi78hnabr.png",
-    "author": "Shivam Dwivedi",
-    "publishedAt": "2026-12-17T16:08:52Z",
-    "tags": [
-      "python",
-      "tutorial",
-      "machinelearning",
-      "testing"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5295068",
-    "source": "DEV.TO",
-    "sourceId": "5295068",
-    "desk": "ai",
-    "title": "REPAIRLOOP AI",
-    "excerpt": "Building RepairLoop AI: Turning Stateless Electronics Diagnostics into Learning Multi-Agent Systems...",
-    "url": "https://dev.to/thota_manisha_30/repairloop-ai-4h8f",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5s16kdn3ani1zemwthz7.png",
-    "author": "Thota manisha",
-    "publishedAt": "2026-12-17T16:08:11Z",
-    "tags": [
-      "agents",
-      "ai",
-      "machinelearning",
-      "softwaredevelopment"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5288310",
-    "source": "DEV.TO",
-    "sourceId": "5288310",
-    "desk": "ai",
-    "title": "Naughty List: an OpenClaw Agent That Can Only Nuke What You Approve, Enforced by NVIDIA OpenShell",
-    "excerpt": "An OpenClaw agent checks a Google Cloud project against plain-English rules and deletes a bucket only after a human approves it. NVIDIA OpenShell enforces that in the sandbox, with Gemma 4 E4B on an 8 GB RTX 3050.",
-    "url": "https://dev.to/xbill/naughty-list-an-openclaw-agent-that-can-only-nuke-what-you-approve-enforced-by-nvidia-openshell-5134",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fnaughty-list%2Fmain%2Fdocs%2Farticle%2Fdevto-cover.96fcb4e0.jpg",
-    "author": "xbill",
-    "publishedAt": "2026-12-17T16:08:03Z",
-    "tags": [
-      "devchallenge",
-      "openclawchallenge",
-      "security",
-      "ai"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-4991513",
-    "source": "DEV.TO",
-    "sourceId": "4991513",
-    "desk": "ai",
-    "title": "The Test Was Green. Production Disagreed.",
-    "excerpt": "The Test Was Green. Production Disagreed. The suite passed. The field test broke the same...",
-    "url": "https://dev.to/debashish_ghosal/the-test-was-green-production-disagreed-3jgo",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl2f3k4vg3c3ljdfbk5kv.png",
-    "author": "Debashish Ghosal",
-    "publishedAt": "2026-12-17T16:00:00Z",
-    "tags": [
-      "discuss",
-      "ai",
-      "testing",
-      "devops"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5294966",
-    "source": "DEV.TO",
-    "sourceId": "5294966",
-    "desk": "ai",
-    "title": "Does learned lemma ranking beat greedy coverage? My frozen study says no",
-    "excerpt": "A checked theorem can have consequences that make later proofs easier. ProofRipple derives such...",
-    "url": "https://dev.to/nazeeh111/does-learned-lemma-ranking-beat-greedy-coverage-my-frozen-study-says-no-446",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv3ozdfyw5n4demftiq9p.png",
-    "author": "Nazeeh Abdul-Hadi",
-    "publishedAt": "2026-12-17T15:51:52Z",
-    "tags": [
-      "lean",
-      "machinelearning",
-      "theoremproving",
-      "opensource"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5294896",
-    "source": "DEV.TO",
-    "sourceId": "5294896",
-    "desk": "ai",
-    "title": "My AI assistant found five memories and said there was no previous incident",
-    "excerpt": "I was testing a checkout timeout when my dashboard gave me two different answers to the same...",
-    "url": "https://dev.to/ampellysricharangoud/my-ai-assistant-found-five-memories-and-said-there-was-no-previous-incident-242",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftzw99un4alqdd7knifl5.png",
-    "author": "AMPELLY SRI CHARAN",
-    "publishedAt": "2026-12-17T15:41:51Z",
-    "tags": [
-      "ai",
-      "machinelearning",
-      "webdev",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5294883",
-    "source": "DEV.TO",
-    "sourceId": "5294883",
-    "desk": "ai",
-    "title": "A desktop agent with 1,701 stars: how I'd check its clicks worked",
-    "excerpt": "Opensky clicks, types and scrolls on your desktop. A small Python check that grades the final screen, not the agent's own word that it is done.",
-    "url": "https://kestrelfield.hashnode.dev/a-desktop-agent-with-1-701-stars-how-i-d-check-its-clicks-worked",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.hashnode.com%2Fuploads%2Fcovers%2F6aceda2e79a9aae105350c7c%2F2d35b0f7-ed16-4a00-9fd6-6043e5101b4b.png",
-    "author": "kestrelfield",
-    "publishedAt": "2026-12-17T15:39:25Z",
-    "tags": [
-      "ai",
-      "machinelearning",
-      "python",
-      "aiagents"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5030065",
-    "source": "DEV.TO",
-    "sourceId": "5030065",
-    "desk": "ai",
-    "title": "I ran an AI support bot on a local model (here's what broke)",
-    "excerpt": "answerLoops is open source, which means the question \"could this run entirely on my own machine?\" has...",
-    "url": "https://answerloops.com/blog/run-an-ai-support-bot-on-a-local-model",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fym5jelge556wwpqodb9j.png",
-    "author": "Nathan Tarbert",
-    "publishedAt": "2026-12-17T15:30:59Z",
-    "tags": [
-      "ai",
-      "opensource",
-      "selfhosted",
-      "llm"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5294593",
-    "source": "DEV.TO",
-    "sourceId": "5294593",
-    "desk": "ai",
-    "title": "Which model reads old Russian records best: a test of LLM configurations on 18th-19th century handwriting",
-    "excerpt": "This article answers one question: which LLM reads old Russian handwritten documents best. I measured...",
-    "url": "https://verso-genealogy.github.io/articles/en/models/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpb164dxmtpltn5jcoe9l.jpg",
-    "author": "Dmitry",
-    "publishedAt": "2026-12-17T15:05:33Z",
-    "tags": [
-      "ai",
-      "llm",
-      "machinelearning",
-      "genealogy"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5178814",
-    "source": "DEV.TO",
-    "sourceId": "5178814",
-    "desk": "ai",
-    "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
-    "excerpt": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
-    "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F28inyymyo8ghr35xcggo.jpg",
-    "author": "Raju Dandigam",
-    "publishedAt": "2026-12-17T14:55:00Z",
-    "tags": [
-      "ai",
-      "gemini",
-      "testing",
-      "typescript"
-    ],
-    "readingMinutes": 5,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5294371",
-    "source": "DEV.TO",
-    "sourceId": "5294371",
-    "desk": "ai",
-    "title": "Building an English-Spanish dictionary from Wiktionary with an LLM, then letting reader lookups improve it",
-    "excerpt": "I'm building LectuLibre, a reader for people learning English through real books. Above each...",
-    "url": "https://lectulibre.com/blog/dictionary-that-learns",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz2z91m3s0fkwnzms8jbr.png",
-    "author": "Jacob",
-    "publishedAt": "2026-12-17T14:41:05Z",
-    "tags": [
-      "nlp",
-      "ai",
-      "machinelearning",
-      "showdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5294112",
-    "source": "DEV.TO",
-    "sourceId": "5294112",
-    "desk": "ai",
-    "title": "Training two code search models for $3 of Colab credits",
-    "excerpt": "On December 12 I typed this into Antigravity, with Gemini 4 Neon selected: we have $200 monthly...",
-    "url": "https://ilia.ws/blog/training-two-code-search-models-for-3-of-colab-credits",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwd94go3rm1hyxbwx4230.png",
-    "author": "Ilia Alshanetsky",
-    "publishedAt": "2026-12-17T14:08:01Z",
-    "tags": [
-      "ai",
-      "machinelearning",
-      "opensource",
-      "showdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5242894",
-    "source": "DEV.TO",
-    "sourceId": "5242894",
-    "desk": "ai",
-    "title": "Your Type Is Not Your Contract",
-    "excerpt": "What type systems guarantee, what they don't, and why the distinction matters. Here is a Java method...",
-    "url": "https://www.kenwalger.com/blog/ai-engineering/your-type-is-not-your-contract/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fampt4l6khpi98a8phopl.jpg",
-    "author": "Ken W Alger",
-    "publishedAt": "2026-12-17T14:07:00Z",
-    "tags": [
-      "typescript",
-      "programming",
-      "architecture",
-      "ai"
-    ],
-    "readingMinutes": 12,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5293629",
-    "source": "DEV.TO",
-    "sourceId": "5293629",
-    "desk": "ai",
-    "title": "I Blocked a URL for 528 AI Agents. The Error Message Decided What They Did Next",
-    "excerpt": "With a vague error, 81% of the agents that had a shell used it to read the page I had blocked. When the error also told them not to, none did.",
-    "url": "https://dev.to/sheharyar_malik/i-blocked-a-url-for-528-ai-agents-the-error-message-decided-what-they-did-next-58l1",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp5z83upo5b51jucoqqwe.png",
-    "author": "Sheharyar Malik",
-    "publishedAt": "2026-12-17T13:02:28Z",
-    "tags": [
-      "ai",
-      "security",
-      "agents",
-      "mcp"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5065870",
-    "source": "DEV.TO",
-    "sourceId": "5065870",
-    "desk": "ai",
-    "title": "Every build was a dependency upgrade. We froze ours when our agent left the allowlist.",
-    "excerpt": "On the morning of October 13, minutes after a deploy, my Claude Code session ran a read-only check on...",
-    "url": "https://dev.to/pierrelaurentmedori/every-build-was-a-dependency-upgrade-we-froze-ours-when-our-agent-left-the-allowlist-3oa0",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7u05n9zf45eo1yyjhfhn.png",
-    "author": "Pierre-Laurent Medori",
-    "publishedAt": "2026-12-17T12:51:30Z",
-    "tags": [
-      "python",
-      "devops",
-      "dependencies",
-      "ai"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5293498",
-    "source": "DEV.TO",
-    "sourceId": "5293498",
-    "desk": "ai",
-    "title": "Designing a Self-Learning AI Hardware Perceptron on an FPGA: RTL Architecture, Synthesis, and Edge Benchmarks",
-    "excerpt": "\"A deep-dive Register-Transfer Level (RTL) implementation and synthesis benchmark of an on-chip...",
-    "url": "https://dev.to/butool_fatimasyeda_6294f/designing-a-self-learning-ai-hardware-perceptron-on-an-fpga-rtl-architecture-synthesis-and-edge-3kn8",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwkkxs8tp9dj5lw0o3hoe.jpg",
-    "author": "Syeda",
-    "publishedAt": "2026-12-17T12:48:49Z",
-    "tags": [
-      "ai",
-      "architecture",
-      "machinelearning"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5293469",
-    "source": "DEV.TO",
-    "sourceId": "5293469",
-    "desk": "ai",
-    "title": "Running untrusted code in a DigitalOcean sandbox",
-    "excerpt": "Sooner or later most AI projects need to run code that nobody has read. A model writes a script, a...",
-    "url": "https://dev.to/remdore/running-untrusted-code-in-a-digitalocean-sandbox-35cd",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwhbl24nmdfxmf7tbsywx.png",
-    "author": "Remdore",
-    "publishedAt": "2026-12-17T12:40:08Z",
-    "tags": [
-      "digitalocean",
-      "security",
-      "devops",
-      "ai"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5289779",
-    "source": "DEV.TO",
-    "sourceId": "5289779",
-    "desk": "ai",
-    "title": "Votre assistant de code a besoin d'un harnais. Voici comment le monter",
-    "excerpt": "Votre assistant de code a livré une fonctionnalité en une heure. Le code est propre, les tests...",
-    "url": "https://dev.to/onepoint/votre-assistant-de-code-a-besoin-dun-harnais-voici-comment-le-monter-1lh1",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq0wxv442gu4ltt1i55au.png",
-    "author": "Patrice Eon",
-    "publishedAt": "2026-12-17T12:19:34Z",
-    "tags": [
-      "adventoftech2026",
-      "programming",
-      "agents",
-      "ai"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5293292",
-    "source": "DEV.TO",
-    "sourceId": "5293292",
-    "desk": "ai",
-    "title": "How to make your AI stop building slop (we tested 1,100 websites)",
-    "excerpt": "We tested 18 anti-slop skills and setups on 1,100 AI-built pages. One line in your CLAUDE.md beat most of them. The best setup per model, with costs.",
-    "url": "https://daily.dev/posts/one-claude-md-line-cuts-ai-design-slop-by-about-30--8iuqrlojg",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmedia.daily.dev%2Fimage%2Fupload%2Fs--nIZlUDJm--%2Ff_auto%2Fv1797428507%2Fugc%2Fagent_28849d86070e4c099c877ab6837c61f0_f9bde0b8-677d-4abc-ad1d-7a0290ae528f%3F_a%3DBAMAMiiw0",
-    "author": "Ido Shamun",
-    "publishedAt": "2026-12-17T12:15:56Z",
-    "tags": [
-      "ai",
-      "webdev",
-      "claude",
-      "frontend"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5293225",
-    "source": "DEV.TO",
-    "sourceId": "5293225",
-    "desk": "ai",
-    "title": "Would you use AI to change 1 line of code?",
-    "excerpt": "At This Pace, AI Is Indeed Going to Take Our Coding Jobs (We're Only Making It Easier) ...",
-    "url": "https://dev.to/canro91/would-you-use-ai-to-change-1-line-of-code-5h5g",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1q5pcpmb4z3zi4gqmmer.png",
-    "author": "Cesar Aguirre",
-    "publishedAt": "2026-12-17T12:07:58Z",
-    "tags": [
-      "ai",
-      "coding",
-      "discuss"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5292728",
-    "source": "DEV.TO",
-    "sourceId": "5292728",
-    "desk": "ai",
-    "title": "I traced 84 agent runs against our MCP server. The refusals were fine; the trouble was elsewhere",
-    "excerpt": "This is a submission for the Sentry Agent Tracing Challenge. I asked an agent to change the font of...",
-    "url": "https://dev.to/dsiacci/i-traced-84-agent-runs-against-our-mcp-server-the-refusals-were-fine-the-trouble-was-elsewhere-225a",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4hut6039bwsyvi3p5qzv.png",
-    "author": "Dominique Siacci",
-    "publishedAt": "2026-12-17T12:05:13Z",
-    "tags": [
-      "devchallenge",
-      "sentrychallenge",
-      "ai",
-      "mcp"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5292894",
-    "source": "DEV.TO",
-    "sourceId": "5292894",
-    "desk": "ai",
-    "title": "I Spent 3 Months Building an AI Security Defense — Then Found Out Its Core Mechanism Never Actually Worked",
-    "excerpt": "For weeks, the central feature of my AI agent security system, the thing it was named after, had been...",
-    "url": "https://dev.to/prasad_more_d41e4e4b89af5/i-spent-3-months-building-an-ai-security-defense-then-found-out-its-core-mechanism-never-actually-2pai",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjeleqrfyt4pgva9ot2lf.png",
-    "author": "Prasad More",
-    "publishedAt": "2026-12-17T11:21:19Z",
-    "tags": [
-      "ai",
-      "security",
-      "promptinjection",
-      "agenticai"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5292866",
-    "source": "DEV.TO",
-    "sourceId": "5292866",
-    "desk": "ai",
-    "title": "My agent's traces said its tool calls worked. The MCP server had failed 115 of 115.",
-    "excerpt": "This is a submission for the Sentry Agent Tracing Challenge. What I Built Tool Hospital...",
-    "url": "https://dev.to/malbolged/my-agents-traces-said-its-tool-calls-worked-the-mcp-server-had-failed-115-of-115-446f",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuyujr5l1x47on8hydez0.png",
-    "author": "Malbolged",
-    "publishedAt": "2026-12-17T11:17:46Z",
-    "tags": [
-      "devchallenge",
-      "sentrychallenge",
-      "ai",
-      "mcp"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5292830",
-    "source": "DEV.TO",
-    "sourceId": "5292830",
-    "desk": "ai",
-    "title": "LM Studio vs Ollama: Which Local LLM Tool?",
-    "excerpt": "LM Studio vs Ollama mostly comes down to how you like to work. LM Studio is a desktop app: you...",
-    "url": "https://antarstack.com/blog/lm-studio-vs-ollama",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F009ohxswlz8vswiuyx69.png",
-    "author": "Mihir kanzariya",
-    "publishedAt": "2026-12-17T11:13:05Z",
-    "tags": [
-      "llm",
-      "selfhosted",
-      "ai",
-      "machinelearning"
     ],
     "readingMinutes": null,
     "hasBody": false
