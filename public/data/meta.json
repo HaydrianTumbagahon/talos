@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T21:40:20.365Z",
+  "generatedAt": "2026-12-21T05:46:13.828Z",
   "sources": [
     {
-      "name": "Dev.to (mobile)",
+      "name": "Dev.to (ai)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (ai)",
+      "name": "Dev.to (mobile)",
       "ok": true,
       "count": 30
     },
@@ -22,27 +22,17 @@
       "count": 30
     },
     {
-      "name": "Dev.to (javascript)",
+      "name": "Dev.to (programming)",
       "ok": false,
       "count": 0
     },
     {
+      "name": "Dev.to (javascript)",
+      "ok": true,
+      "count": 30
+    },
+    {
       "name": "Dev.to (react)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Dev.to (programming)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (web development)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (artificial intelligence)",
       "ok": true,
       "count": 30
     },
@@ -52,12 +42,17 @@
       "count": 30
     },
     {
-      "name": "Hacker News (javascript)",
+      "name": "Hacker News (artificial intelligence)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Hacker News (browser)",
+      "name": "Hacker News (web development)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (javascript)",
       "ok": true,
       "count": 30
     },
@@ -72,14 +67,9 @@
       "count": 30
     },
     {
-      "name": "Eurogamer",
+      "name": "Hacker News (browser)",
       "ok": true,
-      "count": 40
-    },
-    {
-      "name": "Ars Technica Gaming",
-      "ok": true,
-      "count": 20
+      "count": 30
     },
     {
       "name": "What Hi-Fi",
@@ -95,6 +85,16 @@
       "name": "Engadget Audio",
       "ok": false,
       "count": 0
+    },
+    {
+      "name": "Eurogamer",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "name": "Ars Technica Gaming",
+      "ok": true,
+      "count": 20
     },
     {
       "name": "Rock Paper Shotgun",
