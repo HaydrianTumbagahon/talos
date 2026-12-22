@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:31:23.600Z",
+  "generatedAt": "2026-12-22T00:41:26.568Z",
   "sources": [
     {
       "name": "Dev.to (ai)",
@@ -12,22 +12,22 @@
       "count": 30
     },
     {
-      "name": "Dev.to (webdev)",
-      "ok": true,
-      "count": 30
-    },
-    {
       "name": "Dev.to (machinelearning)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (javascript)",
-      "ok": false,
-      "count": 0
+      "name": "Dev.to (programming)",
+      "ok": true,
+      "count": 30
     },
     {
-      "name": "Dev.to (programming)",
+      "name": "Dev.to (webdev)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Dev.to (javascript)",
       "ok": true,
       "count": 30
     },
@@ -42,17 +42,17 @@
       "count": 30
     },
     {
+      "name": "Hacker News (web development)",
+      "ok": true,
+      "count": 30
+    },
+    {
       "name": "Hacker News (mobile development)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Hacker News (machine learning)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (web development)",
+      "name": "Hacker News (javascript)",
       "ok": true,
       "count": 30
     },
@@ -62,7 +62,7 @@
       "count": 30
     },
     {
-      "name": "Hacker News (javascript)",
+      "name": "Hacker News (machine learning)",
       "ok": true,
       "count": 30
     },
@@ -82,12 +82,12 @@
       "count": 20
     },
     {
-      "name": "What Hi-Fi",
+      "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 40
     },
     {
-      "name": "Rock Paper Shotgun",
+      "name": "What Hi-Fi",
       "ok": true,
       "count": 40
     },
