@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T14:09:53.029Z",
+  "generatedAt": "2026-12-22T23:11:51.659Z",
   "sources": [
     {
-      "name": "Dev.to (ai)",
+      "name": "Dev.to (mobile)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (mobile)",
+      "name": "Dev.to (ai)",
       "ok": true,
       "count": 30
     },
@@ -22,17 +22,22 @@
       "count": 30
     },
     {
+      "name": "Dev.to (javascript)",
+      "ok": false,
+      "count": 0
+    },
+    {
       "name": "Dev.to (programming)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (javascript)",
+      "name": "Dev.to (react)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (react)",
+      "name": "Hacker News (artificial intelligence)",
       "ok": true,
       "count": 30
     },
@@ -47,7 +52,7 @@
       "count": 30
     },
     {
-      "name": "Hacker News (artificial intelligence)",
+      "name": "Hacker News (machine learning)",
       "ok": true,
       "count": 30
     },
@@ -58,11 +63,6 @@
     },
     {
       "name": "Hacker News (javascript)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (machine learning)",
       "ok": true,
       "count": 30
     },
