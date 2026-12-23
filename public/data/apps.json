@@ -1,5 +1,385 @@
 [
   {
+    "id": "devto-5345235",
+    "source": "DEV.TO",
+    "sourceId": "5345235",
+    "desk": "apps",
+    "title": "Direct flash at 25–100 cm: inverse-square falloff across the face, specular sheen, and why auto exposure hides the clipping",
+    "excerpt": "Direct flash at 25–100 cm: inverse-square falloff across the face, specular sheen, and why...",
+    "url": "https://dev.to/chobonggi3/direct-flash-at-25-100-cm-inverse-square-falloff-across-the-face-specular-sheen-and-why-auto-2ce0",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgzmsf5yobbgep566n83m.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-23T05:51:11Z",
+    "tags": [
+      "android",
+      "python",
+      "mobile",
+      "science"
+    ],
+    "readingMinutes": 6,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5345227",
+    "source": "DEV.TO",
+    "sourceId": "5345227",
+    "desk": "apps",
+    "title": "How Do Taxi Booking Apps Work? Understanding the Technology Behind Them",
+    "excerpt": "A taxi booking app looks simple from the outside. You tap a button, a car arrives. Underneath, four...",
+    "url": "https://dev.to/anubhavm/how-do-taxi-booking-apps-work-understanding-the-technology-behind-them-2k7o",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc3vvvpn1ojgc6m1s9diz.jpg",
+    "author": "Anubhav Mathur",
+    "publishedAt": "2026-12-23T05:49:31Z",
+    "tags": [
+      "architecture",
+      "backend",
+      "mobile",
+      "systemdesign"
+    ],
+    "readingMinutes": 5,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5345226",
+    "source": "DEV.TO",
+    "sourceId": "5345226",
+    "desk": "apps",
+    "title": "White text on a dark sign: a global threshold reads the background, and a polarity-aware Sauvola fixes it (measured)",
+    "excerpt": "White text on a dark sign: a global threshold reads the background, and a polarity-aware...",
+    "url": "https://dev.to/chobonggi3/white-text-on-a-dark-sign-a-global-threshold-reads-the-background-and-a-polarity-aware-sauvola-5bl6",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4t0hptpukgojal3ybhk8.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-23T05:49:24Z",
+    "tags": [
+      "android",
+      "python",
+      "ocr",
+      "mobile"
+    ],
+    "readingMinutes": 4,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5345225",
+    "source": "DEV.TO",
+    "sourceId": "5345225",
+    "desk": "apps",
+    "title": "Apple guidelines 4.2.6, 4.3 and 2.5.19: fixing rejections for vibe-coded and Lovable mobile apps",
+    "excerpt": "Three guidelines that come up when vibe-coded apps are rejected, how to reply, other common rejection...",
+    "url": "https://vibescanhq.com/guides/apple-guideline-426-43-2519-vibe-coded-app-review",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiq6fntwtyugk0i3p0iuo.png",
+    "author": "VibeScanHQ",
+    "publishedAt": "2026-12-23T05:49:22Z",
+    "tags": [
+      "ios",
+      "appstore",
+      "mobile",
+      "vibecoding"
+    ],
+    "readingMinutes": 5,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5345091",
+    "source": "DEV.TO",
+    "sourceId": "5345091",
+    "desk": "apps",
+    "title": "I needed deep links for every app I built, so I made my own tool",
+    "excerpt": "A friend sends you a link to a sunrise walk, this Saturday at seven. You tap it. The app opens on its...",
+    "url": "https://dev.to/iamtahiralvi/i-needed-deep-links-for-every-app-i-built-so-i-made-my-own-tool-1ghe",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8fhnfhp9wspnebumo6i7.jpg",
+    "author": "Tahir Alvi",
+    "publishedAt": "2026-12-23T05:29:42Z",
+    "tags": [
+      "flutter",
+      "reactnative",
+      "mobile",
+      "firebase"
+    ],
+    "readingMinutes": 3,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5344945",
+    "source": "DEV.TO",
+    "sourceId": "5344945",
+    "desk": "apps",
+    "title": "Morning Affirmations Without Pausing Spotify",
+    "excerpt": "Same playlist. Sharper mind. Why the habit stuck when the spa tracks did not. I have downloaded at...",
+    "url": "https://medium.com/@zukmiapp/i-quit-every-affirmation-app-after-3-days-until-i-stopped-fighting-my-own-playlist-e8d87e951c65",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmmr0hbqcu0090e0v6obf.png",
+    "author": "Zukmi",
+    "publishedAt": "2026-12-23T05:11:49Z",
+    "tags": [
+      "productivity",
+      "android",
+      "showdev",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5344794",
+    "source": "DEV.TO",
+    "sourceId": "5344794",
+    "desk": "apps",
+    "title": "The sharpness slider is a halo generator: measuring unsharp mask on skin at 0.5x, 1.0x and 1.5x",
+    "excerpt": "The sharpness slider is a halo generator: measuring unsharp mask on skin at 0.5×, 1.0× and...",
+    "url": "https://dev.to/chobonggi3/the-sharpness-slider-is-a-halo-generator-measuring-unsharp-mask-on-skin-at-05x-10x-and-15x-356m",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7nk9u2akei97ffntaoo9.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-23T04:46:29Z",
+    "tags": [
+      "android",
+      "python",
+      "mobile",
+      "science"
+    ],
+    "readingMinutes": 6,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5344786",
+    "source": "DEV.TO",
+    "sourceId": "5344786",
+    "desk": "apps",
+    "title": "One threshold does not fit a Korean sign: Otsu vs Sauvola on uneven light, measured in ink recall",
+    "excerpt": "One threshold does not fit a Korean sign: Otsu vs Sauvola on uneven light, measured in ink...",
+    "url": "https://dev.to/chobonggi3/one-threshold-does-not-fit-a-korean-sign-otsu-vs-sauvola-on-uneven-light-measured-in-ink-recall-448p",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftb8iqf8k8yohmcts2u4b.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-23T04:44:28Z",
+    "tags": [
+      "android",
+      "python",
+      "ocr",
+      "mobile"
+    ],
+    "readingMinutes": 6,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5344779",
+    "source": "DEV.TO",
+    "sourceId": "5344779",
+    "desk": "apps",
+    "title": "24 skills, 4 slots: letting players see whether their build links",
+    "excerpt": "My wuxia idle RPG, Murim Gaeup: Raise Your Sect, has 24 martial arts. The sect leader can equip four...",
+    "url": "https://dev.to/husband_sk/24-skills-4-slots-letting-players-see-whether-their-build-links-501p",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F06acpxffw1c3o7emkgdg.jpg",
+    "author": "HUSBAND SK",
+    "publishedAt": "2026-12-23T04:43:06Z",
+    "tags": [
+      "gamedev",
+      "indiegame",
+      "design",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5344576",
+    "source": "DEV.TO",
+    "sourceId": "5344576",
+    "desk": "apps",
+    "title": "Building a Vietnamese Lunar Calendar App with Expo",
+    "excerpt": "Tết, the Vietnamese New Year, usually falls on the same day as Chinese New Year. In 1985 it came a...",
+    "url": "https://dev.to/truongduyng/building-a-vietnamese-lunar-calendar-app-with-expo-58ka",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6h5zzllg9sdr01r537kq.png",
+    "author": "Duy Nguyen",
+    "publishedAt": "2026-12-23T04:15:43Z",
+    "tags": [
+      "reactnative",
+      "expo",
+      "typescript",
+      "mobile"
+    ],
+    "readingMinutes": 6,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5344258",
+    "source": "DEV.TO",
+    "sourceId": "5344258",
+    "desk": "apps",
+    "title": "Grey-world auto white balance on a portrait: why a green plant turns skin magenta and a blue wall turns it yellow",
+    "excerpt": "Grey-world auto white balance on a portrait: why a green plant turns skin magenta and a blue...",
+    "url": "https://dev.to/chobonggi3/grey-world-auto-white-balance-on-a-portrait-why-a-green-plant-turns-skin-magenta-and-a-blue-wall-5hmc",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fomw7fy9e95pc3ybv0hjc.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-23T03:16:14Z",
+    "tags": [
+      "android",
+      "python",
+      "mobile",
+      "science"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5344241",
+    "source": "DEV.TO",
+    "sourceId": "5344241",
+    "desk": "apps",
+    "title": "Shrinking a menu photo before OCR: sRGB vs linear-light resampling and the 12-pixel floor for Hangul",
+    "excerpt": "Shrinking a menu photo before OCR: sRGB vs linear-light resampling and the 12-pixel floor...",
+    "url": "https://dev.to/chobonggi3/shrinking-a-menu-photo-before-ocr-srgb-vs-linear-light-resampling-and-the-12-pixel-floor-for-hangul-36jd",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwf7uom5f2rjzmudebdaq.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-23T03:13:31Z",
+    "tags": [
+      "android",
+      "python",
+      "ocr",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5175509",
+    "source": "DEV.TO",
+    "sourceId": "5175509",
+    "desk": "apps",
+    "title": "Shipping a Flutter App in 4 Languages: Catching Missing ARB Keys with Tests",
+    "excerpt": "Part 5 of building Habit Haven, an offline-first Flutter habit tracker. Habit Haven ships in...",
+    "url": "https://blog.vietprohub.com/posts/habit-haven-05-arb-4-languages/",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F818zip53wqp4a55wo5l2.png",
+    "author": "VietDev Japan",
+    "publishedAt": "2026-12-23T03:06:57Z",
+    "tags": [
+      "flutter",
+      "i18n",
+      "testing",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5175503",
+    "source": "DEV.TO",
+    "sourceId": "5175503",
+    "desk": "apps",
+    "title": "3 Traps in Flutter Local Notifications: IDs, Time Zones and Permissions",
+    "excerpt": "Part 4 of building Habit Haven, an offline-first Flutter habit tracker. Reminders are a habit app's...",
+    "url": "https://blog.vietprohub.com/posts/habit-haven-04-local-notifications/",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4y74b7i8k6xwqkq134wf.png",
+    "author": "VietDev Japan",
+    "publishedAt": "2026-12-23T03:06:37Z",
+    "tags": [
+      "flutter",
+      "android",
+      "ios",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5175501",
+    "source": "DEV.TO",
+    "sourceId": "5175501",
+    "desk": "apps",
+    "title": "Never Grant XP Twice: Idempotent Rewards on Top of Hive (No Transactions)",
+    "excerpt": "Part 3 of building Habit Haven, an offline-first Flutter habit tracker. Completing a habit earns XP,...",
+    "url": "https://blog.vietprohub.com/posts/habit-haven-03-idempotent-rewards/",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw5vi3dwmycq4zfy1cfed.png",
+    "author": "VietDev Japan",
+    "publishedAt": "2026-12-23T03:06:19Z",
+    "tags": [
+      "flutter",
+      "architecture",
+      "gamedev",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5175496",
+    "source": "DEV.TO",
+    "sourceId": "5175496",
+    "desk": "apps",
+    "title": "Is Your Streak Counter Broken by Daylight Saving Time? Handling Dates Correctly in Flutter",
+    "excerpt": "Part 2 of building Habit Haven, an offline-first Flutter habit tracker, with Claude Code. This time:...",
+    "url": "https://blog.vietprohub.com/posts/habit-haven-02-streak-dst/",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvv3fmk1hitn8jibxs7ck.png",
+    "author": "VietDev Japan",
+    "publishedAt": "2026-12-23T03:06:01Z",
+    "tags": [
+      "flutter",
+      "dart",
+      "datetime",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5344100",
+    "source": "DEV.TO",
+    "sourceId": "5344100",
+    "desk": "apps",
+    "title": "Stop Rebuilding Flutter Camera Boilerplate: Build a Clean, Reusable Starter Kit (Full Walkthrough)",
+    "excerpt": "Every time you start a Flutter project that needs a camera, you end up writing the exact same...",
+    "url": "https://dev.to/prudence_korir_/stop-rebuilding-flutter-camera-boilerplate-build-a-clean-reusable-starter-kit-full-walkthrough-4ak0",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbii20l7dzjzc0x7lgeuc.jpeg",
+    "author": "PRUDENCE KORIR",
+    "publishedAt": "2026-12-23T02:47:40Z",
+    "tags": [
+      "flutter",
+      "dart",
+      "mobile",
+      "opensource"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5343611",
+    "source": "DEV.TO",
+    "sourceId": "5343611",
+    "desk": "apps",
+    "title": "Why a bright window drags your face down 1.7 stops: simulating average, centre-weighted and face-tap metering for backlit selfies",
+    "excerpt": "Why a bright window drags your face down 1.7 stops: simulating average, centre-weighted and...",
+    "url": "https://dev.to/chobonggi3/why-a-bright-window-drags-your-face-down-17-stops-simulating-average-centre-weighted-and-26l4",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu1c15uj6ngj62w5056z2.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-23T01:21:47Z",
+    "tags": [
+      "android",
+      "python",
+      "mobile",
+      "science"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5343595",
+    "source": "DEV.TO",
+    "sourceId": "5343595",
+    "desk": "apps",
+    "title": "How much glare on a laminated menu wipes out Korean text: a linear-light contrast simulation before on-device OCR",
+    "excerpt": "How much glare on a laminated menu wipes out Korean text: a linear-light contrast simulation...",
+    "url": "https://dev.to/chobonggi3/how-much-glare-on-a-laminated-menu-wipes-out-korean-text-a-linear-light-contrast-simulation-before-33nn",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1estyzxxy4fv9t5ihcu0.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-23T01:18:20Z",
+    "tags": [
+      "android",
+      "python",
+      "ocr",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
     "id": "devto-5342991",
     "source": "DEV.TO",
     "sourceId": "5342991",
@@ -76,8 +456,8 @@
       "testing",
       "reactnative"
     ],
-    "readingMinutes": 9,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5342681",
@@ -214,8 +594,8 @@
       "mobile",
       "startup"
     ],
-    "readingMinutes": 3,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5342203",
@@ -234,8 +614,8 @@
       "mobile",
       "ios"
     ],
-    "readingMinutes": 5,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5342287",
@@ -354,8 +734,8 @@
       "mobile",
       "ux"
     ],
-    "readingMinutes": 3,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5341911",
@@ -414,8 +794,8 @@
       "mobile",
       "opensource"
     ],
-    "readingMinutes": 2,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5341648",
@@ -434,8 +814,8 @@
       "android",
       "ios"
     ],
-    "readingMinutes": 2,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5341539",
@@ -573,8 +953,8 @@
       "api",
       "mobile"
     ],
-    "readingMinutes": 8,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5341114",
@@ -913,8 +1293,8 @@
       "android",
       "ios"
     ],
-    "readingMinutes": 16,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5198704",
@@ -1611,386 +1991,6 @@
       "mobile",
       "performance",
       "streaming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5336323",
-    "source": "DEV.TO",
-    "sourceId": "5336323",
-    "desk": "apps",
-    "title": "Every CSV Line Allocated an Array I Barely Touched",
-    "excerpt": "The span-based split enumerator parses a delimited line with zero allocations, right up until you need the fields as strings and the substrings come straight back. I measured all three paths on .NET 10.",
-    "url": "https://dev.to/ssukhpinder/every-csv-line-allocated-an-array-i-barely-touched-2ab5",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhcahjtbvvjjpw0nikwxg.png",
-    "author": "Sukhpinder Singh",
-    "publishedAt": "2026-12-22T08:15:15Z",
-    "tags": [
-      "csharp",
-      "dotnet",
-      "programming",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5336192",
-    "source": "DEV.TO",
-    "sourceId": "5336192",
-    "desk": "apps",
-    "title": "When a Flutter store price disagrees with Money, hide derived labels",
-    "excerpt": "A German buyer opens the paywall and sees 29,99 € a year. Under it, the badge says Save 50%, and the...",
-    "url": "https://dev.to/stephencolor/when-a-flutter-store-price-disagrees-with-money-hide-derived-labels-1fpe",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3eevvn40akdkmxjyq4fy.png",
-    "author": "Stephen Color",
-    "publishedAt": "2026-12-22T07:58:16Z",
-    "tags": [
-      "flutter",
-      "dart",
-      "architecture",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5335979",
-    "source": "DEV.TO",
-    "sourceId": "5335979",
-    "desk": "apps",
-    "title": "I Made My C++ CSV Parser Faster by Copying More Data",
-    "excerpt": "AI Disclosure: I used ChatGPT to turn benchmark results into graphs, summarize an existing unit test,...",
-    "url": "https://dev.to/vincela9/i-made-my-c-csv-parser-faster-by-copying-more-data-2lg5",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6co3oxnoqewjmwnbhmix.png",
-    "author": "Vincent La",
-    "publishedAt": "2026-12-22T07:54:14Z",
-    "tags": [
-      "cpp",
-      "performance",
-      "programming",
-      "showdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5335978",
-    "source": "DEV.TO",
-    "sourceId": "5335978",
-    "desk": "apps",
-    "title": "India ka apna social media app, PIN code ke aadhar par social media: Keeping a Video Feed Stable on Low-End Android",
-    "excerpt": "Building India ka apna social media app means building for the phones people actually have. PinPok is...",
-    "url": "https://dev.to/ramkeshgurjar/india-ka-apna-social-media-app-pin-code-ke-aadhar-par-social-media-keeping-a-video-feed-stable-on-40on",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdokrzyqevybv4szvuwp3.png",
-    "author": "Ramkesh Gurjar",
-    "publishedAt": "2026-12-22T07:31:53Z",
-    "tags": [
-      "android",
-      "mobile",
-      "performance",
-      "startup"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5335893",
-    "source": "DEV.TO",
-    "sourceId": "5335893",
-    "desk": "apps",
-    "title": "Native, Flutter or React Native? How to Pick a Stack for Your First Mobile App in 2026",
-    "excerpt": "Founders often ask us which framework to build on before they have validated the product. The honest...",
-    "url": "https://dev.to/synarion_it_solutions/native-flutter-or-react-native-how-to-pick-a-stack-for-your-first-mobile-app-in-2026-2g3k",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa7ziptr475poffurfqrj.png",
-    "author": "Synarion IT Solutions",
-    "publishedAt": "2026-12-22T07:24:23Z",
-    "tags": [
-      "flutter",
-      "mobile",
-      "reactnative",
-      "startup"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5335792",
-    "source": "DEV.TO",
-    "sourceId": "5335792",
-    "desk": "apps",
-    "title": "The Lock That Quietly Downgraded Itself to Monitor",
-    "excerpt": "I benchmarked .NET 9's System.Threading.Lock against the classic lock (object), uncontended and contended, and found out how one object-typed reference silently drops you back to Monitor.",
-    "url": "https://dev.to/ssukhpinder/the-lock-that-quietly-downgraded-itself-to-monitor-1kn3",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhce0lezl4zojzri0kqya.png",
-    "author": "Sukhpinder Singh",
-    "publishedAt": "2026-12-22T07:16:15Z",
-    "tags": [
-      "csharp",
-      "dotnet",
-      "programming",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5335386",
-    "source": "DEV.TO",
-    "sourceId": "5335386",
-    "desk": "apps",
-    "title": "How Do You Onboard Drivers in a Ride-Hailing App? Verification, Documents, and the Approval Flow That Keeps Riders Safe",
-    "excerpt": "Quick answer: Onboard drivers in stages — phone OTP first, then identity and vehicle documents, then...",
-    "url": "https://dev.to/mohsinabid/how-do-you-onboard-drivers-in-a-ride-hailing-app-verification-documents-and-the-approval-flow-53lj",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftj2gpa958ppnwbubpm2i.jpg",
-    "author": "Mohsin Abid",
-    "publishedAt": "2026-12-22T06:31:40Z",
-    "tags": [
-      "flutter",
-      "mobile",
-      "startup",
-      "discuss"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5335382",
-    "source": "DEV.TO",
-    "sourceId": "5335382",
-    "desk": "apps",
-    "title": "A Release Checklist for Client Mobile Apps (React Native and Flutter)",
-    "excerpt": "Most mobile app projects lose time at the very end, not the start. The app works on the developer's...",
-    "url": "https://dev.to/sushil_barwal_5981fe7efc0/a-release-checklist-for-client-mobile-apps-react-native-and-flutter-1h9l",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fun4c7k07smyrd5afn9bg.png",
-    "author": "Sushil Barwal",
-    "publishedAt": "2026-12-22T06:31:14Z",
-    "tags": [
-      "reactnative",
-      "flutter",
-      "mobile",
-      "android"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5331256",
-    "source": "DEV.TO",
-    "sourceId": "5331256",
-    "desk": "apps",
-    "title": "Your Flake Rate Is 0.1%. Your PRs Are Red 63% of the Time 🧪",
-    "excerpt": "One formula explains why rare flaky tests block most PRs, rerun-until-green trains bad habits, quarantine with attribution fixes CI.",
-    "url": "https://dev.to/aheadkit/your-flake-rate-is-01-your-prs-are-red-63-of-the-time-301",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5geoq0cqg8cealfcxc12.jpg",
-    "author": "AheadKit",
-    "publishedAt": "2026-12-22T06:30:00Z",
-    "tags": [
-      "programming",
-      "discuss",
-      "testing",
-      "devops"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5335280",
-    "source": "DEV.TO",
-    "sourceId": "5335280",
-    "desk": "apps",
-    "title": "Notes on running a 33-joint pose comparison on the phone: privacy, latency and battery",
-    "excerpt": "When I started building Mirrostep, a cover dance practice app, the first question was not \"which...",
-    "url": "https://dev.to/mirrostep/notes-on-running-a-33-joint-pose-comparison-on-the-phone-privacy-latency-and-battery-4j1n",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgz7twhm2jkspdtptzsa7.png",
-    "author": "Mirrostep",
-    "publishedAt": "2026-12-22T06:16:31Z",
-    "tags": [
-      "mobile",
-      "privacy",
-      "ios",
-      "android"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5335211",
-    "source": "DEV.TO",
-    "sourceId": "5335211",
-    "desk": "apps",
-    "title": "My SMS forwarder kept working on my phone and silently dying on everyone else's",
-    "excerpt": "Last week someone emailed me: \"RelayON stopped forwarding. There's nothing in History.\" The app was...",
-    "url": "https://dev.to/relayon_dev/my-sms-forwarder-kept-working-on-my-phone-and-silently-dying-on-everyone-elses-33dn",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh24i8rxts520mzi85o7o.png",
-    "author": "RelayON",
-    "publishedAt": "2026-12-22T06:07:57Z",
-    "tags": [
-      "android",
-      "mobile",
-      "kotlin",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5335168",
-    "source": "DEV.TO",
-    "sourceId": "5335168",
-    "desk": "apps",
-    "title": "TypeScript `using` With `AsyncDisposable` in Test Suites: Teardown Without `afterEach` Boilerplate",
-    "excerpt": "Learn how TypeScript's await using and AsyncDisposable eliminate afterEach boilerplate in Vitest test suites by tying resource teardown to scope rather than test runner hooks.",
-    "url": "https://jsmanifest.com/typescript-using-asyncdisposable-test-teardown",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Femzvxuokuqzdkmyrzfut.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog%2Fposts%2Ftypescript-using-asyncdisposable-test-teardown%2Fthumbnail.png",
-    "author": "jsmanifest",
-    "publishedAt": "2026-12-22T06:03:31Z",
-    "tags": [
-      "typescript",
-      "programming",
-      "javascript",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5269495",
-    "source": "DEV.TO",
-    "sourceId": "5269495",
-    "desk": "apps",
-    "title": "Scaling a React Native HR App From 3K to 12K+ Monthly Active Users",
-    "excerpt": "Employees rarely choose their HR software. Their company picks it, sends an invite email, and expects...",
-    "url": "https://ibii.dev/writing/scaling-react-native-hr-app-3k-to-12k-users",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9dhq43r4u90wrvtuh4k5.png",
-    "author": "Ibrahim Memon",
-    "publishedAt": "2026-12-22T06:01:31Z",
-    "tags": [
-      "reactnative",
-      "mobile",
-      "javascript",
-      "ux"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5334943",
-    "source": "DEV.TO",
-    "sourceId": "5334943",
-    "desk": "apps",
-    "title": "Guideline 2.1 Information Needed: A Reply Checklist",
-    "excerpt": "Guideline 2.1 Information Needed means App Review lacks something, often a demo account. Here is how to reply in App Store Connect.",
-    "url": "https://extensionbooster.net/blog/app-store-guideline-2-1-information-needed/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1586953208448-b95a79798f07%3Fw%3D1200%26h%3D630%26fit%3Dcrop",
-    "author": "ExtensionBooster",
-    "publishedAt": "2026-12-22T05:35:45Z",
-    "tags": [
-      "ios",
-      "appstore",
-      "mobile",
-      "tutorial"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5334872",
-    "source": "DEV.TO",
-    "sourceId": "5334872",
-    "desk": "apps",
-    "title": "Google Play Closed Testing: A 14-Day Plan for 12 Testers That Holds Up",
-    "excerpt": "If you opened your personal Google Play developer account after 13 November 2023, you cannot go...",
-    "url": "https://www.fynotechnologies.com/blog/google-play-closed-testing-requirement/",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo8snuk7fwt9sg6qoi2xe.png",
-    "author": "Fyno Technologies SMC-Private Limited",
-    "publishedAt": "2026-12-22T05:28:24Z",
-    "tags": [
-      "android",
-      "mobile",
-      "startup",
-      "androiddev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5334574",
-    "source": "DEV.TO",
-    "sourceId": "5334574",
-    "desk": "apps",
-    "title": "My first core dump, caused by one word",
-    "excerpt": "An Easy LeetCode problem gave me my first C++ core dump. The cause was one word, sizeof, and the...",
-    "url": "https://yashksaini.vercel.app/writings/my-first-core-dump-caused-by-one-word",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6pl6ix59r05n0t12zb8i.png",
-    "author": "Yash Kumar Saini",
-    "publishedAt": "2026-12-22T04:48:29Z",
-    "tags": [
-      "cpp",
-      "programming",
-      "systems",
-      "discuss"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5334190",
-    "source": "DEV.TO",
-    "sourceId": "5334190",
-    "desk": "apps",
-    "title": "Warm ceiling light, blue LEDs and the \"skin-tone filter\": measuring colour cast on six skin swatches",
-    "excerpt": "Warm ceiling light, blue LEDs and the \"skin-tone filter\": measuring colour cast on six skin...",
-    "url": "https://dev.to/chobonggi3/warm-ceiling-light-blue-leds-and-the-skin-tone-filter-measuring-colour-cast-on-six-skin-swatches-1i22",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkalrxtfy0paslwknhu9l.png",
-    "author": "Bonggi Cho",
-    "publishedAt": "2026-12-22T03:54:09Z",
-    "tags": [
-      "android",
-      "python",
-      "mobile",
-      "science"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5334182",
-    "source": "DEV.TO",
-    "sourceId": "5334182",
-    "desk": "apps",
-    "title": "JPEG quality or downscaling? What a forwarded sign photo loses before on-device OCR (measured)",
-    "excerpt": "JPEG quality or downscaling? What a forwarded sign photo loses before on-device OCR...",
-    "url": "https://dev.to/chobonggi3/jpeg-quality-or-downscaling-what-a-forwarded-sign-photo-loses-before-on-device-ocr-measured-23ek",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhzm5j5hmukb8w2h4q7vs.png",
-    "author": "Bonggi Cho",
-    "publishedAt": "2026-12-22T03:52:36Z",
-    "tags": [
-      "android",
-      "python",
-      "performance",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5333903",
-    "source": "DEV.TO",
-    "sourceId": "5333903",
-    "desk": "apps",
-    "title": "One architecture for four mobile platforms",
-    "excerpt": "AI coding agents made it cheap to ship the same feature on Android, iOS, Flutter and React Native....",
-    "url": "https://dev.to/kongxiaoan/-one-architecture-for-four-mobile-platforms-27bg",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4lkls4lssbd3mx7l3v0k.png",
-    "author": "Mick",
-    "publishedAt": "2026-12-22T03:05:39Z",
-    "tags": [
-      "ai",
-      "mobile",
-      "flutter",
-      "reactnative"
     ],
     "readingMinutes": null,
     "hasBody": false
