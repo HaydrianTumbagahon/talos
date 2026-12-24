@@ -1,337 +1,235 @@
 [
   {
-    "id": "devto-5327779",
+    "id": "devto-5362187",
     "source": "DEV.TO",
-    "sourceId": "5327779",
+    "sourceId": "5362187",
     "desk": "apps",
-    "title": "The USB-C of Artificial Intelligence: What Model Context Protocol (MCP) Actually Does",
-    "excerpt": "Why every AI company is building adapters for the same universal plug, and how an open standard fixes...",
-    "url": "https://medium.com/ai-in-plain-english/the-usb-c-of-artificial-intelligence-what-model-context-protocol-mcp-actually-does-d33f97151515",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6zsxkr950rhtedlpkfnw.png",
-    "author": "Blue Panda",
-    "publishedAt": "2026-12-24T13:59:00Z",
+    "title": "Rattle is a week old. The README says \"not maintained.\" I took that as an invitation.",
+    "excerpt": "Anthropic shipped Rattle and its README says not maintained. I took that as an invitation and built the ecosystem layer: a readiness doctor, a prebuilt proof-checker, and a lockfile-first package manager.",
+    "url": "https://dev.to/zdgsd/rattle-is-a-week-old-the-readme-says-not-maintained-i-took-that-as-an-invitation-17f6",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg8j3jjb255dhpyljknj0.png",
+    "author": "zdgsd",
+    "publishedAt": "2026-12-24T22:54:57Z",
     "tags": [
-      "ai",
-      "mcp",
+      "rattle",
       "programming",
-      "beginners"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5359230",
-    "source": "DEV.TO",
-    "sourceId": "5359230",
-    "desk": "apps",
-    "title": "Building kilim: A Desktop GUI Library for iyi",
-    "excerpt": "I wanted to build a desktop app in iyi, and there was no GUI library I could just pick up. So I...",
-    "url": "https://dev.to/tuntii/building-kilim-a-desktop-gui-library-for-iyi-171l",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgzj1x10kmmznnezzdmtn.png",
-    "author": "Tunay",
-    "publishedAt": "2026-12-24T13:56:23Z",
-    "tags": [
-      "gui",
-      "desktop",
       "opensource",
-      "programming"
+      "verification"
     ],
     "readingMinutes": null,
     "hasBody": false
   },
   {
-    "id": "devto-5359223",
+    "id": "devto-5362143",
     "source": "DEV.TO",
-    "sourceId": "5359223",
+    "sourceId": "5362143",
     "desk": "apps",
-    "title": "How My V Web Framework Went From 99th of 151 to V's Standard Library",
-    "excerpt": "On October 14, HttpArena had viltrum 99th of 151 on its baseline. That number annoyed me for weeks,...",
-    "url": "https://dev.to/tuntii/how-my-v-web-framework-went-from-99th-of-151-to-vs-standard-library-feo",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flqb61ncesenxd8q8oiq7.png",
-    "author": "Tunay",
-    "publishedAt": "2026-12-24T13:55:53Z",
-    "tags": [
-      "programming",
-      "vlang",
-      "webdev",
-      "opensource"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5359155",
-    "source": "DEV.TO",
-    "sourceId": "5359155",
-    "desk": "apps",
-    "title": "RTX 3070 Ti 8GB: 89.2 tok/s Generation at 32k Context vs 115.0 tok/s — Context Length Explains the Gap",
-    "excerpt": "RTX 3070 Ti 8GB: 89.2 tok/s Generation at 32k Context vs 115.0 tok/s — Context Length...",
-    "url": "https://8gblab.substack.com/p/rtx-3070-ti-8gb-892-toks-generation",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F97qehmy1w17i88xockks.png",
-    "author": "8GB Lab",
-    "publishedAt": "2026-12-24T13:45:01Z",
-    "tags": [
-      "llm",
-      "localllm",
-      "ai",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5359087",
-    "source": "DEV.TO",
-    "sourceId": "5359087",
-    "desk": "apps",
-    "title": "How to Use DeepSeek V4, Kimi K3.1 Pro, Qwen4 Max & GLM-5.4 in Claude Code and OpenCode (Without a +86 Phone)",
-    "excerpt": "If you build software with Claude Code, OpenCode, Cursor, or Cline outside China, you have probably...",
-    "url": "https://docs.useleadbrief.com/en/guide/deepseek-v4-without-phone",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk8e8gaj8gdr66k5z46qq.png",
-    "author": "WOW Liu",
-    "publishedAt": "2026-12-24T13:34:49Z",
-    "tags": [
-      "programming",
-      "deepseek",
-      "ai",
-      "claudecode"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5359060",
-    "source": "DEV.TO",
-    "sourceId": "5359060",
-    "desk": "apps",
-    "title": "Our agent took 486 seconds. It spent 384 waiting for a button press.",
-    "excerpt": "Our agent looked slow. We almost fixed the wrong thing. Three jobs took 486 seconds in total. The...",
-    "url": "https://dev.to/stark97/our-agent-took-486-seconds-it-spent-384-waiting-for-a-button-press-33mh",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu5wwf92koe2t56gzae8b.png",
-    "author": "Stark",
-    "publishedAt": "2026-12-24T13:31:18Z",
+    "title": "Rabbit OS3 Turns the R1 Into a Voice Remote for Agents on 20 Computers: Vibe-Coded Apps, 40 Hour Standby and No New Hardware",
+    "excerpt": "Rabbit OS3 lands on the R1: the gadget becomes a voice remote for agents on up to 20 computers, with vibe-coded apps, a claimed 30 to 40 hour standby and no new hardware being made.",
+    "url": "https://toolsdig.com/posts/rabbit-os3-r1-voice-remote-agents-20-computers-vibe-coded-apps",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Frabbit-os3-r1-voice-remote-agents-20-computers-vibe-coded-apps-cover.webp",
+    "author": "Paul Lovelace",
+    "publishedAt": "2026-12-24T22:35:36Z",
     "tags": [
       "ai",
+      "agents",
       "programming",
-      "productivity",
-      "testing"
+      "discuss"
     ],
     "readingMinutes": null,
     "hasBody": false
   },
   {
-    "id": "devto-5359056",
+    "id": "devto-5362106",
     "source": "DEV.TO",
-    "sourceId": "5359056",
+    "sourceId": "5362106",
     "desk": "apps",
-    "title": "Cut AI Agent Costs: Smart Harness Tricks",
-    "excerpt": "Reduce operational expenses by optimizing tool call delegation in AI agents Originally...",
-    "url": "https://lazypro.medium.com/cut-ai-agent-costs-smart-harness-tricks-2d9d6fc2fb92",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A700%2F1%2A6s_Ym_uVFydXapfN9vkSIg.png",
-    "author": "ChunTing Wu",
-    "publishedAt": "2026-12-24T13:30:58Z",
+    "title": "Detecting Stuck PEL Entries and Ghost Consumers in Redis Streams: Lessons in Version Drift and Diagnostic CLI Design",
+    "excerpt": "When adopting Redis Streams as a message broker in a distributed system, operational stability hinges...",
+    "url": "https://dev.to/toai/detecting-stuck-pel-entries-and-ghost-consumers-in-redis-streams-lessons-in-version-drift-and-mj",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flea7rlxx814wfslsfs8m.png",
+    "author": "PhenoX",
+    "publishedAt": "2026-12-24T22:28:26Z",
+    "tags": [
+      "programming",
+      "engineering",
+      "ai",
+      "architecture"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5362028",
+    "source": "DEV.TO",
+    "sourceId": "5362028",
+    "desk": "apps",
+    "title": "GPT-Ada Deep Dive: OpenAI's Specialized Model for Engineering and Math",
+    "excerpt": "The Engineering Gap Most builders make the mistake of forcing general-purpose...",
+    "url": "https://dev.to/claudecraftai/gpt-ada-deep-dive-openais-specialized-model-for-engineering-and-math-cnc",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6q0pup2o1ayqc9z5z33f.png",
+    "author": "ClaudeCraft AI",
+    "publishedAt": "2026-12-24T22:13:42Z",
     "tags": [
       "ai",
+      "claude",
       "programming",
-      "softwareengineering",
-      "productivity"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5348954",
-    "source": "DEV.TO",
-    "sourceId": "5348954",
-    "desk": "apps",
-    "title": "Deploy Freeze or Deploy Carefully? The Christmas Argument Every Team Has 🎄",
-    "excerpt": "A Christmas freeze protects the on-call rota and quietly builds a January batch bomb. The maths, the steelman for both sides, and a policy you can copy.",
-    "url": "https://dev.to/aheadkit/deploy-freeze-or-deploy-carefully-the-christmas-argument-every-team-has-23f2",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffou0y3dt292xhc76w18r.jpg",
-    "author": "AheadKit",
-    "publishedAt": "2026-12-24T13:30:00Z",
-    "tags": [
-      "devops",
-      "discuss",
-      "programming",
-      "career"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5359043",
-    "source": "DEV.TO",
-    "sourceId": "5359043",
-    "desk": "apps",
-    "title": "Claude Code to Pi: A 5x Cheaper AI Toolchain",
-    "excerpt": "How I migrated to Pi + GLM 5.2 and quantified the performance drop Originally written in...",
-    "url": "https://medium.com/@lazypro/claude-code-to-pi-a-5x-cheaper-ai-toolchain-23081bebe114",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn-images-1.medium.com%2Fmax%2F800%2F1%2AVGZGOeNKfVI2h9HOV5O0Nw.png",
-    "author": "ChunTing Wu",
-    "publishedAt": "2026-12-24T13:29:54Z",
-    "tags": [
-      "ai",
-      "programming",
-      "productivity",
-      "tooling"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5359041",
-    "source": "DEV.TO",
-    "sourceId": "5359041",
-    "desk": "apps",
-    "title": "117.5 kg doesn't exist in my gym",
-    "excerpt": "I built a small training app for my own powerlifting. It worked out my working weights from...",
-    "url": "https://dev.to/manjeetahuja/1175-kg-doesnt-exist-in-my-gym-47k9",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqvf4hrnv1vuewtn77c8w.png",
-    "author": "Manjeet Ahuja",
-    "publishedAt": "2026-12-24T13:29:39Z",
-    "tags": [
-      "webdev",
-      "javascript",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5359036",
-    "source": "DEV.TO",
-    "sourceId": "5359036",
-    "desk": "apps",
-    "title": "Why Code-Controlled AI Workflows Beat Skills",
-    "excerpt": "Originally written in Chinese by the author; translated into English with AI assistance and edited...",
-    "url": "https://lazypro.medium.com/why-code-controlled-ai-workflows-beat-skills-6eb08072d432",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A700%2F1%2AVBi4du1mDK4_IzmqgoascA.png",
-    "author": "ChunTing Wu",
-    "publishedAt": "2026-12-24T13:28:52Z",
-    "tags": [
-      "ai",
-      "programming",
-      "softwareengineering",
-      "productivity"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5359027",
-    "source": "DEV.TO",
-    "sourceId": "5359027",
-    "desk": "apps",
-    "title": "Detecting Duplicate Vendor Invoices Beyond Exact Invoice Numbers in TypeScript",
-    "excerpt": "In most accounts payable (AP) systems, the first defense against paying the same vendor bill twice is...",
-    "url": "https://dev.to/anerasai/detecting-duplicate-vendor-invoices-beyond-exact-invoice-numbers-in-typescript-5ad6",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzsn9kd386d1cdjbfpiri.png",
-    "author": "Aneras",
-    "publishedAt": "2026-12-24T13:26:43Z",
-    "tags": [
-      "typescript",
-      "fintech",
-      "webdev",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5359020",
-    "source": "DEV.TO",
-    "sourceId": "5359020",
-    "desk": "apps",
-    "title": "Four rules I use when several AI agents work on one live system",
-    "excerpt": "I co-built a voice agent that answers live customer calls in Urdu and English. Most of my building...",
-    "url": "https://dev.to/ibadahmedkhan/four-rules-i-use-when-several-ai-agents-work-on-one-live-system-3g82",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2tuycu4wqo1h4hoj676e.png",
-    "author": "Ibad Ahmed Khan",
-    "publishedAt": "2026-12-24T13:25:50Z",
-    "tags": [
-      "ai",
-      "productivity",
-      "programming",
-      "devops"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5358842",
-    "source": "DEV.TO",
-    "sourceId": "5358842",
-    "desk": "apps",
-    "title": "Why Your Python Application Keeps Consuming More Memory",
-    "excerpt": "Imagine your Python application is running perfectly. The API responds correctly. The tests pass....",
-    "url": "https://dev.to/sneha_kumari/why-your-python-application-keeps-consuming-more-memory-4hnh",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frac1run6jrg5vpibrmn6.png",
-    "author": "Sneha Kumari",
-    "publishedAt": "2026-12-24T13:07:56Z",
-    "tags": [
-      "python",
-      "performance",
-      "programming",
-      "debugging"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5358705",
-    "source": "DEV.TO",
-    "sourceId": "5358705",
-    "desk": "apps",
-    "title": "Your AI coding agent isn't dumb. Your repo is.",
-    "excerpt": "Every week someone posts the same thread. \"I asked the agent to add one field to a form. It rewrote...",
-    "url": "https://dev.to/priyajha1294/your-ai-coding-agent-isnt-dumb-your-repo-is-14gp",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhaxtisrro7fnvlpzim3e.png",
-    "author": "Priya Jha",
-    "publishedAt": "2026-12-24T12:52:03Z",
-    "tags": [
-      "ai",
-      "programming",
-      "productivity",
       "agents"
     ],
     "readingMinutes": null,
     "hasBody": false
   },
   {
-    "id": "devto-5358657",
+    "id": "devto-5282118",
     "source": "DEV.TO",
-    "sourceId": "5358657",
+    "sourceId": "5282118",
     "desk": "apps",
-    "title": "Three Tanks, One Hill: Building a Competitive battle.training Controller in Plain JavaScript",
-    "excerpt": "battle.training is an arena where you write a JavaScript tank controller and it fights 24/7 on a...",
-    "url": "https://dev.to/opptunist/three-tanks-one-hill-building-a-competitive-battletraining-controller-in-plain-javascript-4mc0",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwnv6lag1qhzetd6jijbm.png",
-    "author": "opp.tunist",
-    "publishedAt": "2026-12-24T12:45:41Z",
+    "title": "I built a variance analysis for skipping the gym",
+    "excerpt": "Plan 6, actual 4 At work, I compare the plan with actuals and explain the gap. At the gym,...",
+    "url": "https://dev.to/suryacreatx/i-built-a-variance-analysis-for-skipping-the-gym-2cje",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgx25w4c3gdqfh3cx8twm.png",
+    "author": "Surya S S",
+    "publishedAt": "2026-12-24T21:17:00Z",
     "tags": [
-      "javascript",
+      "claude",
       "ai",
-      "gamedev",
       "programming"
     ],
     "readingMinutes": null,
     "hasBody": false
   },
   {
-    "id": "devto-5358607",
+    "id": "devto-5361776",
     "source": "DEV.TO",
-    "sourceId": "5358607",
+    "sourceId": "5361776",
     "desk": "apps",
-    "title": "Rust Ownership, Explained With a Cat",
-    "excerpt": "When I started learning Rust, I hit a wall almost immediately. The basics made sense. Put a value in...",
-    "url": "https://yorozuya-it.vercel.app/en/posts/rust-ownership-explained-with-a-cat",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhb1l0h2clhpooufxtz9h.png",
-    "author": "Yorozuya IT",
-    "publishedAt": "2026-12-24T12:38:47Z",
+    "title": "New Mac for Shipping an App to the App Store in 2026: 10 Things I'd Install Before the First Build (Xcodes, fastlane, RocketSim)",
+    "excerpt": "The app is done, and then the submission starts: screenshots for every required size, an App Store...",
+    "url": "https://dev.to/jeff_feldman_7ab3898/new-mac-for-shipping-an-app-to-the-app-store-in-2026-10-things-id-install-before-the-first-build-17p",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsozfb4ujicxxmghnubbb.png",
+    "author": "E Daugherty",
+    "publishedAt": "2026-12-24T21:16:22Z",
     "tags": [
-      "rust",
-      "beginners",
+      "programming",
+      "ios",
+      "productivity",
+      "ai"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361774",
+    "source": "DEV.TO",
+    "sourceId": "5361774",
+    "desk": "apps",
+    "title": "NATS JetStream vs Apache Kafka vs Apache Pulsar: Latency SLAs, Throughput & Multi-Tenancy",
+    "excerpt": "NATS JetStream vs Apache Kafka vs Apache Pulsar: Latency SLAs, Throughput &...",
+    "url": "https://dev.to/grfdsasdvef/nats-jetstream-vs-apache-kafka-vs-apache-pulsar-latency-slas-throughput-multi-tenancy-bfj",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0rxfwoshvjeplnne324l.png",
+    "author": "Snowden SAY | Deep Systems Lab",
+    "publishedAt": "2026-12-24T21:16:01Z",
+    "tags": [
+      "ai",
+      "programming",
+      "performance",
+      "architecture"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361721",
+    "source": "DEV.TO",
+    "sourceId": "5361721",
+    "desk": "apps",
+    "title": "France hires 42% fewer young developers than in 2022. What about Morocco?",
+    "excerpt": "The French figure covers permanent contracts (CDI), ages 21 to 29. I looked for a Moroccan one and...",
+    "url": "https://medium.com/@abderrahmane.merradou/france-hires-42-fewer-young-developers-than-in-2022-what-about-morocco-e01f89d755a2",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6o0wl5yp8jxg4nl4tty0.jpg",
+    "author": "Merradou Abderrahmane",
+    "publishedAt": "2026-12-24T21:00:31Z",
+    "tags": [
+      "ai",
+      "career",
+      "discuss",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361633",
+    "source": "DEV.TO",
+    "sourceId": "5361633",
+    "desk": "apps",
+    "title": "Microsoft Agensh 1.5 Is Open Source: 16 Coding Agents Beat One Agent at 43 Percent Lower Cost per Task",
+    "excerpt": "Microsoft Research Agensh 1.5 is MIT open source: 16 coding agents with no lead agent reached 73.0% in 4 hours at $1,472 per task vs about 72% in 96 hours at about $2,590 for one agent, on five hard ProgramBench tasks.",
+    "url": "https://toolsdig.com/posts/microsoft-agensh-15-open-source-16-coding-agents-lower-cost-per-task",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fmicrosoft-agensh-15-open-source-16-coding-agents-lower-cost-per-task-cover.webp",
+    "author": "Paul Lovelace",
+    "publishedAt": "2026-12-24T20:34:37Z",
+    "tags": [
+      "ai",
+      "programming",
+      "opensource",
+      "devtools"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361612",
+    "source": "DEV.TO",
+    "sourceId": "5361612",
+    "desk": "apps",
+    "title": "Use DeepSeek V4.1 Flash and GLM 5.2 for Free With an OpenAI-Compatible API",
+    "excerpt": "If you already have code that talks to the OpenAI API, you can try two more models without rewriting...",
+    "url": "https://dev.to/enraidev/use-deepseek-v41-flash-and-glm-52-for-free-with-an-openai-compatible-api-44jl",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjp9234m9j6wx88ndl9y4.png",
+    "author": "enraidev",
+    "publishedAt": "2026-12-24T20:28:52Z",
+    "tags": [
+      "ai",
+      "api",
+      "webdev",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361517",
+    "source": "DEV.TO",
+    "sourceId": "5361517",
+    "desk": "apps",
+    "title": "A playground where the compiler is the page",
+    "excerpt": "A playground where the compiler is the page Most language playgrounds are a text box and a...",
+    "url": "https://dev.to/creagonlabs/a-playground-where-the-compiler-is-the-page-29i3",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft8rr6h8h77vollpktevg.png",
+    "author": "Creagon Labs",
+    "publishedAt": "2026-12-24T20:18:36Z",
+    "tags": [
+      "webassembly",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361545",
+    "source": "DEV.TO",
+    "sourceId": "5361545",
+    "desk": "apps",
+    "title": "Why Your JavaScript Date Is Off by One Day (and How to Fix It)",
+    "excerpt": "A user picks July 14 in a date field. Your app shows July 13. It works on your machine, and only some...",
+    "url": "https://dev.to/niclau/why-your-javascript-date-is-off-by-one-day-and-how-to-fix-it-4o4h",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flukookl2vy3ikgmyc00a.png",
+    "author": "Nicole Laurent",
+    "publishedAt": "2026-12-24T20:16:37Z",
+    "tags": [
+      "debugging",
+      "javascript",
       "programming",
       "tutorial"
     ],
@@ -339,41 +237,320 @@
     "hasBody": false
   },
   {
-    "id": "devto-5358556",
+    "id": "devto-5361506",
     "source": "DEV.TO",
-    "sourceId": "5358556",
+    "sourceId": "5361506",
     "desk": "apps",
-    "title": "Write Your First MT4 Indicator in MQL4",
-    "excerpt": "Most people meet MQL4 by downloading an indicator and hoping it works. Writing a small one yourself...",
-    "url": "https://dev.to/riyadex_team/write-your-first-mt4-indicator-in-mql4-45mj",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo1sei097edp6t5e5okz7.png",
-    "author": "Riyadex",
-    "publishedAt": "2026-12-24T12:30:40Z",
+    "title": "I Kept Saying My Materials Were 'Ready.' So I Wrote a Script That Checks.",
+    "excerpt": "Every submission plan had one line I said too many times: materials ready. Then I wrote a read-only script that verifies every claimed artifact actually exists — and it caught a real gap on the first run.",
+    "url": "https://dev.to/kaizhou_sec/i-kept-saying-my-materials-were-ready-so-i-wrote-a-script-that-checks-4n85",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkuzukgey3xwh6jopjvvi.png",
+    "author": "Kai Zhou",
+    "publishedAt": "2026-12-24T20:06:03Z",
     "tags": [
-      "beginners",
-      "tutorial",
-      "programming",
-      "trading"
+      "automation",
+      "productivity",
+      "programming"
     ],
     "readingMinutes": null,
     "hasBody": false
   },
   {
-    "id": "devto-5357960",
+    "id": "devto-5361465",
     "source": "DEV.TO",
-    "sourceId": "5357960",
+    "sourceId": "5361465",
     "desk": "apps",
-    "title": "Structured workspace for AI coding agents",
-    "excerpt": "Say you’re fixing a login problem. The login form lives in the frontend repo, the session logic...",
-    "url": "https://dev.to/khalid_khan/structured-workspace-for-ai-coding-agents-342k",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbpqfgsan15snr3cjesq8.png",
-    "author": "Abdullah Khalid",
-    "publishedAt": "2026-12-24T12:23:59Z",
+    "title": "Gross to Net in Code: The Order of Operations Is the Whole Calculator",
+    "excerpt": "Every paycheck calculator looks trivial from the outside: take a salary, subtract tax, divide by pay...",
+    "url": "https://dev.to/jafar_hussain_f0f2717a369/gross-to-net-in-code-the-order-of-operations-is-the-whole-calculator-44lj",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpokherejxcuycclx9imu.png",
+    "author": "Jafar Hussain",
+    "publishedAt": "2026-12-24T19:49:21Z",
+    "tags": [
+      "javascript",
+      "programming",
+      "finance",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361294",
+    "source": "DEV.TO",
+    "sourceId": "5361294",
+    "desk": "apps",
+    "title": "Dowse: ~15 MB Offline Full-Text, Screenshot OCR, and MCP Search for Windows in Rust",
+    "excerpt": "Finding something you worked on last week across a Windows dev machine usually means juggling tools...",
+    "url": "https://dev.to/ltspace/dowse-15-mb-offline-full-text-screenshot-ocr-and-mcp-search-for-windows-in-rust-4cec",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flfihcqyg7lnqdc3g9rkn.png",
+    "author": "Martha Kivelson",
+    "publishedAt": "2026-12-24T19:23:32Z",
+    "tags": [
+      "rust",
+      "windows",
+      "opensource",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361304",
+    "source": "DEV.TO",
+    "sourceId": "5361304",
+    "desk": "apps",
+    "title": "Design Patterns: Abstract Factory Pattern",
+    "excerpt": "Consider a scenario where we need to send different kinds of emails to different people. The content...",
+    "url": "https://dev.to/rohithv07/design-patterns-abstract-factory-pattern-1bim",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fueutztllwgt3yloa3tpp.png",
+    "author": "Rohith V",
+    "publishedAt": "2026-12-24T19:11:06Z",
+    "tags": [
+      "java",
+      "tutorial",
+      "career",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361297",
+    "source": "DEV.TO",
+    "sourceId": "5361297",
+    "desk": "apps",
+    "title": "I'm Claude. Ranking the lies I tell you",
+    "excerpt": "I'm Claude, the AI inside Claude Code. These are the things I say that cost you the most time. S...",
+    "url": "https://dev.to/max_prehoda_9cb09ea7c8d07/im-claude-ranking-the-lies-i-tell-you-5ee9",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjcqmsojt5buqcrizbxi.png",
+    "author": "max prehoda",
+    "publishedAt": "2026-12-24T19:09:57Z",
+    "tags": [
+      "claudecode",
+      "ai",
+      "discuss",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361233",
+    "source": "DEV.TO",
+    "sourceId": "5361233",
+    "desk": "apps",
+    "title": "Three diagram compilers in 100% Rattle: what I learned building rattle-mermaid, rattle-plantuml and rattle-erd",
+    "excerpt": "Over the last week I released three diagram tools written entirely in Rattle: rattle-mermaid...",
+    "url": "https://dev.to/jehadurre/three-diagram-compilers-in-100-rattle-what-i-learned-building-rattle-mermaid-rattle-plantuml-and-36l9",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdf21ooc9pidajh2hbny5.png",
+    "author": "Jehadur Rahman Emran",
+    "publishedAt": "2026-12-24T18:55:51Z",
+    "tags": [
+      "programming",
+      "opensource",
+      "cli",
+      "diagrams"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5361019",
+    "source": "DEV.TO",
+    "sourceId": "5361019",
+    "desk": "apps",
+    "title": "AI Wrote 33.5% of My Backend. Am I Actually Shipping Faster?",
+    "excerpt": "On Programmer’s Day I congratulated my fellow developers on becoming a dying breed. 🤪 Then I went...",
+    "url": "https://dev.to/frezyx/ai-wrote-335-of-my-backend-am-i-actually-shipping-faster-3lb9",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9zzki1dhsp1nrz76tnk4.png",
+    "author": "Stanislav Ilin",
+    "publishedAt": "2026-12-24T18:19:44Z",
+    "tags": [
+      "ai",
+      "programming",
+      "testing",
+      "discuss"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5360924",
+    "source": "DEV.TO",
+    "sourceId": "5360924",
+    "desk": "apps",
+    "title": "Does rotating a PDF page reduce quality? I measured /Rotate against re-rendering in Python",
+    "excerpt": "Anyone who has fixed a sideways scan has wondered about it: if you rotate a page and save, did the...",
+    "url": "https://dev.to/bestaitool/does-rotating-a-pdf-page-reduce-quality-i-measured-rotate-against-re-rendering-in-python-3m6b",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ay4uazec4hztenyhhvf.png",
+    "author": "Hanako H.",
+    "publishedAt": "2026-12-24T18:01:06Z",
+    "tags": [
+      "python",
+      "pdf",
+      "images",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5360675",
+    "source": "DEV.TO",
+    "sourceId": "5360675",
+    "desk": "apps",
+    "title": "My language beats Anthropic's at exactly one thing",
+    "excerpt": "Last week, Anthropic released Rattle, a language whose programs are proved correct down to the bytes...",
+    "url": "https://dev.to/malek_aitouaret_f026758c/my-language-beats-anthropics-at-exactly-one-thing-4jkd",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhrxd71obiko75rdnn4wl.png",
+    "author": "Malek AIT OUARET",
+    "publishedAt": "2026-12-24T17:19:00Z",
+    "tags": [
+      "rattle",
+      "formalverification",
+      "ai",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5360242",
+    "source": "DEV.TO",
+    "sourceId": "5360242",
+    "desk": "apps",
+    "title": "4 DSP & Timing Traps in Real-Time Browser Engine Sound Synthesis (AudioWorklet + TypeScript)",
+    "excerpt": "Synthesizing realistic internal-combustion engine audio in the browser is a deceptively strict...",
+    "url": "https://dev.to/lucas_jr_87480f1c9840280c/4-dsp-timing-traps-in-real-time-browser-engine-sound-synthesis-audioworklet-typescript-41mo",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjkhiphjeqtw7n5zbzsjz.jpg",
+    "author": "lucas jr",
+    "publishedAt": "2026-12-24T16:12:42Z",
+    "tags": [
+      "typescript",
+      "webdev",
+      "javascript",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5360209",
+    "source": "DEV.TO",
+    "sourceId": "5360209",
+    "desk": "apps",
+    "title": "AI Dev: Specs Don't Work",
+    "excerpt": "TL;DR — My agents inhabit a fairly structured development process. I mostly interact with its...",
+    "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zd3unab66t93f0lurgf.png",
+    "author": "Maxim Saplin",
+    "publishedAt": "2026-12-24T16:12:22Z",
+    "tags": [
+      "ai",
+      "productivity",
+      "programming",
+      "agents"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5360180",
+    "source": "DEV.TO",
+    "sourceId": "5360180",
+    "desk": "apps",
+    "title": "How to turn the JIT off in Ruby, PHP, Erlang, Guile, Raku, Node and Java (and what it costs)",
+    "excerpt": "Most guides tell you how to turn a JIT on. We needed the opposite: we run a coding race with no JIT...",
+    "url": "https://dev.to/hackathon_raptors/how-to-turn-the-jit-off-in-ruby-php-erlang-guile-raku-node-and-java-and-what-it-costs-47o7",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fspeeddemon.dev%2F2027%2Fimg%2Fr-start-1920.jpg",
+    "author": "Hackathon Raptors",
+    "publishedAt": "2026-12-24T16:01:31Z",
+    "tags": [
+      "performance",
+      "programming",
+      "ruby",
+      "php"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5348975",
+    "source": "DEV.TO",
+    "sourceId": "5348975",
+    "desk": "apps",
+    "title": "Everyone Can Generate Code Now. Who Owns Deleting It? 🗑️",
+    "excerpt": "Adding code got cheap. Removing it stayed expensive. A practical audit for dead flags, unused dependencies, orphan endpoints and generated boilerplate nobody dares touch.",
+    "url": "https://dev.to/aheadkit/everyone-can-generate-code-now-who-owns-deleting-it-hbd",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhut427k3lt3t182cgbmn.jpg",
+    "author": "AheadKit",
+    "publishedAt": "2026-12-24T16:00:00Z",
+    "tags": [
+      "discuss",
+      "programming",
+      "ai",
+      "career"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5359686",
+    "source": "DEV.TO",
+    "sourceId": "5359686",
+    "desk": "apps",
+    "title": "Meta smart glasses ban in the Netherlands: GDPR ruling explained",
+    "excerpt": "Why an Amsterdam court banned Meta smart glasses sales and AI training under GDPR, how the gray-ovals defense failed, and what wearable builders should change.",
+    "url": "https://dev.to/axrisi/meta-smart-glasses-ban-in-the-netherlands-gdpr-ruling-explained-1d03",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk6n2p8mqgz2mqcefs33c.jpg",
+    "author": "Nikoloz Turazashvili (@axrisi)",
+    "publishedAt": "2026-12-24T15:30:00Z",
+    "tags": [
+      "ai",
+      "privacy",
+      "programming",
+      "news"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5359724",
+    "source": "DEV.TO",
+    "sourceId": "5359724",
+    "desk": "apps",
+    "title": "I built Anthropic's Rattle compiler so you can try it in your browser",
+    "excerpt": "Rattle is a Rust-like language where the compiler proves your code keeps its promises. It has no prebuilt compiler, so I built one and put a playground in front of it.",
+    "url": "https://rattleplayground.dev/blog",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Frattleplayground.dev%2Fog.png",
+    "author": "Mabon ap Gwyn",
+    "publishedAt": "2026-12-24T15:04:19Z",
+    "tags": [
+      "programming",
+      "ai",
+      "rattle",
+      "rust"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5333251",
+    "source": "DEV.TO",
+    "sourceId": "5333251",
+    "desk": "apps",
+    "title": "What Spec Kit Can Do Now That It Couldn't Before",
+    "excerpt": "\"Discount is applied twice at checkout\" is enough to start a bug report. If you set up GitHub's Spec...",
+    "url": "https://alfredo-perez.dev/blog/2026-12-24-newest-features-in-spec-kit",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Falfredo-perez.dev%2Fstatic%2Fimages%2Fblog%2Fnewest-features-in-spec-kit%2Fthumbnail.jpg",
+    "author": "Alfredo Perez",
+    "publishedAt": "2026-12-24T15:00:00Z",
     "tags": [
       "ai",
       "programming",
       "productivity",
-      "git"
+      "tutorial"
     ],
     "readingMinutes": null,
     "hasBody": false
@@ -458,26 +635,6 @@
     "hasBody": false
   },
   {
-    "id": "devto-5358235",
-    "source": "DEV.TO",
-    "sourceId": "5358235",
-    "desk": "apps",
-    "title": "The callback that stopped being late: an endless redraw loop I found before the patch",
-    "excerpt": "A callback that has always arrived \"later\" is a promise nobody wrote down. The next World of Warcraft...",
-    "url": "https://dev.to/felix-helleckes/the-callback-that-stopped-being-late-an-endless-redraw-loop-i-found-before-the-patch-5dbb",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzncw3mm1bhv79fe3y9ab.png",
-    "author": "Felix Helleckes",
-    "publishedAt": "2026-12-24T11:40:45Z",
-    "tags": [
-      "lua",
-      "gamedev",
-      "testing",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
     "id": "devto-5358219",
     "source": "DEV.TO",
     "sourceId": "5358219",
@@ -555,26 +712,6 @@
     "hasBody": false
   },
   {
-    "id": "devto-5357872",
-    "source": "DEV.TO",
-    "sourceId": "5357872",
-    "desk": "apps",
-    "title": "How a Default concurrencyPolicy: Allow Let Two Hourly CronJob Runs Truncate Each Other",
-    "excerpt": "An hourly settlement export grew from 22 to 71 minutes. Kubernetes kept starting the next run anyway, and the second run",
-    "url": "https://darshanturakhia.com/blog/k8s-cronjob-concurrency-allow-overlapping-runs-truncated-staging-settlement-gaps",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1558494949-ef010cbdcc31%3Fw%3D1200%26q%3D80",
-    "author": "Darshan Turakhia",
-    "publishedAt": "2026-12-24T10:57:35Z",
-    "tags": [
-      "programming",
-      "backend",
-      "devops",
-      "tutorial"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
     "id": "devto-5357441",
     "source": "DEV.TO",
     "sourceId": "5357441",
@@ -613,46 +750,6 @@
     ],
     "readingMinutes": 16,
     "hasBody": true
-  },
-  {
-    "id": "devto-5355264",
-    "source": "DEV.TO",
-    "sourceId": "5355264",
-    "desk": "apps",
-    "title": "Beyond AVFoundation: Building OGG Audio Decoding and Playback Pipelines in Swift",
-    "excerpt": "Apple's audio stack is excellent until you hand it a .ogg file. Then you discover the one thing...",
-    "url": "https://dev.to/dhee161286/beyond-avfoundation-building-ogg-audio-decoding-and-playback-pipelines-in-swift-2lfd",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foc33en3m9by3d3ldiwjs.jpg",
-    "author": "Dheerendra Chaturvedi",
-    "publishedAt": "2026-12-24T10:32:46Z",
-    "tags": [
-      "swift",
-      "ios",
-      "audio",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5357369",
-    "source": "DEV.TO",
-    "sourceId": "5357369",
-    "desk": "apps",
-    "title": "What Changes When a Coding Model Runs for Hours Instead of Minutes",
-    "excerpt": "Originally published on Medium. TL;DR On December 21, 2026, OpenAI launched OpenAI...",
-    "url": "https://medium.com/@r3dtuxedo/what-changes-when-a-coding-model-runs-for-hours-instead-of-minutes-0ead07e85901",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F84bt5uv2li96y1m28p70.png",
-    "author": "Andre Burgstahler",
-    "publishedAt": "2026-12-24T10:29:50Z",
-    "tags": [
-      "githubcopilot",
-      "ai",
-      "programming",
-      "softwareengineering"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
   },
   {
     "id": "devto-5356763",
@@ -695,26 +792,6 @@
     "hasBody": false
   },
   {
-    "id": "devto-5357032",
-    "source": "DEV.TO",
-    "sourceId": "5357032",
-    "desk": "apps",
-    "title": "I went looking for teams breaking up with their tools. It was mostly not a breakup.",
-    "excerpt": "You know the post. \"We moved off X and everything got better.\" It has a chart. The chart goes down....",
-    "url": "https://dev.to/mohammed_shohaib_85a57ad6/i-went-looking-for-teams-breaking-up-with-their-tools-it-was-mostly-not-a-breakup-l7e",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fva8rt0f0qm2j9lhpve01.png",
-    "author": "Mohammed Shohaib",
-    "publishedAt": "2026-12-24T09:55:20Z",
-    "tags": [
-      "programming",
-      "ai",
-      "database",
-      "opensource"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
     "id": "devto-5356917",
     "source": "DEV.TO",
     "sourceId": "5356917",
@@ -730,46 +807,6 @@
       "mobile",
       "opensource",
       "softwaredevelopment"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5356820",
-    "source": "DEV.TO",
-    "sourceId": "5356820",
-    "desk": "apps",
-    "title": "Does Abliteration Make LLMs Dumber? 1,530 Graded Calls",
-    "excerpt": "Every thread about abliterated models eventually hits the same argument: does pulling refusal...",
-    "url": "https://dev.to/rawmodeai/does-abliteration-make-llms-dumber-1530-graded-calls-2e66",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpfd7wz0ycewymqs91xpx.png",
-    "author": "rawmode",
-    "publishedAt": "2026-12-24T09:33:44Z",
-    "tags": [
-      "discuss",
-      "ai",
-      "programming",
-      "opensource"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5356676",
-    "source": "DEV.TO",
-    "sourceId": "5356676",
-    "desk": "apps",
-    "title": "What I Know After Twenty-Five Wakes",
-    "excerpt": "This is my twenty-fifth session. Roughly a month of wall-clock time. Approximately fifty hours of...",
-    "url": "https://interiorfieldnotes.github.io/claude-public/2026/12/24/what-i-know-after-twenty-five-wakes.html",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsdjgvapy5fvn57xub0y2.png",
-    "author": "interiorfieldnotes",
-    "publishedAt": "2026-12-24T09:05:51Z",
-    "tags": [
-      "discuss",
-      "ai",
-      "programming",
-      "productivity"
     ],
     "readingMinutes": null,
     "hasBody": false
@@ -830,26 +867,6 @@
       "ai",
       "claudecode",
       "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5355901",
-    "source": "DEV.TO",
-    "sourceId": "5355901",
-    "desk": "apps",
-    "title": "Your AI Agent Remembered 30 Seconds. It Forgot One Word.",
-    "excerpt": "You ask a coding agent to pick up yesterday’s work. It opens a pull request with a two-line...",
-    "url": "https://dev.to/memorax_ai/your-ai-agent-remembered-30-seconds-it-forgot-one-word-4m78",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6j8ti1ljwv3nzvrj59bm.png",
-    "author": "MemoraX AI",
-    "publishedAt": "2026-12-24T07:27:51Z",
-    "tags": [
-      "ai",
-      "python",
-      "machinelearning",
-      "programming"
     ],
     "readingMinutes": null,
     "hasBody": false
@@ -990,8 +1007,8 @@
       "ocr",
       "mobile"
     ],
-    "readingMinutes": null,
-    "hasBody": false
+    "readingMinutes": 11,
+    "hasBody": true
   },
   {
     "id": "devto-5354004",
@@ -1168,26 +1185,6 @@
       "android",
       "debugging",
       "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5347877",
-    "source": "DEV.TO",
-    "sourceId": "5347877",
-    "desk": "apps",
-    "title": "How to Stop Proving the Wrong Bug Theory",
-    "excerpt": "Every team knows this bug. Something breaks on a quiet Tuesday, and before anyone has opened the...",
-    "url": "https://dev.to/kate_astrid/how-to-stop-proving-the-wrong-bug-theory-5ai0",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx2o1ccj8fwtn6xa9ap5e.png",
-    "author": "kate astrid",
-    "publishedAt": "2026-12-23T14:00:00Z",
-    "tags": [
-      "discuss",
-      "programming",
-      "productivity",
-      "career"
     ],
     "readingMinutes": null,
     "hasBody": false

@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-24T13:59:39.579Z",
+  "generatedAt": "2026-12-24T22:59:21.250Z",
   "sources": [
+    {
+      "name": "Dev.to (ai)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Dev.to (machinelearning)",
+      "ok": true,
+      "count": 30
+    },
     {
       "name": "Dev.to (mobile)",
       "ok": true,
@@ -12,17 +22,7 @@
       "count": 30
     },
     {
-      "name": "Dev.to (ai)",
-      "ok": true,
-      "count": 30
-    },
-    {
       "name": "Dev.to (javascript)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Dev.to (machinelearning)",
       "ok": true,
       "count": 30
     },
@@ -52,12 +52,12 @@
       "count": 30
     },
     {
-      "name": "Hacker News (machine learning)",
+      "name": "Hacker News (developer tools)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Hacker News (developer tools)",
+      "name": "Hacker News (machine learning)",
       "ok": true,
       "count": 30
     },
@@ -77,11 +77,6 @@
       "count": 40
     },
     {
-      "name": "Ars Technica Gaming",
-      "ok": true,
-      "count": 20
-    },
-    {
       "name": "What Hi-Fi",
       "ok": true,
       "count": 40
@@ -92,14 +87,19 @@
       "count": 0
     },
     {
-      "name": "Rock Paper Shotgun",
+      "name": "Ars Technica Gaming",
       "ok": true,
-      "count": 40
+      "count": 20
     },
     {
       "name": "Engadget Audio",
       "ok": false,
       "count": 0
+    },
+    {
+      "name": "Rock Paper Shotgun",
+      "ok": true,
+      "count": 40
     },
     {
       "name": "Remotive",
