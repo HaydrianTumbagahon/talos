@@ -1,20 +1,10 @@
 {
-  "generatedAt": "2026-12-24T06:13:25.073Z",
+  "generatedAt": "2026-12-24T13:59:39.579Z",
   "sources": [
-    {
-      "name": "Dev.to (ai)",
-      "ok": true,
-      "count": 30
-    },
     {
       "name": "Dev.to (mobile)",
       "ok": true,
       "count": 30
-    },
-    {
-      "name": "Dev.to (machinelearning)",
-      "ok": false,
-      "count": 0
     },
     {
       "name": "Dev.to (webdev)",
@@ -22,27 +12,27 @@
       "count": 30
     },
     {
-      "name": "Dev.to (programming)",
-      "ok": false,
-      "count": 0
-    },
-    {
-      "name": "Dev.to (javascript)",
-      "ok": false,
-      "count": 0
-    },
-    {
-      "name": "Dev.to (react)",
-      "ok": false,
-      "count": 0
-    },
-    {
-      "name": "Hacker News (artificial intelligence)",
+      "name": "Dev.to (ai)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Hacker News (web development)",
+      "name": "Dev.to (javascript)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Dev.to (machinelearning)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Dev.to (react)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Dev.to (programming)",
       "ok": true,
       "count": 30
     },
@@ -52,7 +42,12 @@
       "count": 30
     },
     {
-      "name": "Hacker News (javascript)",
+      "name": "Hacker News (web development)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (artificial intelligence)",
       "ok": true,
       "count": 30
     },
@@ -67,24 +62,14 @@
       "count": 30
     },
     {
-      "name": "Hacker News (browser)",
+      "name": "Hacker News (javascript)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "What Hi-Fi",
+      "name": "Hacker News (browser)",
       "ok": true,
-      "count": 40
-    },
-    {
-      "name": "Headfonics",
-      "ok": false,
-      "count": 0
-    },
-    {
-      "name": "Engadget Audio",
-      "ok": false,
-      "count": 0
+      "count": 30
     },
     {
       "name": "Eurogamer",
@@ -97,9 +82,24 @@
       "count": 20
     },
     {
+      "name": "What Hi-Fi",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "name": "Headfonics",
+      "ok": false,
+      "count": 0
+    },
+    {
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 40
+    },
+    {
+      "name": "Engadget Audio",
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Remotive",
