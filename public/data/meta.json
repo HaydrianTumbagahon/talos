@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:59:15.877Z",
+  "generatedAt": "2026-12-26T13:13:54.285Z",
   "sources": [
     {
       "name": "Dev.to (ai)",
@@ -7,7 +7,7 @@
       "count": 30
     },
     {
-      "name": "Dev.to (webdev)",
+      "name": "Dev.to (mobile)",
       "ok": true,
       "count": 30
     },
@@ -17,14 +17,14 @@
       "count": 30
     },
     {
-      "name": "Dev.to (javascript)",
+      "name": "Dev.to (webdev)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (mobile)",
-      "ok": true,
-      "count": 30
+      "name": "Dev.to (javascript)",
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Dev.to (programming)",
@@ -37,12 +37,12 @@
       "count": 30
     },
     {
-      "name": "Hacker News (web development)",
+      "name": "Hacker News (artificial intelligence)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Hacker News (artificial intelligence)",
+      "name": "Hacker News (web development)",
       "ok": true,
       "count": 30
     },
@@ -82,14 +82,14 @@
       "count": 0
     },
     {
-      "name": "Eurogamer",
-      "ok": true,
-      "count": 40
-    },
-    {
       "name": "Engadget Audio",
       "ok": false,
       "count": 0
+    },
+    {
+      "name": "Eurogamer",
+      "ok": true,
+      "count": 40
     },
     {
       "name": "Ars Technica Gaming",
@@ -104,7 +104,7 @@
     {
       "name": "Remotive",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "name": "Arbeitnow",
