@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:59:12.055Z",
+  "generatedAt": "2026-12-26T05:59:15.877Z",
   "sources": [
     {
       "name": "Dev.to (ai)",
@@ -12,17 +12,7 @@
       "count": 30
     },
     {
-      "name": "Dev.to (mobile)",
-      "ok": true,
-      "count": 30
-    },
-    {
       "name": "Dev.to (machinelearning)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Dev.to (programming)",
       "ok": true,
       "count": 30
     },
@@ -32,17 +22,17 @@
       "count": 30
     },
     {
+      "name": "Dev.to (mobile)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Dev.to (programming)",
+      "ok": true,
+      "count": 30
+    },
+    {
       "name": "Dev.to (react)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (mobile development)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (artificial intelligence)",
       "ok": true,
       "count": 30
     },
@@ -52,7 +42,12 @@
       "count": 30
     },
     {
-      "name": "Hacker News (developer tools)",
+      "name": "Hacker News (artificial intelligence)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (mobile development)",
       "ok": true,
       "count": 30
     },
@@ -63,6 +58,11 @@
     },
     {
       "name": "Hacker News (javascript)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (developer tools)",
       "ok": true,
       "count": 30
     },
