@@ -1,17 +1,2313 @@
 {
   "listings": [
     {
-      "id": "arbeitnow-management-associate-hagen-242734",
-      "title": "Management Associate (m/w/d)",
-      "company": "Dr. Borsche GmbH",
-      "location": "Hagen",
+      "id": "arbeitnow-senior-product-designer-london-378919",
+      "title": "Senior Product Designer",
+      "company": "sumup",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Product & Design"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:43.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-product-designer-london-378919",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-customer-success-manager-london-66278",
+      "title": "Senior Customer Success Manager",
+      "company": "intercom",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Customer Success & Solutions"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:43.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/intercom/senior-customer-success-manager-london-66278",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-field-marketing-manager-emea-10017-26212",
+      "title": "Field Marketing Manager, EMEA | 10017",
+      "company": "Sitimecorporation",
+      "location": "Remote",
+      "remote": false,
+      "tags": [
+        "Marketing"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:43.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/sitimecorporation/field-marketing-manager-emea-10017-26212",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-director-mems-engineering-1631-97015",
+      "title": "Director, MEMS Engineering | 1631",
+      "company": "Sitimecorporation",
+      "location": "Remote",
+      "remote": false,
+      "tags": [
+        "MEMS"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:43.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/sitimecorporation/director-mems-engineering-1631-97015",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-working-student-professional-services-berlin-253780",
+      "title": "Working Student, Professional Services",
+      "company": "planetlabs",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "Pre-Sales and Services"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/working-student-professional-services-berlin-253780",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-solutions-architect-i-professional-services-berlin-84413",
+      "title": "Solutions Architect I, Professional Services",
+      "company": "planetlabs",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "Pre-Sales and Services"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/solutions-architect-i-professional-services-berlin-84413",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-software-engineer-berlin-223850",
+      "title": "Software Engineer",
+      "company": "planetlabs",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "Data Availability"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/software-engineer-berlin-223850",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-value-engineer-public-sector-227908",
+      "title": "Senior Value Engineer - Public Sector",
+      "company": "celonis",
+      "location": "Remote",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-value-engineer-public-sector-munich-281016",
+      "title": "Senior Value Engineer - Public Sector",
+      "company": "celonis",
+      "location": "Munich",
+      "remote": false,
+      "tags": [
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-value-engineer-public-sector-munich-281016",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-presales-and-solution-consultant-polizei-bundeswehr-munich-105482",
+      "title": "Senior PreSales and Solution Consultant - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Munich",
+      "remote": false,
+      "tags": [
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-presales-and-solution-consultant-polizei-bundeswehr-munich-105482",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
+      "title": "Senior PreSales and Solution Consultant - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Remote",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-management-technology-consultant-manufacturing-production-munich-431515",
+      "title": "Senior Management & Technology Consultant - Manufacturing/Production",
+      "company": "celonis",
+      "location": "Munich",
+      "remote": false,
+      "tags": [
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-management-technology-consultant-manufacturing-production-munich-431515",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-munich-271160",
+      "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Munich",
+      "remote": false,
+      "tags": [
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-management-technology-consultant-ai-focus-polizei-bundeswehr-munich-271160",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
+      "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Remote",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-munich-283718",
+      "title": "Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Munich",
+      "remote": false,
+      "tags": [
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-munich-283718",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
+      "title": "Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Remote",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-digital-transformation-process-optimisation-consultant-manufacturing-production-munich-56019",
+      "title": "Senior Digital Transformation & Process Optimisation Consultant - Manufacturing/Production",
+      "company": "celonis",
+      "location": "Munich",
+      "remote": false,
+      "tags": [
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-digital-transformation-process-optimisation-consultant-manufacturing-production-munich-56019",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-solutions-architect-london-435501",
+      "title": "Senior Solutions Architect",
+      "company": "celonis",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Services"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/celonis/senior-solutions-architect-london-435501",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-principal-enterprise-architect-london-242868",
+      "title": "Principal Enterprise Architect",
+      "company": "celonis",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Value Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/celonis/principal-enterprise-architect-london-242868",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-lead-solutions-architect-london-75154",
+      "title": "Lead Solutions Architect",
+      "company": "celonis",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Services"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:42.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/celonis/lead-solutions-architect-london-75154",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-junior-talent-acquisition-specialist-dusseldorf-north-rhine-westphalia-434001",
+      "title": "(Junior) Talent Acquisition Specialist (m/w/d)",
+      "company": "Teampicnic",
+      "location": "Düsseldorf, North Rhine-Westphalia",
+      "remote": false,
+      "tags": [
+        "People"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:40.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/junior-talent-acquisition-specialist-dusseldorf-north-rhine-westphalia-434001",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-data-scientist-london-29301",
+      "title": "Senior Data Scientist",
+      "company": "ocadogroup",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Data - Logistics and Supply Chain"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:55:40.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-data-scientist-london-29301",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-java-fullstack-developer-hamburg-351055",
+      "title": "Senior Java Fullstack Developer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Hamburg, Hamburg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Customer Cluster Finance"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:51:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-351055",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-java-fullstack-developer-hamburg-66139",
+      "title": "(Senior) Java Fullstack Developer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Hamburg, Hamburg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Customer Cluster Finance"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:51:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-66139",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-oracle-data-warehouse-bi-developer-karlsruhe-33957",
+      "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Karlsruhe, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Customer Cluster Finance"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:51:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-33957",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-data-analytics-engineer-bonn-203956",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:51:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-devsecops-engineer-nurnberg-mittelfranken-356192",
+      "title": "Senior DevSecOps Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Nürnberg, Mittelfranken, Bayern, Deutschland",
+      "remote": false,
+      "tags": [
+        "Customer Cluster Defense & Public Security"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:51:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-356192",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-249790",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:51:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:51:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-partner-deployed-engineer-europe-london-107707",
+      "title": "Partner Deployed Engineer - Europe",
+      "company": "Cognition",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Customer Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:16.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cognition/partner-deployed-engineer-europe-london-107707",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-forward-deployed-engineer-sap-berlin-with-travel-across-dach-63580",
+      "title": "Forward Deployed Engineer – SAP (f/m/d)",
+      "company": "Qorelo",
+      "location": "Berlin, with travel across DACH",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/qorelo/forward-deployed-engineer-sap-berlin-with-travel-across-dach-63580",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-chief-of-staff-cfo-london-314319",
+      "title": "Chief of Staff, CFO",
+      "company": "Airwallex",
+      "location": "UK - London",
+      "remote": false,
+      "tags": [
+        "Finance & Corporate Development"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/chief-of-staff-cfo-london-314319",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-platform-account-executive-enterprise-london-311040",
+      "title": "Platform Account Executive, Enterprise",
+      "company": "Airwallex",
+      "location": "UK - London",
+      "remote": false,
+      "tags": [
+        "Enterprise Business"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/platform-account-executive-enterprise-london-311040",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-director-corporate-development-investor-relations-london-140718",
+      "title": "Director, Corporate Development & Investor Relations",
+      "company": "Airwallex",
+      "location": "UK - London",
+      "remote": false,
+      "tags": [
+        "Finance & Corporate Development"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/director-corporate-development-investor-relations-london-140718",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-ml-engineer-internship-paris-491049",
+      "title": "ML Engineer - Internship",
+      "company": "Alta Ares",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "Software"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:15.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/ml-engineer-internship-paris-491049",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-gnc-engineer-h-f-paris-208440",
+      "title": "GNC Engineer H/F",
+      "company": "Alta Ares",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "Software"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:15.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/gnc-engineer-h-f-paris-208440",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-it-operations-engineer-germany-90993",
+      "title": "IT Operations Engineer (m/f/d)",
+      "company": "Stealthrocketrystartup",
+      "location": "Germany",
       "remote": false,
       "tags": [
         "Business Operations"
       ],
       "salary": null,
-      "publishedAt": "2026-12-27T11:00:43.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dr-borsche-gmbh/management-associate-hagen-242734",
+      "publishedAt": "2026-12-27T18:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/it-operations-engineer-germany-90993",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-manager-procurement-operations-transformation-london-8738",
+      "title": "Manager, Procurement Operations & Transformation",
+      "company": "Checkout.com",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "All Departments"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:14.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/manager-procurement-operations-transformation-london-8738",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-manager-events-experiential-marketing-18m-ftc-london-453120",
+      "title": "Senior Manager, Events & Experiential Marketing - 18m FTC",
+      "company": "Checkout.com",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "All Departments"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:14.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/senior-manager-events-experiential-marketing-18m-ftc-london-453120",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-engineer-i-it-engineering-london-264964",
+      "title": "Engineer I, IT Engineering",
+      "company": "Checkout.com",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "All Departments"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:14.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/engineer-i-it-engineering-london-264964",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-facharzt-facharztin-allgemeine-innere-medizin-zurich-198389",
+      "title": "Facharzt/Fachärztin Allgemeine Innere Medizin (Zürich)",
+      "company": "Oviva",
+      "location": "Zürich",
+      "remote": false,
+      "tags": [
+        "Clinical Delivery"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:14.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/oviva/facharzt-facharztin-allgemeine-innere-medizin-zurich-198389",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-operations-manager-partner-payments-german-speaking-berlin-374033",
+      "title": "Operations Manager - Partner & Payments (w/m/x) - German-speaking",
+      "company": "Patronus",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "Operations"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/patronus/operations-manager-partner-payments-german-speaking-berlin-374033",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-office-team-management-koln-f-m-218047",
+      "title": "Office & Team Management - Köln (F/M/*)",
+      "company": "Amber",
+      "location": "Köln",
+      "remote": false,
+      "tags": [
+        "Administration"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/amber/office-team-management-koln-f-m-218047",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-fullstack-engineer-f-m-aachen-230600",
+      "title": "(Senior) Fullstack Engineer (F/M/*)",
+      "company": "Amber",
+      "location": "Aachen",
+      "remote": false,
+      "tags": [
+        "Tech"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/amber/senior-fullstack-engineer-f-m-aachen-230600",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-security-engineer-berlin-148871",
+      "title": "Security Engineer",
+      "company": "Augustus",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/augustus/security-engineer-berlin-148871",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-engineering-fellowship-berlin-15491",
+      "title": "Engineering Fellowship",
+      "company": "Augustus",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/augustus/engineering-fellowship-berlin-15491",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-emea-account-executive-emerging-enterprise-london-403413",
+      "title": "EMEA Account Executive - Emerging Enterprise - London",
+      "company": "CodeRabbit",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:13.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/coderabbit/emea-account-executive-emerging-enterprise-london-403413",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-machine-learning-researcher-london-170517",
+      "title": "Machine Learning Researcher",
+      "company": "Neuphonic",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Research"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:13.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/machine-learning-researcher-london-170517",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-infrastructure-platform-engineer-london-273458",
+      "title": "Infrastructure / Platform Engineer (London)",
+      "company": "Neuphonic",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:13.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/infrastructure-platform-engineer-london-273458",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-software-engineer-guardian-london-453619",
+      "title": "Software Engineer, Guardian",
+      "company": "Openai",
+      "location": "London, UK",
+      "remote": false,
+      "tags": [
+        "Applied AI"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:40:13.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/software-engineer-guardian-london-453619",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-business-development-specialist-munich-226511",
+      "title": "Senior Business Development Specialist",
+      "company": "Exotec",
+      "location": "Munich, Germany",
+      "remote": false,
+      "tags": [
+        "Business Development",
+        "Logistics and Supply Chain",
+        "Marketing & Sales"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T18:20:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/exotec/senior-business-development-specialist-munich-226511",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-global-product-manager-machine-vision-berlin-493764",
+      "title": "Global Product Manager - Machine Vision (m/f/d)",
+      "company": "Vision Markets - Your global growth in Machine Vision",
+      "location": "Berlin",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Remote",
+        "Product Management"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T17:00:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-account-executive-dach-austria-switzerland-250836",
+      "title": "Senior Account Executive - DACH",
+      "company": "Daylightsecurity",
+      "location": "Austria, Switzerland",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:49.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/daylightsecurity/senior-account-executive-dach-austria-switzerland-250836",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-head-of-sales-trading-343971",
+      "title": "Head of Sales Trading",
+      "company": "Xntltd",
+      "location": "Remote",
+      "remote": false,
+      "tags": [
+        "Business Operations"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:39.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/xntltd/head-of-sales-trading-343971",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-responsable-de-depot-location-de-vans-camping-cars-h-f-toulouse-haute-garonne-271519",
+      "title": "Responsable de Dépôt – Location de Vans & Camping-Cars (H/F)",
+      "company": "Indiecampers",
+      "location": "Toulouse, Haute-Garonne",
+      "remote": false,
+      "tags": [
+        "Field Operations"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:38.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/indiecampers/responsable-de-depot-location-de-vans-camping-cars-h-f-toulouse-haute-garonne-271519",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-responsable-dagence-paris-orly-paris-paris-398745",
+      "title": "Responsable d’Agence (Paris Orly)",
+      "company": "Indiecampers",
+      "location": "Paris, Paris",
+      "remote": false,
+      "tags": [
+        "Field Operations"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:38.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/indiecampers/responsable-dagence-paris-orly-paris-paris-398745",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-responsable-dagence-bastia-haute-corse-113867",
+      "title": "Responsable d’Agence",
+      "company": "Indiecampers",
+      "location": "Bastia, Haute-Corse",
+      "remote": false,
+      "tags": [
+        "Field Operations"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:38.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/indiecampers/responsable-dagence-bastia-haute-corse-113867",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-account-executive-dach-germany-austria-486048",
+      "title": "Senior Account Executive - DACH",
+      "company": "Daylightsecurity",
+      "location": "Germany, Austria",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:38.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/daylightsecurity/senior-account-executive-dach-germany-austria-486048",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-sales-operations-specialist-410592",
+      "title": "Senior Sales Operations Specialist",
+      "company": "Finom",
+      "location": "Remote",
+      "remote": false,
+      "tags": [
+        "Sales Operations"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:36.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/finom/senior-sales-operations-specialist-410592",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-devsecops-engineer-cardiff-467330",
+      "title": "Senior DevSecOps Engineer",
+      "company": "Ialtaholdings",
+      "location": "Cardiff",
+      "remote": false,
+      "tags": [
+        "Helm (Private Markets)"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:35.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ialtaholdings/senior-devsecops-engineer-cardiff-467330",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-composite-design-test-engineer-isle-of-wight-uk-cowes-isle-of-wight-27228",
+      "title": "Composite Design & Test Engineer (Isle of Wight, UK)",
+      "company": "Gulfwindtechnology",
+      "location": "Cowes, Isle of Wight",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:35.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gulfwindtechnology/composite-design-test-engineer-isle-of-wight-uk-cowes-isle-of-wight-27228",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-sr-ai-ml-engineer-uk-london-123390",
+      "title": "Sr. AI/ML Engineer (UK)",
+      "company": "Alertmedia Sourced",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:35.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/alertmedia-sourced/sr-ai-ml-engineer-uk-london-123390",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-chief-strategic-architect-london-4104",
+      "title": "Chief Strategic Architect",
+      "company": "workato",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Sales and Customer Success"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:30.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/workato/chief-strategic-architect-london-4104",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-product-analyst-data-scientist-amsterdam-178256",
+      "title": "Senior Product Analyst / Data Scientist",
+      "company": "Nebius",
+      "location": "Amsterdam",
+      "remote": false,
+      "tags": [
+        "New Products"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:30.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-product-analyst-data-scientist-amsterdam-178256",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-staff-evaluation-data-analyst-agentic-search-london-431579",
+      "title": "Senior/Staff Evaluation Data Analyst (Agentic Search)",
+      "company": "Nebius",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Analytics"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:29.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-staff-evaluation-data-analyst-agentic-search-london-431579",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-data-center-it-technician-harlow-449238",
+      "title": "Data Center IT Technician",
+      "company": "Nebius",
+      "location": "Harlow",
+      "remote": false,
+      "tags": [
+        "Infrastructure"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:29.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/data-center-it-technician-harlow-449238",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-storage-virtualization-team-berlin-14979",
+      "title": "Senior Software Engineer (Storage Virtualization Team)",
+      "company": "Nebius",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "Backend"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-software-engineer-storage-virtualization-team-berlin-14979",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-site-reliability-engineer-token-factory-inference-platform-berlin-440731",
+      "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
+      "company": "Nebius",
+      "location": "Berlin",
+      "remote": false,
+      "tags": [
+        "SRE"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-berlin-440731",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-backend-engineer-323331",
+      "title": "Senior Backend Engineer",
+      "company": "Nebius",
+      "location": "Remote",
+      "remote": false,
+      "tags": [
+        "Backend"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:55:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-backend-engineer-323331",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-people-operations-manager-stuttgart-381235",
+      "title": "People Operations Manager (m/w/d) – Stuttgart",
+      "company": "Flip GmbH",
+      "location": "Stuttgart",
+      "remote": false,
+      "tags": [
+        "General & Administration"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/people-operations-manager-stuttgart-381235",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-account-executive-southern-europe-1-central-european-time-135837",
+      "title": "Account Executive, Southern Europe",
+      "company": "NetBird",
+      "location": "+/-1 Central European Time",
+      "remote": false,
+      "tags": [
+        "GTM"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/netbird/account-executive-southern-europe-1-central-european-time-135837",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-engineering-manager-site-reliability-engineering-london-309103",
+      "title": "Engineering Manager, Site Reliability Engineering",
+      "company": "Baseten",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "EPD"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:14.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/baseten/engineering-manager-site-reliability-engineering-london-309103",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-security-engineer-identity-and-devices-london-united-kingdom-412445",
+      "title": "Security Engineer (Identity and Devices)",
+      "company": "Plasma",
+      "location": "London, United Kingdom",
+      "remote": false,
+      "tags": [
+        "Infrastructure and Security"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:14.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/plasma/security-engineer-identity-and-devices-london-united-kingdom-412445",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-technical-program-manager-ai-ml-berlin-180308",
+      "title": "Technical Program Manager (AI/ML)",
+      "company": "Cuspai",
+      "location": "Berlin, DE",
+      "remote": false,
+      "tags": [
+        "Program Management"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cuspai/technical-program-manager-ai-ml-berlin-180308",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-account-executive-steuerkanzleien-field-sales-bayern-munchen-281334",
+      "title": "Account Executive – Steuerkanzleien (m/w/d) | Field Sales Bayern, München",
+      "company": "Pennylane",
+      "location": "München",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-field-sales-bayern-munchen-281334",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-account-executive-steuerkanzleien-field-sales-nrw-dusseldorf-450460",
+      "title": "Account Executive – Steuerkanzleien (m/w/d) | Field Sales NRW, Düsseldorf",
+      "company": "Pennylane",
+      "location": "Düsseldorf",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-field-sales-nrw-dusseldorf-450460",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-account-executive-steuerkanzleien-remote-deutschland-5117",
+      "title": "Account Executive – Steuerkanzleien (m/w/d) | Remote, Deutschland",
+      "company": "Pennylane",
+      "location": "Germany (remote)",
+      "remote": true,
+      "tags": [
+        "Sales"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-remote-deutschland-5117",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-account-executive-steuerkanzleien-b2b-saas-fintech-berlin-433389",
+      "title": "Account Executive – Steuerkanzleien (m/w/d) | B2B SaaS Fintech, Berlin",
+      "company": "Pennylane",
+      "location": "Berlin Office",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-b2b-saas-fintech-berlin-433389",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-lille-136583",
+      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Lille)",
+      "company": "Pennylane SAS",
+      "location": "Lille",
+      "remote": false,
+      "tags": [
+        "Customer Success"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-lille-136583",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-nantes-224946",
+      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Nantes)",
+      "company": "Pennylane SAS",
+      "location": "Nantes",
+      "remote": false,
+      "tags": [
+        "Customer Success"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-nantes-224946",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-bordeaux-397815",
+      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Bordeaux)",
+      "company": "Pennylane SAS",
+      "location": "Bordeaux",
+      "remote": false,
+      "tags": [
+        "Customer Success"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-bordeaux-397815",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-marseille-206517",
+      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Marseille)",
+      "company": "Pennylane SAS",
+      "location": "Marseille",
+      "remote": false,
+      "tags": [
+        "Customer Success"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-marseille-206517",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-lyon-7216",
+      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Lyon)",
+      "company": "Pennylane SAS",
+      "location": "Lyon",
+      "remote": false,
+      "tags": [
+        "Customer Success"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-teletravail-depuis-lyon-7216",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-paris-256983",
+      "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services",
+      "company": "Pennylane SAS",
+      "location": "Paris offices",
+      "remote": false,
+      "tags": [
+        "Customer Success"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/associate-team-lead-support-financial-services-n2-cheffe-dequipe-support-n2-financial-services-paris-256983",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-application-security-engineer-paris-269591",
+      "title": "Senior Application Security Engineer",
+      "company": "Pennylane SAS",
+      "location": "All France (remote)",
+      "remote": true,
+      "tags": [
+        "G&A"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:13.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-application-security-engineer-paris-269591",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-junior-growth-associate-berlin-418509",
+      "title": "(Junior) Growth Associate",
+      "company": "Ostrom",
+      "location": "Berlin / Remote",
+      "remote": true,
+      "tags": [
+        "Marketing"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ostrom/junior-growth-associate-berlin-418509",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-ci-sales-lead-commercial-industrial-energy-berlin-276041",
+      "title": "C&I Sales Lead (Commercial & Industrial Energy)",
+      "company": "Ostrom",
+      "location": "Berlin / Remote",
+      "remote": true,
+      "tags": [
+        "Finance"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ostrom/ci-sales-lead-commercial-industrial-energy-berlin-276041",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-solution-architect-german-speaking-43490",
+      "title": "Senior Solution Architect (German speaking)",
+      "company": "Sanity",
+      "location": "Remote in Germany",
+      "remote": true,
+      "tags": [
+        "Customer Solutions"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sanity/remote-senior-solution-architect-german-speaking-43490",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-bdr-manager-london-328216",
+      "title": "BDR Manager",
+      "company": "Sona",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "GTM"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:12.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sona/bdr-manager-london-328216",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-customer-success-manager-london-22283",
+      "title": "Customer Success Manager",
+      "company": "Sona",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Customer"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:12.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sona/customer-success-manager-london-22283",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-enterprise-account-executive-swedish-speaking-london-uk-216880",
+      "title": "Enterprise Account Executive (Swedish Speaking)",
+      "company": "Sanity",
+      "location": "London, UK",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:12.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sanity/enterprise-account-executive-swedish-speaking-london-uk-216880",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-software-engineer-intern-trading-london-326744",
+      "title": "Software Engineer Intern, Trading",
+      "company": "Talos Trading",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Internships"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:12.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-trading-london-326744",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-software-engineer-intern-infrastructure-london-213061",
+      "title": "Software Engineer Intern, Infrastructure",
+      "company": "Talos Trading",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Internships"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:40:12.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-infrastructure-london-213061",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-vertriebspartner-investor-relations-private-markets-zurich-244493",
+      "title": "Vertriebspartner – Investor Relations & Private Markets (m/w/d)",
+      "company": "Genferberg Group",
+      "location": "Zürich",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Remote",
+        "Mergers & Acquisitions"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T15:30:44.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/genferberg-group/vertriebspartner-investor-relations-private-markets-zurich-244493",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-product-manager-trust-safety-integrity-and-fraud-london-140348",
+      "title": "Senior Product Manager, Trust & Safety, Integrity and Fraud",
+      "company": "Deliveroo",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Product (Trust)"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:55:21.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-product-manager-trust-safety-integrity-and-fraud-london-140348",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-graduate-product-designer-2027-london-37678",
+      "title": "Graduate Product Designer 2027 (London)",
+      "company": "Deliveroo",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Experience & Design (Marketing Tech)"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:55:21.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-37678",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-manager-products-services-consumer-products-retail-london-430644",
+      "title": "Senior Manager, Products & Services - Consumer Products & Retail",
+      "company": "Baringa",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Consumer Products and Retail"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:55:16.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/senior-manager-products-services-consumer-products-retail-london-430644",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-principal-consultant-endur-technical-246910",
+      "title": "Principal Consultant - Endur Technical",
+      "company": "Unitedkingdom",
+      "location": "Remote",
+      "remote": false,
+      "tags": [
+        "Endur"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:55:16.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedkingdom/principal-consultant-endur-technical-246910",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-meewerkstage-learning-development-waalwijk-454555",
+      "title": "Meewerkstage Learning & Development",
+      "company": "Van Mossel Automotive Group Netherlands B.V.",
+      "location": "Waalwijk, Noord-Brabant, Nederland",
+      "remote": false,
+      "tags": [
+        "Stage"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:32.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/van-mossel-automotive-group-netherlands-bv/meewerkstage-learning-development-waalwijk-454555",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-software-engineering-manager-almelo-23469",
+      "title": "Software Engineering Manager",
+      "company": "Benchmark",
+      "location": "Almelo, Overijssel, Nederland",
+      "remote": false,
+      "tags": [
+        "Design Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:31.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/software-engineering-manager-almelo-23469",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
+      "title": "Senior Consultant SAP SD (m/w/d) S/4HANA Sales",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Operate",
+        "Remote"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
+      "title": "Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Finance",
+        "Remote"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-fi-co-application-management-heidelberg-23569",
+      "title": "Senior Consultant SAP FI/CO Application Management (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "AMS"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-fi-co-application-management-heidelberg-23569",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724",
+      "title": "(Senior) Manager SAP FI/CO (m/w/d) – S/4HANA Finance",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Finance"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-data-transformation-migration-heidelberg-416540",
+      "title": "Senior Consultant SAP Data Transformation & Migration (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "SLT Finance"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-data-transformation-migration-heidelberg-416540",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-gts-heidelberg-369097",
+      "title": "(Senior Consultant) SAP GTS (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "GTS"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-gts-heidelberg-369097",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909",
+      "title": "Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Business Analytics & Planning (BI)"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390",
+      "title": "(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Freiburg im Breisgau, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Authorizations"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-solution-architect-sap-mdm-heidelberg-195631",
+      "title": "(Senior) Solution Architect SAP MDM (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Master Data Management"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-mdm-heidelberg-195631",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-entwickler-sap-global-trade-services-gts-heidelberg-435396",
+      "title": "Entwickler SAP Global Trade Services (GTS) (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "GTS"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-basis-technology-heidelberg-390897",
+      "title": "Senior Consultant SAP Basis Technology (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Basis"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-basis-technology-heidelberg-390897",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-manager-data-analytics-consulting-heidelberg-445654",
+      "title": "Manager (m/w/d) Data & Analytics Consulting",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Business Analytics & Planning (BI)"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-data-analytics-consulting-heidelberg-445654",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-change-management-heidelberg-5396",
+      "title": "(Senior) Consultant Change Management (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Transformation Management"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-change-management-heidelberg-5396",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-treasury-risk-management-heidelberg-648",
+      "title": "(Senior) Consultant (m/w/d) SAP Treasury & Risk Management",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Finance"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-treasury-risk-management-heidelberg-648",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587",
+      "title": "(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Finance"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777",
+      "title": "(Senior) Manager – SAP S/4HANA Controlling (SAP CO) (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Finance"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-solution-architect-sap-datasphere-sap-business-data-cloud-heidelberg-279767",
+      "title": "(Senior) Solution Architect (m/w/d) SAP Datasphere/ SAP Business Data Cloud",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Business Analytics & Planning (BI)"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-datasphere-sap-business-data-cloud-heidelberg-279767",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
+      "title": "Senior Consultant SAP Cloud und Process Integration (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Enterprise Integration"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585",
+      "title": "Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Cloud Platform"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-digital-architect-cloud-heidelberg-372859",
+      "title": "Digital Architect Cloud (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Cloud Platform"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/digital-architect-cloud-heidelberg-372859",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-sap-technical-consultant-solution-architect-heidelberg-256901",
+      "title": "SAP Technical Consultant / Solution Architect (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "BAT"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-technical-consultant-solution-architect-heidelberg-256901",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-abap-entwickler-heidelberg-117436",
+      "title": "(Senior) ABAP Entwickler (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "BAT"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-entwickler-heidelberg-117436",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-salesforce-crm-senior-consultant-heidelberg-258140",
+      "title": "Salesforce CRM (Senior) Consultant (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "CX Salesforce"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/salesforce-crm-senior-consultant-heidelberg-258140",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-learning-consultant-strategie-transformation-change-heidelberg-90451",
+      "title": "Senior Learning Consultant – Strategie, Transformation & Change (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Transformation Management"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-learning-consultant-strategie-transformation-change-heidelberg-90451",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932",
+      "title": "(Senior) Consultant SAP EWM für Application Management Support (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "AMS"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-bi-im-application-management-support-heidelberg-225840",
+      "title": "(Senior) Consultant SAP BI (m/w/d) im Application Management Support",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "AMS"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-bi-im-application-management-support-heidelberg-225840",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-sap-senior-account-manager-heidelberg-12276",
+      "title": "SAP (Senior) Account Manager (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Corporate Sales & Marketing"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-senior-account-manager-heidelberg-12276",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
+      "title": "(Senior) Consultant SAP SuccessFactors – Employee Central (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "tags": [
+        "remote",
+        "HCM",
+        "Remote"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-security-heidelberg-410376",
+      "title": "Senior Consultant SAP Security (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Managed Cloud Services"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-security-heidelberg-410376",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836",
+      "title": "(Senior) Consultant Global E-invoicing SAP FI (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Managed Cloud Services"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128",
+      "title": "Senior / Principal Consultant SAP IBP (m/w/d) Supply Chain Planning",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Plan"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-business-consultant-supply-chain-planning-heidelberg-308757",
+      "title": "Senior Business Consultant Supply Chain Planning (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Plan"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-business-consultant-supply-chain-planning-heidelberg-308757",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
+      "title": "(Senior) Consultant SAP PP/DS (m/w/d) Supply Chain Planning",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Manufacturing ERP"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-business-process-management-supply-chain-management-heidelberg-164391",
+      "title": "(Senior) Consultant Business Process Management / Supply Chain Management (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Business Process Management & Analytics (BPMA)"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-business-process-management-supply-chain-management-heidelberg-164391",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
+      "title": "Senior Consultant SAP DM (m/w/d) Digital Manufacturing",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Manufacturing MES"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-werkstudent-sap-beratung-heidelberg-144578",
+      "title": "Werkstudent - SAP Beratung (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Operate"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-sap-beratung-heidelberg-144578",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
+      "title": "Senior Consultant SAP MM - S/4HANA Sourcing and Procurement (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Procure"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-pp-s-4hana-manufacturing-heidelberg-450717",
+      "title": "Senior Consultant SAP PP - S/4HANA Manufacturing (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Manufacturing ERP"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-s-4hana-manufacturing-heidelberg-450717",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-ppm-cpm-ps-heidelberg-126420",
+      "title": "Senior Consultant SAP PPM/CPM/PS (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Design"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ppm-cpm-ps-heidelberg-126420",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-plm-heidelberg-424458",
+      "title": "(Senior) Consultant SAP PLM (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Design"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-plm-heidelberg-424458",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-qm-heidelberg-374725",
+      "title": "Senior Consultant SAP QM (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Manufacturing ERP"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-qm-heidelberg-374725",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-solution-architect-sap-dm-dortmund-447217",
+      "title": "Solution Architect SAP DM (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Manufacturing MES",
+        "Remote"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-solution-architect-sap-dm-dortmund-447217",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-pp-ps-pm-im-application-management-support-heidelberg-473602",
+      "title": "(Senior) Consultant SAP PP/PS/PM im Application Management Support (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "AMS"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ps-pm-im-application-management-support-heidelberg-473602",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-le-mm-im-application-management-support-heidelberg-14737",
+      "title": "(Senior) Consultant SAP LE/MM im Application Management Support (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "AMS"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-le-mm-im-application-management-support-heidelberg-14737",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-consultant-sap-s-4hana-service-heidelberg-480937",
+      "title": "Senior Consultant SAP S/4HANA Service (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "tags": [
+        "remote",
+        "Operate",
+        "Remote"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-s-4hana-service-heidelberg-480937",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-system-performance-optimisation-heidelberg-53633",
+      "title": "(Senior) Consultant SAP System Performance Optimisation (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "SLT Finance"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-system-performance-optimisation-heidelberg-53633",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-expert-material-master-data-end-to-end-product-data-heidelberg-238115",
+      "title": "(Senior) Expert Material Master Data & End-to-End Product Data (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "Master Data Management"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-expert-material-master-data-end-to-end-product-data-heidelberg-238115",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-supply-chain-performance-improvement-heidelberg-454825",
+      "title": "Senior Consultant Supply Chain Performance Improvement (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "E2E Value Chain & Integration"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-supply-chain-performance-improvement-heidelberg-454825",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-sap-hcm-payroll-consultant-all-genders-heidelberg-392016",
+      "title": "(Senior) SAP HCM Payroll Consultant (all genders)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "HCM"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-payroll-consultant-all-genders-heidelberg-392016",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148",
+      "title": "(Senior) SAP SuccessFactors Consultant – Onboarding (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "tags": [
+        "remote",
+        "HCM",
+        "Remote"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-sap-hcm-allrounder-heidelberg-121752",
+      "title": "(Senior) SAP HCM Allrounder (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "HCM"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-allrounder-heidelberg-121752",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-abap-hcm-developer-heidelberg-51062",
+      "title": "(Senior) ABAP HCM Developer (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "HCM"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-hcm-developer-heidelberg-51062",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-cloud-integration-specialist-heidelberg-468390",
+      "title": "(Senior) Cloud Integration Specialist (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "HCM"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-cloud-integration-specialist-heidelberg-468390",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-sap-successfactors-consultant-learning-heidelberg-476101",
+      "title": "(Senior) SAP SuccessFactors Consultant – Learning (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "HCM"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-learning-heidelberg-476101",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-221876",
+      "title": "(Senior) SAP SuccessFactors Consultant – Compensation / Performance & Goals (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "HCM"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-221876",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-sap-successfactors-consultant-all-genders-employee-central-ec-payroll-heidelberg-485219",
+      "title": "(Senior) SAP SuccessFactors Consultant (all genders) - Employee Central (EC) Payroll (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "tags": [
+        "HCM"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-all-genders-employee-central-ec-payroll-heidelberg-485219",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-ingenieur-reseaux-securite-support-l2-l3-palo-alto-boulogne-billancourt-230781",
+      "title": "Ingénieur Réseaux Sécurité support L2/L3 Palo Alto",
+      "company": "Nomios",
+      "location": "Boulogne Billancourt, Île-de-France, France",
+      "remote": false,
+      "tags": [
+        "Support"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:51:28.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/nomios/ingenieur-reseaux-securite-support-l2-l3-palo-alto-boulogne-billancourt-230781",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-machine-learning-engineer-paris-352114",
+      "title": "Machine Learning Engineer",
+      "company": "Linkup",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "Tech"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:40:18.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/linkup/machine-learning-engineer-paris-352114",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-forward-deployed-engineer-paris-378396",
+      "title": "Forward Deployed Engineer",
+      "company": "Linkup",
+      "location": "Paris Office",
+      "remote": false,
+      "tags": [
+        "GTM"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:40:18.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/linkup/forward-deployed-engineer-paris-378396",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-emea-partnerships-lead-london-206697",
+      "title": "EMEA Partnerships Lead",
+      "company": "Stuut Ai",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:40:16.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/stuut-ai/emea-partnerships-lead-london-206697",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-member-of-technical-staff-london-153562",
+      "title": "Member of Technical Staff",
+      "company": "Slingshotai",
+      "location": "London",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:40:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/slingshotai/member-of-technical-staff-london-153562",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-head-of-clinical-operations-paris-451719",
+      "title": "Head of Clinical Operations",
+      "company": "Resilience Care",
+      "location": "Paris",
+      "remote": false,
+      "tags": [
+        "Medical"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:40:15.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/resilience-care/head-of-clinical-operations-paris-451719",
+      "source": "ARBEITNOW"
+    },
+    {
+      "id": "arbeitnow-senior-full-stack-engineer-ai-security-paris-149816",
+      "title": "Senior Full Stack Engineer | AI & Security",
+      "company": "Escape",
+      "location": "Paris Office",
+      "remote": false,
+      "tags": [
+        "Tech"
+      ],
+      "salary": null,
+      "publishedAt": "2026-12-27T12:40:15.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/escape/senior-full-stack-engineer-ai-security-paris-149816",
       "source": "ARBEITNOW"
     },
     {
@@ -169,34 +2465,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-senior-mechanical-engineer-aachen-431934",
-      "title": "Senior Mechanical Engineer (f/m/d)",
-      "company": "Black Semiconductor GmbH",
-      "location": "Aachen, Germany",
-      "remote": false,
-      "tags": [
-        "Fab Management"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-mechanical-engineer-aachen-431934",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-treasury-specialist-aachen-494201",
-      "title": "Senior Treasury Specialist (w/m/d)",
-      "company": "Black Semiconductor GmbH",
-      "location": "Aachen, Germany",
-      "remote": false,
-      "tags": [
-        "Finance & Accounting Department"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-treasury-specialist-aachen-494201",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-senior-data-product-partner-control-london-418112",
       "title": "Senior Data Product Partner - Control",
       "company": "Perk",
@@ -278,202 +2546,6 @@
       "salary": null,
       "publishedAt": "2026-12-27T09:40:20.000Z",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/special-projects-lead-london-17622",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-security-engineer-generalist-london-93124",
-      "title": "Security Engineer | Generalist",
-      "company": "Arq",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Security"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:20.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/security-engineer-generalist-london-93124",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-cam-ingenieur-hamburg-238351",
-      "title": "CAM-Ingenieur (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Production"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/cam-ingenieur-hamburg-238351",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-fertigungsingenieur-hamburg-242121",
-      "title": "Fertigungsingenieur (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Production"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/fertigungsingenieur-hamburg-242121",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-supply-chain-analyst-hamburg-34522",
-      "title": "Supply Chain Analyst (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Quality and Supply Chain"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-34522",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-operations-manager-hamburg-494720",
-      "title": "Operations Manager (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Production"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/operations-manager-hamburg-494720",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-cnc-zerspanungsmechaniker-hamburg-143242",
-      "title": "CNC-Zerspanungsmechaniker (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Production"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/cnc-zerspanungsmechaniker-hamburg-143242",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-cam-engineer-hamburg-141931",
-      "title": "CAM Engineer (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Production"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/cam-engineer-hamburg-141931",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-manufacturing-engineer-hamburg-121110",
-      "title": "Manufacturing Engineer (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Production"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/manufacturing-engineer-hamburg-121110",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-supply-chain-analyst-hamburg-158879",
-      "title": "Supply Chain Analyst (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Quality and Supply Chain"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-158879",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-operations-manager-hamburg-33153",
-      "title": "Operations Manager (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Production"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/operations-manager-hamburg-33153",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-cnc-machinist-hamburg-280023",
-      "title": "CNC Machinist (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Production"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/cnc-machinist-hamburg-280023",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-cmm-programmierer-hamburg-313222",
-      "title": "CMM-Programmierer (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Quality and Supply Chain"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/cmm-programmierer-hamburg-313222",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-cmm-programmer-hamburg-174400",
-      "title": "CMM Programmer (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "tags": [
-        "Quality and Supply Chain"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/cmm-programmer-hamburg-174400",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-principal-consultant-strategic-infrastructure-advisory-london-394829",
-      "title": "Principal Consultant - Strategic Infrastructure Advisory",
-      "company": "dss+",
-      "location": "London, Greater London, United Kingdom",
-      "remote": false,
-      "tags": [
-        "Infrastructure Consulting"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T09:31:32.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dss/principal-consultant-strategic-infrastructure-advisory-london-394829",
       "source": "ARBEITNOW"
     },
     {
@@ -735,48 +2807,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-kaufmannischer-sachbearbeiter-rechnungswesen-mahnwesen-voll-oder-teilzeit-munich-404482",
-      "title": "Kaufmännischer Sachbearbeiter (m/w/d) – Rechnungswesen & Mahnwesen | Voll- oder Teilzeit",
-      "company": "P3 Security GmbH",
-      "location": "Munich",
-      "remote": false,
-      "tags": [
-        "Accounts Receivable"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T08:30:39.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/p3-security-gmbh/kaufmannischer-sachbearbeiter-rechnungswesen-mahnwesen-voll-oder-teilzeit-munich-404482",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-product-manager-berlin-351333",
-      "title": "Product Manager",
-      "company": "Auto Gestalt",
-      "location": "Berlin",
-      "remote": false,
-      "tags": [
-        "Product Management"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T08:30:39.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/auto-gestalt/product-manager-berlin-351333",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-data-analyst-london-332921",
-      "title": "Data Analyst",
-      "company": "Cclfg",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "NS Partners"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:55:15.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cclfg/data-analyst-london-332921",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-european-union-paris-15914",
       "title": "(2027 PhD/ABD graduates) Senior Associate (Antitrust & Competition Economics) - European Union",
       "company": "charlesriverassociates",
@@ -788,62 +2818,6 @@
       "salary": null,
       "publishedAt": "2026-12-27T06:55:15.000Z",
       "url": "https://www.arbeitnow.fr/jobs/companies/charlesriverassociates/2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-european-union-paris-15914",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-european-union-dusseldorf-munich-396681",
-      "title": "(2027 PhD/ABD graduates) Senior Associate (Antitrust & Competition Economics) - European Union",
-      "company": "charlesriverassociates",
-      "location": "Dusseldorf; Munich",
-      "remote": false,
-      "tags": [
-        "Antitrust & Competition Economics"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:55:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-european-union-dusseldorf-munich-396681",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-united-kingdom-london-197779",
-      "title": "(2027 PhD/ABD graduates) Senior Associate (Antitrust & Competition Economics) - United Kingdom",
-      "company": "charlesriverassociates",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Antitrust & Competition Economics"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:55:14.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-united-kingdom-london-197779",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-2027-masters-graduates-consulting-associate-european-competition-practice-london-85648",
-      "title": "[2027 Master's graduates] Consulting Associate (European Competition practice)",
-      "company": "charlesriverassociates",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Antitrust & Competition Economics"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:55:14.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-masters-graduates-consulting-associate-european-competition-practice-london-85648",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-2027-bachelors-graduates-analyst-european-competition-practice-london-325826",
-      "title": "[2027 Bachelor's graduates] Analyst (European Competition practice)",
-      "company": "charlesriverassociates",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Antitrust & Competition Economics"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:55:14.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-bachelors-graduates-analyst-european-competition-practice-london-325826",
       "source": "ARBEITNOW"
     },
     {
@@ -875,48 +2849,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-growth-manager-london-362991",
-      "title": "Growth Manager",
-      "company": "Allica Bank",
-      "location": "London Office",
-      "remote": false,
-      "tags": [
-        "Growth"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:40:18.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/growth-manager-london-362991",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-manager-people-advisors-london-177254",
-      "title": "Senior Manager, People Advisors",
-      "company": "Legora",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "People"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:40:17.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/legora/senior-manager-people-advisors-london-177254",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-revenue-operations-manager-field-operations-london-495894",
-      "title": "Revenue Operations Manager, Field Operations",
-      "company": "Legora",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Finance"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:40:17.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/legora/revenue-operations-manager-field-operations-london-495894",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-customer-success-manager-france-paris-france-123607",
       "title": "Customer Success Manager - France 🇫🇷",
       "company": "Alan",
@@ -931,79 +2863,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-tech-lead-munich-116447",
-      "title": "Tech Lead",
-      "company": "Secfix",
-      "location": "Remote - Munich",
-      "remote": true,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/secfix/tech-lead-munich-116447",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-head-of-product-engineering-munich-58472",
-      "title": "Head of Product Engineering",
-      "company": "Secfix",
-      "location": "Remote - Munich",
-      "remote": true,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/secfix/head-of-product-engineering-munich-58472",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-engineering-manager-release-engineering-berlin-9392",
-      "title": "Engineering Manager, Release Engineering",
-      "company": "Superhuman",
-      "location": "Hub - Berlin",
-      "remote": false,
-      "tags": [
-        "Engineering",
-        "Product",
-        "Design",
-        "and Marketing"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/superhuman/engineering-manager-release-engineering-berlin-9392",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-implementation-lead-london-461947",
-      "title": "Implementation lead",
-      "company": "Watershed",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Customer"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:40:16.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/watershed/implementation-lead-london-461947",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-site-associate-editions-bermondsey-london-61763",
-      "title": "Site Associate - Editions Bermondsey",
-      "company": "Deliveroo",
-      "location": "London - Acton (Editions)",
-      "remote": false,
-      "tags": [
-        "All Cost Centers"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:40:16.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/site-associate-editions-bermondsey-london-61763",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-stage-online-marketing-content-s-hertogenbosch-94649",
       "title": "Stage Online Marketing - Content",
       "company": "Prijsvrij Vakanties",
@@ -1015,20 +2874,6 @@
       "salary": null,
       "publishedAt": "2026-12-27T06:31:39.000Z",
       "url": "https://www.arbeitnow.nl/jobs/companies/prijsvrij-vakanties/stage-online-marketing-content-s-hertogenbosch-94649",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-produktentwickler-frische-visbek-240675",
-      "title": "Produktentwickler (m/w/d) Frische",
-      "company": "Plukon Food Group Germany",
-      "location": "Visbek, Niedersachsen, Deutschland",
-      "remote": false,
-      "tags": [
-        "Sonstiges"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:31:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/plukon-food-group-germany/produktentwickler-frische-visbek-240675",
       "source": "ARBEITNOW"
     },
     {
@@ -1057,62 +2902,6 @@
       "salary": null,
       "publishedAt": "2026-12-27T06:31:37.000Z",
       "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorante-en-unstrain-reveler-les-tensions-de-mobilite-par-apprentissage-de-representations-cdd-de-18-mois-palaiseau-415192",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-control-systems-engineer-vehicle-dynamics-abstraction-gilching-236324",
-      "title": "Senior Control Systems Engineer – Vehicle Dynamics & Abstraction (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "location": "Gilching, Bayern, Germany",
-      "remote": false,
-      "tags": [
-        "Software"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:31:36.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-control-systems-engineer-vehicle-dynamics-abstraction-gilching-236324",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-payload-integration-engineer-ugv-platforms-munchen-472025",
-      "title": "Senior Payload Integration Engineer - UGV Platforms (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "location": "München, Bayern, Germany",
-      "remote": false,
-      "tags": [
-        "Software"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:31:36.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-payload-integration-engineer-ugv-platforms-munchen-472025",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-product-manager-mission-payload-land-gilching-493076",
-      "title": "Product Manager Mission Payload Land (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "location": "Gilching, Bayern, Germany",
-      "remote": false,
-      "tags": [
-        "Product Management"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:31:36.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/product-manager-mission-payload-land-gilching-493076",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-product-manager-autonomous-trucking-gilching-10034",
-      "title": "Product Manager Autonomous Trucking (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "location": "Gilching, Bayern, Germany",
-      "remote": false,
-      "tags": [
-        "Product Management"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T06:31:36.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/product-manager-autonomous-trucking-gilching-10034",
       "source": "ARBEITNOW"
     },
     {
@@ -1214,34 +3003,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-senior-investor-reporting-fund-industry-munich-251935",
-      "title": "Senior Investor Reporting Fund Industry",
-      "company": "coni+partner AG",
-      "location": "Munich",
-      "remote": false,
-      "tags": [
-        "Finance"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T05:30:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/conipartner-ag/senior-investor-reporting-fund-industry-munich-251935",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
-      "title": "Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)",
-      "company": "FLC-GROUP",
-      "location": "Essen",
-      "remote": false,
-      "tags": [
-        "Quality Management"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T04:17:26.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flc-group/mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-field-marketing-manager-france-paris-340907",
       "title": "Field Marketing Manager - France",
       "company": "Verkada",
@@ -1253,34 +3014,6 @@
       "salary": null,
       "publishedAt": "2026-12-27T03:55:16.000Z",
       "url": "https://www.arbeitnow.fr/jobs/companies/verkada/field-marketing-manager-france-paris-340907",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-forward-deployed-engineer-ml-london-326418",
-      "title": "Forward Deployed Engineer - ML (London)",
-      "company": "Modal",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Engineering Department"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:40:15.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/modal/forward-deployed-engineer-ml-london-326418",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-lead-product-manager-london-407306",
-      "title": "Lead Product Manager",
-      "company": "Faculty",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Product Management & Design"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:40:15.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/lead-product-manager-london-407306",
       "source": "ARBEITNOW"
     },
     {
@@ -1296,118 +3029,6 @@
       "salary": null,
       "publishedAt": "2026-12-27T03:40:15.000Z",
       "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/director-of-product-marketing-lausanne-69704",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-member-of-technical-staff-platform-london-139124",
-      "title": "Member of Technical Staff, Platform",
-      "company": "True Talent Solutions Partners",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Client Roles"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:40:14.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/member-of-technical-staff-platform-london-139124",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-research-engineer-product-london-472195",
-      "title": "Research Engineer, Product",
-      "company": "True Talent Solutions Partners",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Client Roles"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:40:14.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/research-engineer-product-london-472195",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-founding-deployment-strategist-london-438553",
-      "title": "Founding Deployment Strategist",
-      "company": "True Talent Solutions Partners",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Client Roles"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:40:14.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-deployment-strategist-london-438553",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-full-cycle-technical-recruiter-london-111142",
-      "title": "Full Cycle Technical Recruiter",
-      "company": "Brainco",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "G&A"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:40:14.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/brainco/full-cycle-technical-recruiter-london-111142",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-software-engineer-ml-ops-london-27369",
-      "title": "Software Engineer, ML Ops",
-      "company": "Cohere",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Engineering & Infra"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:40:13.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cohere/software-engineer-ml-ops-london-27369",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-ppc-lead-london-486064",
-      "title": "PPC Lead",
-      "company": "Quantum",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Marketing"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:40:13.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/ppc-lead-london-486064",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-engagement-manager-london-274083",
-      "title": "Engagement Manager (London)",
-      "company": "LangChain",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Customer Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:40:13.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/engagement-manager-london-274083",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-activation-specialist-london-224111",
-      "title": "Activation Specialist (London)",
-      "company": "LangChain",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Customer Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:40:13.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/activation-specialist-london-224111",
       "source": "ARBEITNOW"
     },
     {
@@ -1437,90 +3058,6 @@
       "salary": null,
       "publishedAt": "2026-12-27T03:31:49.000Z",
       "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/ai-engineer-woerden-165326",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-werkstudent-strategie-ausschreibungen-projektorganisation-zulpich-448939",
-      "title": "Werkstudent: Strategie, Ausschreibungen & Projektorganisation (m/w/d)",
-      "company": "VitaForst International Management of Forest & Landscape e.K.",
-      "location": "Zülpich, Nordrhein-Westfalen, Deutschland",
-      "remote": false,
-      "tags": [
-        "Administration / Backoffice"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:31:43.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vitaforst-international-management-of-forest-landscape-ek/werkstudent-strategie-ausschreibungen-projektorganisation-zulpich-448939",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-group-accountant-regensburg-435505",
-      "title": "Senior Group Accountant (m/f/d)",
-      "company": "SGB-SMIT Group",
-      "location": "Regensburg, Bayern, Germany",
-      "remote": false,
-      "tags": [
-        "Finance"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:31:41.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sgb-smit-group/senior-group-accountant-regensburg-435505",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-data-scientist-berlin-germany-493436",
-      "title": "Data Scientist",
-      "company": "Lever Implementation Training Environment",
-      "location": "Berlin, Germany",
-      "remote": false,
-      "tags": [
-        "Data & Analytics"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:36.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lever-implementation-training-environment/data-scientist-berlin-germany-493436",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-aws-cloud-security-engineer-uk-57025",
-      "title": "AWS Cloud Security Engineer",
-      "company": "Jobgether",
-      "location": "UK",
-      "remote": false,
-      "tags": [
-        "IT"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:36.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/jobgether/aws-cloud-security-engineer-uk-57025",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-quality-engineer-london-461917",
-      "title": "Senior Quality Engineer",
-      "company": "Hypersonica",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:35.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hypersonica/senior-quality-engineer-london-461917",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-trading-analytics-developer-quantitative-trading-london-392843",
-      "title": "Trading Analytics Developer, Quantitative Trading",
-      "company": "Crypto.com",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Quant Front Office"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:35.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cryptocom/trading-analytics-developer-quantitative-trading-london-392843",
       "source": "ARBEITNOW"
     },
     {
@@ -1580,132 +3117,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-senior-embedded-software-engineer-munich-136610",
-      "title": "Senior Embedded Software Engineer",
-      "company": "Hypersonica",
-      "location": "Munich",
-      "remote": false,
-      "tags": [
-        "Software"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-embedded-software-engineer-munich-136610",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-electronic-warfare-engineer-munich-5237",
-      "title": "Senior Electronic Warfare Engineer",
-      "company": "Hypersonica",
-      "location": "Munich",
-      "remote": false,
-      "tags": [
-        "System Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-electronic-warfare-engineer-munich-5237",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-internships-working-students-at-hypersonica-munich-154392",
-      "title": "Internships & working students at Hypersonica",
-      "company": "Hypersonica",
-      "location": "Munich",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/internships-working-students-at-hypersonica-munich-154392",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-embedded-software-engineer-munich-182695",
-      "title": "Embedded Software Engineer",
-      "company": "Hypersonica",
-      "location": "Munich",
-      "remote": false,
-      "tags": [
-        "Software"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/embedded-software-engineer-munich-182695",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-genai-engineer-ai-backbone-community-uk-334878",
-      "title": "Senior GenAI Engineer - AI Backbone Community (UK)",
-      "company": "Pigment",
-      "location": "UK",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:34.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/pigment/senior-genai-engineer-ai-backbone-community-uk-334878",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-backend-software-engineer-uk-london-39621",
-      "title": "Senior Backend Software Engineer (UK)",
-      "company": "Pigment",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:34.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/pigment/senior-backend-software-engineer-uk-london-39621",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-enterprise-account-executive-uki-london-195171",
-      "title": "Enterprise Account Executive - UK&I",
-      "company": "Pigment",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Sales"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:34.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/pigment/enterprise-account-executive-uki-london-195171",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-market-data-analyst-dry-bulk-united-kingdom-203562",
-      "title": "Market Data Analyst - Dry Bulk",
-      "company": "Kpler",
-      "location": "United Kingdom",
-      "remote": false,
-      "tags": [
-        "Ags & Dry"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:34.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-kdb-specialist-fixed-income-algo-trading-analytics-london-126639",
-      "title": "Senior KDB+ Specialist – Fixed Income Algo Trading & Analytics",
-      "company": "MARGO",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "UK Team"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:34.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/margo/senior-kdb-specialist-fixed-income-algo-trading-analytics-london-126639",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-aml-customer-excellence-lead-eu-france-252033",
       "title": "AML Customer Excellence Lead, EU",
       "company": "Jobgether",
@@ -1717,48 +3128,6 @@
       "salary": null,
       "publishedAt": "2026-12-27T03:27:34.000Z",
       "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/aml-customer-excellence-lead-eu-france-252033",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-frontend-engineer-react-berlin-145815",
-      "title": "Senior Frontend Engineer - React",
-      "company": "Researchgate",
-      "location": "Berlin",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T03:27:32.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-145815",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-director-growth-268661",
-      "title": "Director, Growth",
-      "company": "HugeInc",
-      "location": "Remote",
-      "remote": false,
-      "tags": [
-        "Growth"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:55:19.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hugeinc/director-growth-268661",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-data-analyst-london-308956",
-      "title": "Data Analyst",
-      "company": "Avepoint",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Data & AI"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:55:15.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956",
       "source": "ARBEITNOW"
     },
     {
@@ -1790,22 +3159,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-remote-senior-data-scientist-research-eu-uk-berlin-244525",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "company": "Makersite GmbH",
-      "location": "Remote job",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Technology",
-        "Remote"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:51:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-projectmanager-datacenters-den-haag-419809",
       "title": "Projectmanager Datacenters",
       "company": "Deerns Groep BV",
@@ -1817,68 +3170,6 @@
       "salary": null,
       "publishedAt": "2026-12-27T00:51:45.000Z",
       "url": "https://www.arbeitnow.nl/jobs/companies/deerns-groep-bv/projectmanager-datacenters-den-haag-419809",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-cloud-developer-bonn-226571",
-      "title": "Senior Cloud Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Bonn, Nordrhein-Westfalen, Deutschland",
-      "remote": false,
-      "tags": [
-        "Customer Cluster Defense & Public Security"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-226571",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-remote-senior-network-engineer-bonn-313227",
-      "title": "Senior Network Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-remote-cloud-platform-engineer-betrieb-bonn-395908",
-      "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-115614",
-      "title": "Senior Cloud Software Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
       "source": "ARBEITNOW"
     },
     {
@@ -1896,34 +3187,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-sales-director-agentic-customer-service-london-165988",
-      "title": "Sales Director, Agentic Customer Service",
-      "company": "Kraken",
-      "location": "London, UK",
-      "remote": false,
-      "tags": [
-        "Commercial"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:40:15.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/sales-director-agentic-customer-service-london-165988",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-revenue-controller-london-471499",
-      "title": "Revenue Controller",
-      "company": "Kraken",
-      "location": "London, UK",
-      "remote": false,
-      "tags": [
-        "Finance"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:40:15.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-head-of-product-experience-amsterdam-185380",
       "title": "Head of Product Experience",
       "company": "Vio",
@@ -1935,76 +3198,6 @@
       "salary": null,
       "publishedAt": "2026-12-27T00:40:14.000Z",
       "url": "https://www.arbeitnow.nl/jobs/companies/vio/head-of-product-experience-amsterdam-185380",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-fabrication-technician-cleanroom-contract-london-117868",
-      "title": "Fabrication Technician (Cleanroom) (Contract)",
-      "company": "Olix",
-      "location": "London, UK",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:40:13.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/fabrication-technician-cleanroom-contract-london-117868",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-flight-ticketing-and-disruption-manager-london-399833",
-      "title": "Flight Ticketing and Disruption Manager",
-      "company": "loveholidays",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Customer Experience"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:40:13.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/loveholidays/flight-ticketing-and-disruption-manager-london-399833",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-product-marketing-manager-international-german-speaker-london-429482",
-      "title": "Senior Product Marketing Manager - International (German Speaker)",
-      "company": "loveholidays",
-      "location": "London",
-      "remote": false,
-      "tags": [
-        "Product"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:40:13.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/loveholidays/senior-product-marketing-manager-international-german-speaker-london-429482",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-junior-financial-controller-amsterdam-247608",
-      "title": "Junior Financial Controller",
-      "company": "Nivoda",
-      "location": "Remote - European timezone",
-      "remote": true,
-      "tags": [
-        "Finance"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:40:13.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-product-lead-adtech-berlin-381241",
-      "title": "Product Lead - Adtech",
-      "company": "Almedia",
-      "location": "Berlin",
-      "remote": false,
-      "tags": [
-        "Product"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-27T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/almedia/product-lead-adtech-berlin-381241",
       "source": "ARBEITNOW"
     },
     {
@@ -2036,49 +3229,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-people-ops-intern-berlin-429320",
-      "title": "People Ops Intern",
-      "company": "Taktile",
-      "location": "Berlin Office",
-      "remote": false,
-      "tags": [
-        "People"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T21:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-remote-software-engineer-operations-research-212898",
-      "title": "Software Engineer, Operations Research",
-      "company": "Circuithub",
-      "location": "Remote",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Software Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-creative-strategist-producer-berlin-475364",
-      "title": "Creative Strategist & Producer (m/f/d)",
-      "company": "praxipal",
-      "location": "Berlin",
-      "remote": false,
-      "tags": [
-        "Go-to-Market"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-chief-financial-officer-amsterdam-479450",
       "title": "Chief Financial Officer",
       "company": "Fastned",
@@ -2107,34 +3257,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-first-line-manager-all-genders-munich-338661",
-      "title": "First Line Manager (all genders)",
-      "company": "Lio",
-      "location": "Munich Office",
-      "remote": false,
-      "tags": [
-        "Go-To-Market"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T18:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/first-line-manager-all-genders-munich-338661",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-director-sales-all-genders-munich-59322",
-      "title": "Director Sales (all genders)",
-      "company": "Lio",
-      "location": "Munich Office",
-      "remote": false,
-      "tags": [
-        "Go-To-Market"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T18:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/director-sales-all-genders-munich-59322",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-commercial-counsel-fellowship-hybrid-17434",
       "title": "Commercial Counsel Fellowship",
       "company": "Runway",
@@ -2160,20 +3282,6 @@
       "salary": null,
       "publishedAt": "2026-12-26T18:40:12.000Z",
       "url": "https://www.arbeitnow.ch/jobs/companies/proxima-fusion-gmbh/electrical-distribution-engineer-zurich-296256",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-ai-automation-lead-berlin-32766",
-      "title": "AI & Automation Lead (f/m/x)",
-      "company": "Lemon Markets",
-      "location": "Berlin (Hybrid)",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T18:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
       "source": "ARBEITNOW"
     },
     {
@@ -2233,54 +3341,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
-      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-      "company": "thexton armstrong",
-      "location": "Berlin",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Remote",
-        "Business Consulting"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T17:00:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
-      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-      "company": "thexton armstrong",
-      "location": "Berlin",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Remote",
-        "Business Consulting"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T17:00:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-337186",
-      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-      "company": "thexton armstrong",
-      "location": "Berlin",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Remote",
-        "Business Consulting"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T17:00:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-337186",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-senior-principal-sap-s-4hana-finance-consultant-zurich-384095",
       "title": "Senior / Principal SAP S/4HANA Finance Consultant",
       "company": "Amstad Personal",
@@ -2322,34 +3382,6 @@
       "salary": null,
       "publishedAt": "2026-12-26T15:40:13.000Z",
       "url": "https://www.arbeitnow.fr/jobs/companies/condukt/founding-account-executive-france-paris-93692",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-founding-account-executive-dach-germany-406305",
-      "title": "Founding Account Executive (DACH)",
-      "company": "Condukt",
-      "location": "Germany",
-      "remote": false,
-      "tags": [
-        "GTM"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T15:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-406305",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-medizinische-fachangestellte-bochum-dahlhausen-493524",
-      "title": "Medizinische Fachangestellte (m/w/d)",
-      "company": "PraxisEins",
-      "location": "Linden Dahlhausen",
-      "remote": false,
-      "tags": [
-        "MFA"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T15:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/praxiseins/medizinische-fachangestellte-bochum-dahlhausen-493524",
       "source": "ARBEITNOW"
     },
     {
@@ -2405,134 +3437,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-remote-senior-ma-associate-berlin-320906",
-      "title": "(Senior) M&A Associate (w/m/d)",
-      "company": "Arsipa GmbH",
-      "location": "Homeoffice",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Arsipa Holding",
-        "Remote"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T15:31:26.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-ma-associate-berlin-320906",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-25917",
-      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
-      "company": "Lamm HR GmbH",
-      "location": "Landkreis Bergstraße, Hessen, Deutschland",
-      "remote": false,
-      "tags": [
-        "Quality"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T15:31:25.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-25917",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-executive-assistant-business-operations-manager-munich-119952",
-      "title": "Executive Assistant & Business Operations Manager (m/w/d)",
-      "company": "nanacom Kommunikationskollektiv GmbH",
-      "location": "Munich",
-      "remote": false,
-      "tags": [
-        "Business Operations"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T15:30:55.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/nanacom-kommunikationskollektiv-gmbh/executive-assistant-business-operations-manager-munich-119952",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-artist-manager-influencer-manager-berlin-411244",
-      "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Berlin",
-      "remote": false,
-      "tags": [
-        "Social Media Manager"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T14:00:54.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-411244",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-artist-manager-influencer-manager-berlin-157597",
-      "title": "Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Berlin",
-      "remote": false,
-      "tags": [
-        "Social Media Manager"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T14:00:54.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-157597",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-junior-artist-manager-influencer-manager-berlin-109640",
-      "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Berlin",
-      "remote": false,
-      "tags": [
-        "Social Media Manager"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T14:00:54.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-109640",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-artist-manager-influencer-manager-mulheim-148409",
-      "title": "Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Mülheim",
-      "remote": false,
-      "tags": [
-        "Social Media Manager"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T14:00:53.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-148409",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-artist-manager-influencer-manager-mulheim-383242",
-      "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Mülheim",
-      "remote": false,
-      "tags": [
-        "Social Media Manager"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T14:00:53.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-383242",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-junior-artist-manager-influencer-manager-mulheim-307527",
-      "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "location": "Mülheim",
-      "remote": false,
-      "tags": [
-        "Social Media Manager"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T14:00:53.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-307527",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-planning-strategique-social-media-stage-paris-499991",
       "title": "Planning Stratégique & Social Media - STAGE (F/H/X)",
       "company": "Wundermanthompson",
@@ -2558,34 +3462,6 @@
       "salary": null,
       "publishedAt": "2026-12-26T12:40:15.000Z",
       "url": "https://www.arbeitnow.fr/jobs/companies/aire/global-hr-people-operations-partner-paris-346185",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-strategic-partner-manager-berlin-354288",
-      "title": "Strategic Partner Manager",
-      "company": "Prior Labs",
-      "location": "Berlin",
-      "remote": false,
-      "tags": [
-        "Go-to-Market"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T12:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/strategic-partner-manager-berlin-354288",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-teamleiter-fulfillment-garching-bei-munchen-439725",
-      "title": "Teamleiter Fulfillment (m/w/d)",
-      "company": "Rohlik",
-      "location": "Garching bei München, Germany",
-      "remote": false,
-      "tags": [
-        "Operations & Supply Chain"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T12:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/rohlik/teamleiter-fulfillment-garching-bei-munchen-439725",
       "source": "ARBEITNOW"
     },
     {
@@ -2615,20 +3491,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-intern-machine-learning-12-months-gilching-262891",
-      "title": "Intern - Machine Learning 12 months (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "location": "Gilching, Bayern, Germany",
-      "remote": false,
-      "tags": [
-        "Student & Early Professionals"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T12:31:34.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/intern-machine-learning-12-months-gilching-262891",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-technology-transformation-senior-paris-307987",
       "title": "Technology Transformation - Senior",
       "company": "EIGHT ADVISORY SAS",
@@ -2640,20 +3502,6 @@
       "salary": null,
       "publishedAt": "2026-12-26T12:31:34.000Z",
       "url": "https://www.arbeitnow.fr/jobs/companies/eight-advisory-sas/technology-transformation-senior-paris-307987",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-community-manager-fur-redakteure-journalisten-regensburg-445147",
-      "title": "Senior Community Manager (m/w/d) für Redakteure & Journalisten",
-      "company": "CipSoft GmbH",
-      "location": "Regensburg, Bayern, Deutschland",
-      "remote": false,
-      "tags": [
-        "Community Management"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T12:31:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cipsoft-gmbh/senior-community-manager-fur-redakteure-journalisten-regensburg-445147",
       "source": "ARBEITNOW"
     },
     {
@@ -2713,49 +3561,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-remote-senior-project-manager-intralogistics-and-robotics-337041",
-      "title": "Senior Project Manager (Intralogistics and Robotics)",
-      "company": "Nomagic",
-      "location": "Remote",
-      "remote": true,
-      "tags": [
-        "remote",
-        "230 - Customer support"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T12:07:27.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/nomagic/remote-senior-project-manager-intralogistics-and-robotics-337041",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-project-manager-intralogistics-and-robotics-dortmund-73815",
-      "title": "Senior Project Manager (Intralogistics and Robotics)",
-      "company": "Nomagic",
-      "location": "Dortmund",
-      "remote": false,
-      "tags": [
-        "230 - Customer support"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T12:07:27.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/nomagic/senior-project-manager-intralogistics-and-robotics-dortmund-73815",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-regional-sales-director-eastern-europe-germany-83556",
-      "title": "Regional Sales Director-Eastern Europe",
-      "company": "Jetsupport",
-      "location": "Germany",
-      "remote": false,
-      "tags": [
-        "Sales"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T12:07:26.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/jetsupport/regional-sales-director-eastern-europe-germany-83556",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-head-of-insurance-supply-zurich-389176",
       "title": "Head of Insurance Supply",
       "company": "Grape Health",
@@ -2770,21 +3575,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-head-of-capital-formation-platform-community-berlin-171230",
-      "title": "Head of Capital Formation, Platform & Community (m/w/d)",
-      "company": "P3A",
-      "location": "Berlin",
-      "remote": false,
-      "tags": [
-        "Public Relations",
-        "Corporate Communication"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T11:01:01.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/p3a/head-of-capital-formation-platform-community-berlin-171230",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-bazel-engineer-france-105621",
       "title": "Bazel Engineer",
       "company": "Tweag by Modus Create",
@@ -2794,20 +3584,6 @@
       "salary": null,
       "publishedAt": "2026-12-26T09:45:23.000Z",
       "url": "https://www.arbeitnow.fr/jobs/companies/tweag-by-modus-create/bazel-engineer-france-105621",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-strategy-operations-germany-berlin-431310",
-      "title": "Strategy & Operations - (m/w/d) - Germany 🇩🇪",
-      "company": "Pennylane De",
-      "location": "Berlin Office",
-      "remote": false,
-      "tags": [
-        "Strategy & Operations"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T09:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/pennylane-de/strategy-operations-germany-berlin-431310",
       "source": "ARBEITNOW"
     },
     {
@@ -2836,34 +3612,6 @@
       "salary": null,
       "publishedAt": "2026-12-26T09:31:37.000Z",
       "url": "https://www.arbeitnow.fr/jobs/companies/le-fourgon/stage-conseiller-client-service-client-h-f-wambrechies-315744",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-people-partner-all-genders-berlin-63056",
-      "title": "Senior People Partner (all genders)",
-      "company": "Distribusion Technologies",
-      "location": "Berlin, Berlin, Germany",
-      "remote": false,
-      "tags": [
-        "People"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T09:31:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-people-partner-all-genders-berlin-63056",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-praktikantin-brand-product-marketing-berlin-200038",
-      "title": "Praktikant*in Brand & Product Marketing (m/w/d)",
-      "company": "Amperecloud GmbH",
-      "location": "Berlin , Berlin, Germany",
-      "remote": false,
-      "tags": [
-        "Marketing"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T09:31:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-200038",
       "source": "ARBEITNOW"
     },
     {
@@ -2906,62 +3654,6 @@
       "salary": null,
       "publishedAt": "2026-12-26T09:31:33.000Z",
       "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/senior-frontend-engineer-technical-lead-amsterdam-192036",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-supply-chain-co-founder-head-of-product-100-remote-duisburg-364622",
-      "title": "Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "company": "Ewor",
-      "location": "Duisburg",
-      "remote": false,
-      "tags": [
-        "EWOR"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/supply-chain-co-founder-head-of-product-100-remote-duisburg-364622",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-mobility-co-founder-head-of-product-100-remote-stuttgart-256153",
-      "title": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "company": "Ewor",
-      "location": "Stuttgart",
-      "remote": false,
-      "tags": [
-        "EWOR"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-stuttgart-256153",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-industry-40-co-founder-head-of-engineering-100-remote-chemnitz-343533",
-      "title": "Industry 4.0 Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
-      "company": "Ewor",
-      "location": "Chemnitz",
-      "remote": false,
-      "tags": [
-        "EWOR"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/industry-40-co-founder-head-of-engineering-100-remote-chemnitz-343533",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-industrial-tech-co-founder-head-of-engineering-100-remote-dortmund-57024",
-      "title": "Industrial Tech Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
-      "company": "Ewor",
-      "location": "Dortmund",
-      "remote": false,
-      "tags": [
-        "EWOR"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/industrial-tech-co-founder-head-of-engineering-100-remote-dortmund-57024",
       "source": "ARBEITNOW"
     },
     {
@@ -3063,110 +3755,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-strategic-core-account-executive-retail-north-rhine-westphalia-70833",
-      "title": "Strategic Core Account Executive - Retail",
-      "company": "databricks",
-      "location": "North Rhine-Westphalia",
-      "remote": false,
-      "tags": [
-        "Enterprise Sales"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:55:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/databricks/strategic-core-account-executive-retail-north-rhine-westphalia-70833",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-sr-forward-deployed-engineer-fde-fullstack-munich-459985",
-      "title": "Sr. Forward Deployed Engineer - FDE (Fullstack)",
-      "company": "databricks",
-      "location": "Munich",
-      "remote": false,
-      "tags": [
-        "Professional Services Operations"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:55:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-forward-deployed-engineer-fde-fullstack-munich-459985",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-solutions-architect-public-sector-munich-397521",
-      "title": "Solutions Architect – Public Sector",
-      "company": "databricks",
-      "location": "Munich",
-      "remote": false,
-      "tags": [
-        "Field Engineering - Other"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:55:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-public-sector-munich-397521",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-specialist-assurance-and-audit-coordination-berlin-berlin-276552",
-      "title": "Senior Specialist, Assurance and Audit Coordination",
-      "company": "bitpanda",
-      "location": "Berlin, Berlin",
-      "remote": false,
-      "tags": [
-        "Legal & Compliance & Risk"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:55:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/bitpanda/senior-specialist-assurance-and-audit-coordination-berlin-berlin-276552",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-427375",
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "company": "Makersite GmbH",
-      "location": "Remote job",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Technology",
-        "Remote"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:52:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Customer Cluster Healthcare",
-        "Remote"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:52:07.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-remote-senior-it-recruiter-karlsruhe-394439",
-      "title": "Senior IT Recruiter (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Core Cluster Recruiting",
-        "Remote"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:52:07.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-394439",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-responsable-production-f-h-lorraine-421884",
       "title": "Responsable production f/h",
       "company": "RH Partners",
@@ -3209,60 +3797,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-ingenieur-systemes-reseaux-et-cloud-h-f-bordeaux-211524",
-      "title": "Ingénieur Systèmes, Réseaux et Cloud (H/F)",
-      "company": "RH Partners",
-      "location": "BORDEAUX, Nouvelle-Aquitaine, France",
-      "remote": false,
-      "tags": [
-        "Informatique"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:52:07.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/ingenieur-systemes-reseaux-et-cloud-h-f-bordeaux-211524",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-ingenieur-projets-electroniques-f-h-aubusson-425081",
-      "title": "Ingénieur Projets Electroniques (F/H)",
-      "company": "RH Partners",
-      "location": "AUBUSSON, Nouvelle-Aquitaine, France",
-      "remote": false,
-      "tags": [
-        "R&D"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:52:07.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/ingenieur-projets-electroniques-f-h-aubusson-425081",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-english-language-instructor-paris-124945",
-      "title": "English Language Instructor",
-      "company": "TransPerfect",
-      "location": "Paris, Île-de-France, France",
-      "remote": false,
-      "tags": [],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:52:06.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/transperfect/english-language-instructor-paris-124945",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-hochschulpraktikant-bei-der-werkfeuerwehr-leverkusen-248351",
-      "title": "Hochschulpraktikant bei der Werkfeuerwehr (m/w/d)",
-      "company": "CURRENTA GRUPPE",
-      "location": "Leverkusen, Nordrhein-Westfalen, Deutschland",
-      "remote": false,
-      "tags": [
-        "CUR - SIT"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:52:04.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/hochschulpraktikant-bei-der-werkfeuerwehr-leverkusen-248351",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-senior-ge-executive-the-hague-118628",
       "title": "Senior G&E Executive",
       "company": "Leonardo Hotels",
@@ -3274,48 +3808,6 @@
       "salary": null,
       "publishedAt": "2026-12-26T06:52:04.000Z",
       "url": "https://www.arbeitnow.nl/jobs/companies/leonardo-hotels/senior-ge-executive-the-hague-118628",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-paid-social-analytics-manager-munchen-161218",
-      "title": "Paid Social & Analytics Manager (m/w/d)",
-      "company": "everdrop GmbH",
-      "location": "München, Bayern, Germany",
-      "remote": false,
-      "tags": [
-        "Marketing/Communication"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:52:00.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/everdrop-gmbh/paid-social-analytics-manager-munchen-161218",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-werkstudentenstelle-praxissemester-digitalisierung-und-prozessmanagement-sigmaringen-379034",
-      "title": "Werkstudentenstelle / Praxissemester - Digitalisierung und Prozessmanagement (m/w/d)",
-      "company": "SCHAEFER GmbH",
-      "location": "Sigmaringen, Baden-Württemberg, Deutschland",
-      "remote": false,
-      "tags": [
-        "Praxissemester"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:51:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/schaefer-gmbh/werkstudentenstelle-praxissemester-digitalisierung-und-prozessmanagement-sigmaringen-379034",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-werkstudent-projektentwicklung-photovoltaik-berlijn-241189",
-      "title": "Werkstudent (m/w/d) Projektentwicklung Photovoltaik",
-      "company": "Novar Nederland BV",
-      "location": "Berlijn, Berlijn, Duitsland",
-      "remote": false,
-      "tags": [
-        "Germany"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:51:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-241189",
       "source": "ARBEITNOW"
     },
     {
@@ -3361,64 +3853,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-senior-buchhalter-waiblingen-121240",
-      "title": "Senior Buchhalter (m/w/x)",
-      "company": "Rotzinger Group",
-      "location": "Waiblingen, Baden-Württemberg, Deutschland",
-      "remote": false,
-      "tags": [
-        "Rotzinger PharmaPack"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:51:58.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/rotzinger-group/senior-buchhalter-waiblingen-121240",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-remote-senior-staff-product-engineer-full-stack-koln-26050",
-      "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
-      "company": "epilot GmbH",
-      "location": "Remote job",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Tech",
-        "Remote"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:51:58.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-people-ops-specialist-stuttgart-323111",
-      "title": "People Ops Specialist (m/f/d)",
-      "company": "Sereact GmbH",
-      "location": "Stuttgart Schockenriedstr. 17",
-      "remote": false,
-      "tags": [
-        "Business Operations"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:40:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/people-ops-specialist-stuttgart-323111",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-director-solutions-stuttgart-5303",
-      "title": "Director Solutions (m/f/d)",
-      "company": "Sereact GmbH",
-      "location": "Stuttgart Schockenriedstr. 17",
-      "remote": false,
-      "tags": [
-        "Leadership"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:40:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/director-solutions-stuttgart-5303",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-model-risk-officer-amsterdam-110764",
       "title": "Model Risk Officer",
       "company": "Mollie",
@@ -3430,216 +3864,6 @@
       "salary": null,
       "publishedAt": "2026-12-26T06:40:14.000Z",
       "url": "https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-operations-and-workforce-planning-manager-all-genders-berlin-247699",
-      "title": "Operations and Workforce Planning Manager (all genders)",
-      "company": "Stackfuel",
-      "location": "Berlin",
-      "remote": false,
-      "tags": [
-        "Operations"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/operations-and-workforce-planning-manager-all-genders-berlin-247699",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-legal-engineer-manager-germany-263490",
-      "title": "Legal Engineer Manager, Germany",
-      "company": "Harvey",
-      "location": "Germany",
-      "remote": false,
-      "tags": [
-        "Go to Market"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-manager-germany-263490",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-legal-engineer-transactional-or-in-house-germany-351036",
-      "title": "Legal Engineer (Transactional or In-house)",
-      "company": "Harvey",
-      "location": "Germany",
-      "remote": false,
-      "tags": [
-        "Go to Market"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-transactional-or-in-house-germany-351036",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-legal-innovation-partner-munich-404256",
-      "title": "Legal Innovation Partner, Munich",
-      "company": "Harvey",
-      "location": "Munich",
-      "remote": false,
-      "tags": [
-        "Go to Market"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-project-manager-data-science-integrations-munich-459438",
-      "title": "Project Manager - Data Science Integrations",
-      "company": "Constructor",
-      "location": "Remote",
-      "remote": true,
-      "tags": [
-        "Product"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T06:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/project-manager-data-science-integrations-munich-459438",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-stage-assistant-directeur-artistique-f-h-paris-290555",
-      "title": "Stage - Assistant Directeur Artistique F/H",
-      "company": "Ogilvy",
-      "location": "Paris",
-      "remote": false,
-      "tags": [
-        "Creative"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:55:25.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ogilvy/stage-assistant-directeur-artistique-f-h-paris-290555",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-software-trainer-minerva-all-genders-berlin-munich-bavaria-467584",
-      "title": "Software Trainer Minerva (All genders)",
-      "company": "Skdse",
-      "location": "Berlin; Munich, Bavaria",
-      "remote": false,
-      "tags": [
-        "Minerva Frontline"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-trainer-minerva-all-genders-berlin-munich-bavaria-467584",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843",
-      "title": "Senior Radar Signal Processing Engineer (All Genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935",
-      "title": "Recruitment Support - Working Student (All genders)",
-      "company": "Skdse",
-      "location": "Berlin; Munich, Bavaria",
-      "remote": false,
-      "tags": [
-        "Talent Acquisition"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-sales-systems-engineer-paris-186756",
-      "title": "Senior Sales Systems Engineer",
-      "company": "veeamsoftware",
-      "location": "Paris",
-      "remote": false,
-      "tags": [
-        "Regional Technical Sales EMEA 1000031"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:55:20.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/veeamsoftware/senior-sales-systems-engineer-paris-186756",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-tcs-and-eclss-certification-engineer-bordeaux-25183",
-      "title": "TCS and ECLSS Certification Engineer",
-      "company": "The Exploration Company",
-      "location": "Bordeaux",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:40:19.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/tcs-and-eclss-certification-engineer-bordeaux-25183",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-robotics-operations-specialist-paris-207797",
-      "title": "Robotics Operations Specialist",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "remote": false,
-      "tags": [
-        "Science"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:40:17.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/robotics-operations-specialist-paris-207797",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-energy-strategy-procurement-paris-81021",
-      "title": "Energy Strategy & Procurement",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "remote": false,
-      "tags": [
-        "Engineering & Infra"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:40:17.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/energy-strategy-procurement-paris-81021",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-data-center-long-term-capacity-partnerships-paris-300279",
-      "title": "Data Center Long-Term Capacity Partnerships",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "remote": false,
-      "tags": [
-        "Engineering & Infra"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:40:17.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/data-center-long-term-capacity-partnerships-paris-300279",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-data-center-capacity-acquisition-paris-90786",
-      "title": "Data Center Capacity Acquisition",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "remote": false,
-      "tags": [
-        "Engineering & Infra"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:40:17.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/data-center-capacity-acquisition-paris-90786",
       "source": "ARBEITNOW"
     },
     {
@@ -3696,119 +3920,6 @@
       "salary": null,
       "publishedAt": "2026-12-26T03:09:32.000Z",
       "url": "https://www.arbeitnow.nl/jobs/companies/storiogroup/senior-supply-chain-specialist-ypenburg-nl-337262",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-test-infrastructure-toulouse-occitanie-436873",
-      "title": "Senior Software Engineer - Test Infrastructure",
-      "company": "Loftorbital",
-      "location": "Toulouse, Occitanie",
-      "remote": false,
-      "tags": [
-        "Test Infrastructure"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:09:31.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/senior-software-engineer-test-infrastructure-toulouse-occitanie-436873",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-flight-dynamics-software-engineer-toulouse-occitanie-324053",
-      "title": "Flight Dynamics Software Engineer",
-      "company": "Loftorbital",
-      "location": "Toulouse, Occitanie",
-      "remote": false,
-      "tags": [
-        "Ground Platform"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:09:31.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/flight-dynamics-software-engineer-toulouse-occitanie-324053",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-remote-product-designer-10960",
-      "title": "Product Designer",
-      "company": "360Learning",
-      "location": "Paris, Remote",
-      "remote": true,
-      "tags": [
-        "Design"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T03:09:27.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-product-designer-10960",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-enterprise-core-sales-engineer-france-386680",
-      "title": "Enterprise Core Sales Engineer - France",
-      "company": "Samsara",
-      "location": "Remote",
-      "remote": false,
-      "tags": [
-        "Sales Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T00:55:28.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/samsara/enterprise-core-sales-engineer-france-386680",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-remote-sr-data-platform-engineer-440338",
-      "title": "Sr Data Platform Engineer",
-      "company": "dataiku",
-      "location": "Remote",
-      "remote": true,
-      "tags": [
-        "remote",
-        "Enterprise Data & Analytics"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T00:55:25.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-hotesse-daccueil-corporate-paris-359393",
-      "title": "Hôte(sse) d'accueil - Corporate",
-      "company": "Alta Ares",
-      "location": "Paris",
-      "remote": false,
-      "tags": [
-        "Strategy & Operations"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T00:40:16.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/hotesse-daccueil-corporate-paris-359393",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-agent-de-securite-et-surete-paris-81533",
-      "title": "Agent de sécurité et sûreté",
-      "company": "Alta Ares",
-      "location": "Paris",
-      "remote": false,
-      "tags": [
-        "Strategy & Operations"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T00:40:16.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/agent-de-securite-et-surete-paris-81533",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-marketing-communication-internship-6-months-paris-15368",
-      "title": "Marketing & Communication - Internship (6 months)",
-      "company": "Alta Ares",
-      "location": "Paris",
-      "remote": false,
-      "tags": [
-        "Sales & Marketing"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-26T00:40:16.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/marketing-communication-internship-6-months-paris-15368",
       "source": "ARBEITNOW"
     },
     {
@@ -3980,20 +4091,6 @@
       "source": "ARBEITNOW"
     },
     {
-      "id": "arbeitnow-cyber-defense-engineer-80-bis-100-a-bern-71641",
-      "title": "Cyber Defense Engineer 80 bis 100% (a)",
-      "company": "cyberunity AG",
-      "location": "Bern",
-      "remote": false,
-      "tags": [
-        "IT Security"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-25T16:31:12.000Z",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/cyber-defense-engineer-80-bis-100-a-bern-71641",
-      "source": "ARBEITNOW"
-    },
-    {
       "id": "arbeitnow-data-center-warehouse-specialist-amsterdam-220778",
       "title": "Data Center Warehouse Specialist",
       "company": "Nebius",
@@ -4117,104 +4214,6 @@
       "salary": null,
       "publishedAt": "2026-12-25T12:51:49.000Z",
       "url": "https://www.arbeitnow.nl/jobs/companies/prijsvrij-vakanties/data-talent-s-hertogenbosch-218815",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-ux-designer-amsterdam-25339",
-      "title": "Senior UX Designer",
-      "company": "Studytube",
-      "location": "Amsterdam, Noord-Holland, Nederland",
-      "remote": false,
-      "tags": [
-        "Product & Technology"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-25T12:51:49.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/studytube/senior-ux-designer-amsterdam-25339",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-enterprise-applications-manager-amsterdam-231175",
-      "title": "Enterprise Applications Manager",
-      "company": "Skynrg",
-      "location": "Amsterdam",
-      "remote": false,
-      "tags": [
-        "IT & OT"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-25T12:40:27.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/skynrg/enterprise-applications-manager-amsterdam-231175",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-flight-mechanics-engineer-system-identification-lausanne-272073",
-      "title": "Flight Mechanics Engineer - System Identification",
-      "company": "Harmattan Ai",
-      "location": "Lausanne",
-      "remote": false,
-      "tags": [
-        "R&D"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-25T12:40:24.000Z",
-      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-backend-ai-engineer-remote-zurich-252480",
-      "title": "Senior Backend & AI Engineer (Remote)",
-      "company": "Scalera",
-      "location": "Zürich",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-25T12:40:22.000Z",
-      "url": "https://www.arbeitnow.ch/jobs/companies/scalera/senior-backend-ai-engineer-remote-zurich-252480",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-senior-backend-ai-engineer-zurich-155628",
-      "title": "Senior Backend & AI Engineer",
-      "company": "Scalera",
-      "location": "Zürich",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-25T12:40:22.000Z",
-      "url": "https://www.arbeitnow.ch/jobs/companies/scalera/senior-backend-ai-engineer-zurich-155628",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-enterprise-account-executive-amsterdam-284735",
-      "title": "Enterprise Account Executive",
-      "company": "Validio",
-      "location": "Amsterdam",
-      "remote": false,
-      "tags": [
-        "Sales"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-25T12:40:21.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/validio/enterprise-account-executive-amsterdam-284735",
-      "source": "ARBEITNOW"
-    },
-    {
-      "id": "arbeitnow-teamleider-operations-customs-eindhoven-65561",
-      "title": "Teamleider operations customs",
-      "company": "DPD",
-      "location": "Eindhoven, Noord-Brabant, Nederland",
-      "remote": false,
-      "tags": [
-        "Customs"
-      ],
-      "salary": null,
-      "publishedAt": "2026-12-25T09:31:56.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/dpd/teamleider-operations-customs-eindhoven-65561",
       "source": "ARBEITNOW"
     },
     {
@@ -4522,34 +4521,34 @@
     "topTags": [
       {
         "tag": "remote",
-        "count": 30
+        "count": 29
       },
       {
         "tag": "engineering",
-        "count": 24
+        "count": 17
       },
       {
-        "tag": "production",
-        "count": 8
+        "tag": "value engineering",
+        "count": 11
       },
       {
-        "tag": "ewor",
-        "count": 8
+        "tag": "sales",
+        "count": 10
+      },
+      {
+        "tag": "hcm",
+        "count": 9
+      },
+      {
+        "tag": "finance",
+        "count": 7
       },
       {
         "tag": "infrastructure & devops",
         "count": 7
       },
       {
-        "tag": "software engineering",
-        "count": 6
-      },
-      {
-        "tag": "finance",
-        "count": 6
-      },
-      {
-        "tag": "technology",
+        "tag": "customer success",
         "count": 6
       }
     ],
@@ -4569,11 +4568,11 @@
       },
       {
         "week": "2026-12-20",
-        "count": 157
+        "count": 73
       },
       {
         "week": "2026-12-27",
-        "count": 143
+        "count": 227
       }
     ]
   },
