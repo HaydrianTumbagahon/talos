@@ -1,5 +1,224 @@
 [
   {
+    "id": "devto-5381778",
+    "source": "DEV.TO",
+    "sourceId": "5381778",
+    "desk": "apps",
+    "title": "Screen Time tokens are not stable IDs: three bugs from our iPhone app blocker",
+    "excerpt": "We build Warden, an iPhone and iPad app blocker on Apple's Screen Time frameworks. In an earlier post...",
+    "url": "https://dev.to/warden_to/screen-time-tokens-are-not-stable-ids-three-bugs-from-our-iphone-app-blocker-52k2",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxds9b1avqic4bjrilxgb.png",
+    "author": "Warden",
+    "publishedAt": "2026-12-27T04:34:51Z",
+    "tags": [
+      "ios",
+      "swift",
+      "mobile",
+      "debugging"
+    ],
+    "readingMinutes": 4,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5381522",
+    "source": "DEV.TO",
+    "sourceId": "5381522",
+    "desk": "apps",
+    "title": "React Native Image Editors and Annotation Libraries Compared",
+    "excerpt": "Ten React Native and Expo image annotation & photo editor libraries compared on Expo Go support, New Architecture, last release date, and commercial pricing.",
+    "url": "https://snapapp.im/blog/react-native-image-annotation-photo-editor-libraries",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2ygd7bqj8mrntsskdny3.png",
+    "author": "SnapApp",
+    "publishedAt": "2026-12-27T03:45:51Z",
+    "tags": [
+      "reactnative",
+      "expo",
+      "mobile",
+      "javascript"
+    ],
+    "readingMinutes": 7,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5381505",
+    "source": "DEV.TO",
+    "sourceId": "5381505",
+    "desk": "apps",
+    "title": "The Wrong Keyboard Pops Up: Fixing Input Types and inputmode on AI-Built Forms",
+    "excerpt": "You fill in a contact form on your phone. You tap the email field, and the normal letter keyboard...",
+    "url": "https://dev.to/riona_he_211b12cf8ae69e74/the-wrong-keyboard-pops-up-fixing-input-types-and-inputmode-on-ai-built-forms-4d9n",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F85q09ypwp4d33btvw06l.png",
+    "author": "riona he",
+    "publishedAt": "2026-12-27T03:41:35Z",
+    "tags": [
+      "html",
+      "mobile",
+      "ai",
+      "forms"
+    ],
+    "readingMinutes": 5,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5381366",
+    "source": "DEV.TO",
+    "sourceId": "5381366",
+    "desk": "apps",
+    "title": "Rendering a side-by-side skeleton video on the phone: notes from shipping skeleton export in 1.0.9",
+    "excerpt": "Why export a video at all Mirrostep compares a dancer's clip with the original at the same...",
+    "url": "https://dev.to/mirrostep/rendering-a-side-by-side-skeleton-video-on-the-phone-notes-from-shipping-skeleton-export-in-109-4p90",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F696tx3bjwqzbbudxc69q.png",
+    "author": "Mirrostep",
+    "publishedAt": "2026-12-27T03:14:53Z",
+    "tags": [
+      "showdev",
+      "mobile",
+      "android"
+    ],
+    "readingMinutes": 4,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5381363",
+    "source": "DEV.TO",
+    "sourceId": "5381363",
+    "desk": "apps",
+    "title": "Package Conflicts With an Existing Package: What Android Is Really Telling You",
+    "excerpt": "\"App not installed as package conflicts with an existing package\" usually means one simple thing: the...",
+    "url": "https://dev.to/danielsilvaapkvast/package-conflicts-with-an-existing-package-what-android-is-really-telling-you-2po1",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv4wtroklhyirx6yuu6xy.png",
+    "author": "Daniel Silva",
+    "publishedAt": "2026-12-27T03:13:19Z",
+    "tags": [
+      "android",
+      "mobile",
+      "beginners",
+      "productivity"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5381149",
+    "source": "DEV.TO",
+    "sourceId": "5381149",
+    "desk": "apps",
+    "title": "Turn a Web App into a Signed Android APK with Vybase",
+    "excerpt": "If your web app already works on a phone, you can distribute it as an installable Android app without...",
+    "url": "https://blog.vybase.in/articles/vybase-web-to-apk-android-app-builder/",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqfll8yp38jf1n8qidv72.png",
+    "author": "Vybase",
+    "publishedAt": "2026-12-27T02:28:59Z",
+    "tags": [
+      "android",
+      "webdev",
+      "mobile",
+      "pwa"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5381130",
+    "source": "DEV.TO",
+    "sourceId": "5381130",
+    "desk": "apps",
+    "title": "Building an App with AI: How Do You Explain the Requirements, and Can the Generated Code Go Straight to the App Store?",
+    "excerpt": "People who start an app with AI often get a clickable set of screens first. While sorting through...",
+    "url": "https://dev.to/xiangrongsong/building-an-app-with-ai-how-do-you-explain-the-requirements-and-can-the-generated-code-go-1dk2",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgj7uir0apj302puzm0gl.jpg",
+    "author": "Xiangrong Song",
+    "publishedAt": "2026-12-27T02:24:56Z",
+    "tags": [
+      "ai",
+      "mobile",
+      "programming",
+      "softwaredevelopment"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5381073",
+    "source": "DEV.TO",
+    "sourceId": "5381073",
+    "desk": "apps",
+    "title": "Why Sideloaded iOS IPA Builds Expire or Crash on Launch (2026 Diagnostic Guide)",
+    "excerpt": "Diagnostic matrix covering 7-day signing expiry, MinimumOSVersion drift, duplicate bundle ID entitlement conflicts, and historical IPA verification via ipalib.com.",
+    "url": "https://dev.to/ipalibios/why-sideloaded-ios-ipa-builds-expire-or-crash-on-launch-2026-diagnostic-guide-1fb4",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz5zkgucf8pxek3z54hox.png",
+    "author": "IPALib",
+    "publishedAt": "2026-12-27T02:14:04Z",
+    "tags": [
+      "ios",
+      "mobile",
+      "debugging",
+      "security"
+    ],
+    "readingMinutes": 3,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5380589",
+    "source": "DEV.TO",
+    "sourceId": "5380589",
+    "desk": "apps",
+    "title": "Fixing App Store Connect Screenshot Rejections in 2026: Exact Sizes, PNG Alpha Traps, and Batch CLI Commands",
+    "excerpt": "Shipping a mobile update often stalls on the last screen before review—App Store Connect rejecting...",
+    "url": "https://infinityme.dev/blog/fix-app-store-screenshot-dimensions-wrong-2026/",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fshh89p98g1im6hld4opl.png",
+    "author": "Jaden Vo",
+    "publishedAt": "2026-12-27T00:39:07Z",
+    "tags": [
+      "ios",
+      "android",
+      "mobile",
+      "reactnative"
+    ],
+    "readingMinutes": 3,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5379772",
+    "source": "DEV.TO",
+    "sourceId": "5379772",
+    "desk": "apps",
+    "title": "Would you play this? 3 quick questions on my mobile game concept",
+    "excerpt": "Three questions only: Would you play this? Yes, maybe or no, and why? Which of the four mechs do...",
+    "url": "https://dev.to/tunde_jonaholabanjo_f863/would-you-play-this-3-quick-questions-on-my-mobile-game-concept-162l",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft0mvbmabs0czb0plkkym.png",
+    "author": "Tunde Jonah Olabanjo",
+    "publishedAt": "2026-12-26T21:03:26Z",
+    "tags": [
+      "gamedev",
+      "discuss",
+      "mobile",
+      "feedback"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5379732",
+    "source": "DEV.TO",
+    "sourceId": "5379732",
+    "desk": "apps",
+    "title": "Flutter In-App Review never tells you if it showed: retry with a date, and a fallback without quota",
+    "excerpt": "Google's In-App Review API has one property that shapes everything around it: requestReview() never...",
+    "url": "https://dev.to/ricco020/flutter-in-app-review-never-tells-you-if-it-showed-retry-with-a-date-and-a-fallback-without-quota-31ki",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp1gly2zt54i5an4k7cmx.png",
+    "author": "ricco020",
+    "publishedAt": "2026-12-26T20:53:05Z",
+    "tags": [
+      "flutter",
+      "dart",
+      "android",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
     "id": "devto-5379635",
     "source": "DEV.TO",
     "sourceId": "5379635",
@@ -211,8 +430,8 @@
       "opensource",
       "mobile"
     ],
-    "readingMinutes": 1,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5378323",
@@ -231,8 +450,8 @@
       "mobile",
       "productivity"
     ],
-    "readingMinutes": 8,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5378319",
@@ -251,8 +470,8 @@
       "mobile",
       "productivity"
     ],
-    "readingMinutes": 9,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5378260",
@@ -271,8 +490,8 @@
       "design",
       "discuss"
     ],
-    "readingMinutes": 2,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5377786",
@@ -311,8 +530,8 @@
       "mobile",
       "performance"
     ],
-    "readingMinutes": 3,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5377528",
@@ -1764,224 +1983,5 @@
     ],
     "readingMinutes": 3,
     "hasBody": true
-  },
-  {
-    "id": "devto-5370781",
-    "source": "DEV.TO",
-    "sourceId": "5370781",
-    "desk": "apps",
-    "title": "How eSIM provisioning works: a developer's guide to activation codes, QR codes and install links",
-    "excerpt": "If you build anything that sells or hands out eSIMs (a travel app, a booking flow, an IoT dashboard),...",
-    "url": "https://dev.to/esim_reseller/how-esim-provisioning-works-a-developers-guide-to-activation-codes-qr-codes-and-install-links-44db",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpiao8ecbfmoegf8xiz7q.png",
-    "author": "eSIM Reseller",
-    "publishedAt": "2026-12-25T18:59:40Z",
-    "tags": [
-      "mobile",
-      "networking",
-      "beginners",
-      "tutorial"
-    ],
-    "readingMinutes": 5,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5370732",
-    "source": "DEV.TO",
-    "sourceId": "5370732",
-    "desk": "apps",
-    "title": "One app on my Mac and phone",
-    "excerpt": "The phone now runs the same Agent Center app as my Mac, in a one-screen-at-a-time layout.",
-    "url": "https://www.jeremytenjo.com/build-log/one-app-on-my-mac-and-phone",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.jeremytenjo.com%2Fimages%2Fposts%2Fone-app-on-my-mac-and-phone%2Fposter.jpg",
-    "author": "Jeremy Tenjo",
-    "publishedAt": "2026-12-25T18:53:25Z",
-    "tags": [
-      "agentcenter",
-      "mobile",
-      "architecture"
-    ],
-    "readingMinutes": 1,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5370551",
-    "source": "DEV.TO",
-    "sourceId": "5370551",
-    "desk": "apps",
-    "title": "Offline Support Basics for Mobile Apps",
-    "excerpt": "Mobile users lose signal in lifts, basements, trains and crowded venues. An app that shows a blank...",
-    "url": "https://dev.to/farhan_khas/offline-support-basics-for-mobile-apps-pje",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff17cjssoa70wjxmlyjll.png",
-    "author": "farhan khas",
-    "publishedAt": "2026-12-25T18:24:12Z",
-    "tags": [
-      "mobile",
-      "android",
-      "ios",
-      "beginners"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5370454",
-    "source": "DEV.TO",
-    "sourceId": "5370454",
-    "desk": "apps",
-    "title": "Building a Relationship-Focused Social Platform for the Sarvam Year End Hackathon",
-    "excerpt": "Most social applications optimise for messages, followers, engagement and content consumption. But...",
-    "url": "https://dev.to/rn23thakur/building-a-relationship-focused-social-platform-for-the-sarvam-year-end-hackathon-164",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvkgmyu08l3hn6ywwyiog.png",
-    "author": "aryan thakur",
-    "publishedAt": "2026-12-25T18:12:11Z",
-    "tags": [
-      "sarvamyearendhackathon",
-      "ai",
-      "webdev",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5370212",
-    "source": "DEV.TO",
-    "sourceId": "5370212",
-    "desk": "apps",
-    "title": "2027 App Store & Google Play Screenshot Sizes (iPhone Duo + 80 Languages) & Local CI Automation",
-    "excerpt": "Verified 2026-2027 Apple App Store (iPhone 6.9, iPhone Duo, iPad 13, Mac) and Google Play screenshot dimensions, plus local CLI, Fastlane, and GitHub Actions automation across 80 languages.",
-    "url": "https://snapapp.im/blog/app-store-screenshots-github-actions",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkj8c6s51qwaxvl7uiuim.png",
-    "author": "SnapApp",
-    "publishedAt": "2026-12-25T17:31:32Z",
-    "tags": [
-      "ios",
-      "android",
-      "mobile",
-      "devops"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5369716",
-    "source": "DEV.TO",
-    "sourceId": "5369716",
-    "desk": "apps",
-    "title": "iOS 26 app icon tints: Light, Dark, Clear, Tinted",
-    "excerpt": "How iOS 26 tints app icons: the grayscale variant, Icon Composer mono previews, Xcode's Tinted asset well and the Home Screen switch owners use.",
-    "url": "https://appscreendesign.com/blog/ios-26-app-icon-tints/",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl40unul8eifnxded3bqe.png",
-    "author": "Keymaker Technologies",
-    "publishedAt": "2026-12-25T16:30:09Z",
-    "tags": [
-      "webdev",
-      "design",
-      "mobile",
-      "productivity"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5369541",
-    "source": "DEV.TO",
-    "sourceId": "5369541",
-    "desk": "apps",
-    "title": "Fixing \"can't find crate\" for Rust proc macros on macOS 27",
-    "excerpt": "If a Rust release build stops working after you update to macOS 27 and complains that it can't find a...",
-    "url": "https://darkotasevski.dev/writing/fixing-cant-find-crate-for-rust-proc-macros-on-macos-27/",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F76e6x2ek2legtnsoefhv.png",
-    "author": "Darkø Tasevski",
-    "publishedAt": "2026-12-25T16:09:35Z",
-    "tags": [
-      "rust",
-      "ios",
-      "programming",
-      "tooling"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5369343",
-    "source": "DEV.TO",
-    "sourceId": "5369343",
-    "desk": "apps",
-    "title": "iOS background uploads that survive a crash",
-    "excerpt": "I built a clinical dictation app for iOS. A clinician records a note, taps Stop, and puts the phone...",
-    "url": "https://asjadanwar.com/writing/uploads-that-survive-a-crash",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1fafz2w0hhq21gjux50t.png",
-    "author": "Asjad Anwar",
-    "publishedAt": "2026-12-25T15:37:04Z",
-    "tags": [
-      "ios",
-      "swift",
-      "mobile",
-      "programming"
-    ],
-    "readingMinutes": 8,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5369275",
-    "source": "DEV.TO",
-    "sourceId": "5369275",
-    "desk": "apps",
-    "title": "How to Integrate AI into Mobile Apps Without Exposing User Data",
-    "excerpt": "AI disclosure: This article was drafted with ChatGPT. Its architecture and code examples are...",
-    "url": "https://dev.to/yasir128/how-to-integrate-ai-into-mobile-apps-without-exposing-user-data-54j8",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fos4mrq8234f0v76lgx8w.png",
-    "author": "Yasir Munir",
-    "publishedAt": "2026-12-25T15:28:00Z",
-    "tags": [
-      "ai",
-      "security",
-      "mobile",
-      "architecture"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5369217",
-    "source": "DEV.TO",
-    "sourceId": "5369217",
-    "desk": "apps",
-    "title": "How to Build Offline-First Mobile Apps Without Losing User Data",
-    "excerpt": "AI disclosure: This article was drafted with ChatGPT. The delivery-app scenario and code snippets are...",
-    "url": "https://dev.to/yasir128/how-to-build-offline-first-mobile-apps-without-losing-user-data-4aoj",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs3w2dxpveqkvyf3j7xwx.png",
-    "author": "Yasir Munir",
-    "publishedAt": "2026-12-25T15:24:34Z",
-    "tags": [
-      "mobile",
-      "architecture",
-      "typescript",
-      "offline"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5369125",
-    "source": "DEV.TO",
-    "sourceId": "5369125",
-    "desk": "apps",
-    "title": "How to Build a Scalable React Native App: From MVP to Production",
-    "excerpt": "AI disclosure: This article was drafted with ChatGPT. The code and architecture examples are...",
-    "url": "https://dev.to/yasir128/how-to-build-a-scalable-react-native-app-from-mvp-to-production-3k4l",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4cl2km0k36zaqsa1axmg.png",
-    "author": "Yasir Munir",
-    "publishedAt": "2026-12-25T15:09:37Z",
-    "tags": [
-      "reactnative",
-      "architecture",
-      "typescript",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
   }
 ]
