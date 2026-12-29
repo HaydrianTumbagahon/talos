@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-29T07:14:50.403Z",
+  "generatedAt": "2026-12-29T20:01:10.339Z",
   "sources": [
     {
       "name": "Dev.to (ai)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Dev.to (machinelearning)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Dev.to (mobile)",
       "ok": true,
       "count": 30
     },
@@ -22,14 +12,24 @@
       "count": 30
     },
     {
+      "name": "Dev.to (machinelearning)",
+      "ok": true,
+      "count": 30
+    },
+    {
       "name": "Dev.to (javascript)",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 30
     },
     {
       "name": "Dev.to (react)",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Dev.to (mobile)",
+      "ok": true,
+      "count": 30
     },
     {
       "name": "Dev.to (programming)",
@@ -38,41 +38,46 @@
     },
     {
       "name": "Hacker News (artificial intelligence)",
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Hacker News (web development)",
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Hacker News (mobile development)",
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Hacker News (machine learning)",
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Hacker News (javascript)",
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Hacker News (developer tools)",
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Hacker News (browser)",
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0
     },
     {
       "name": "What Hi-Fi",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "name": "Eurogamer",
       "ok": true,
       "count": 40
     },
@@ -82,19 +87,14 @@
       "count": 0
     },
     {
-      "name": "Engadget Audio",
-      "ok": false,
-      "count": 0
-    },
-    {
-      "name": "Eurogamer",
-      "ok": true,
-      "count": 40
-    },
-    {
       "name": "Ars Technica Gaming",
       "ok": true,
       "count": 20
+    },
+    {
+      "name": "Engadget Audio",
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Rock Paper Shotgun",
@@ -114,9 +114,9 @@
   ],
   "stale": true,
   "counts": {
-    "ai": 100,
-    "web": 100,
-    "apps": 100,
+    "ai": 58,
+    "web": 76,
+    "apps": 59,
     "audio": 40,
     "gaming": 100
   },
