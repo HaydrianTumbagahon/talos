@@ -1,5 +1,954 @@
 [
   {
+    "id": "devto-5402185",
+    "source": "DEV.TO",
+    "sourceId": "5402185",
+    "desk": "apps",
+    "title": "Why Python’s pathlib Keeps .. Until You Call resolve()",
+    "excerpt": "The short answer Python's pathlib keeps .. when you join path components with /. Calling...",
+    "url": "https://dev.to/sofiarossi26/why-pythons-pathlib-keeps-until-you-call-resolve-421b",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fns6o1ibrhka0w9zisxxo.png",
+    "author": "Sofia Rossi",
+    "publishedAt": "2026-12-29T07:13:13Z",
+    "tags": [
+      "python",
+      "pathlib",
+      "programming",
+      "backend"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5402153",
+    "source": "DEV.TO",
+    "sourceId": "5402153",
+    "desk": "apps",
+    "title": "Python re.sub: Why count=2 Leaves the Digit in c3 Untouched",
+    "excerpt": "The replacement stops after two matches Suppose you want to replace the digits in a1 b2 c3...",
+    "url": "https://dev.to/kaitomori26/python-resub-why-count2-leaves-the-digit-in-c3-untouched-3jko",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjhuldvu949dz6segq1eu.png",
+    "author": "Kaito Mori",
+    "publishedAt": "2026-12-29T07:08:39Z",
+    "tags": [
+      "python",
+      "regex",
+      "programming",
+      "tutorial"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5402107",
+    "source": "DEV.TO",
+    "sourceId": "5402107",
+    "desk": "apps",
+    "title": "I started by testing emotion tags. Then one stray \"<\" said \"less than\" aloud, and I went down a rabbit hole of ranges, decimals and units. @SarvamAI @SarvamForDevs #SarvamYearEndHackathon",
+    "excerpt": "A post by Srishti Pandey",
+    "url": "https://dev.to/srishti_pandey_18fdfe4cdf/i-started-by-testing-emotion-tags-then-one-stray-said-less-than-aloud-and-i-went-down-a-4jp7",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzvr1g08y1f5k57zdtai.png",
+    "author": "Srishti Pandey",
+    "publishedAt": "2026-12-29T07:04:20Z",
+    "tags": [
+      "coding",
+      "hackathon",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5335896",
+    "source": "DEV.TO",
+    "sourceId": "5335896",
+    "desk": "apps",
+    "title": "You A/B Test Buttons. Why Not Prompts?",
+    "excerpt": "You would never ship a checkout button color on a gut feeling. You test it, you measure it, you let...",
+    "url": "https://dev.to/faraz_farhan_83ed23a154a2/you-ab-test-buttons-why-not-prompts-36fg",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzi04j8048gdoe8f28w5p.webp",
+    "author": "FARHAN HABIB FARAZ",
+    "publishedAt": "2026-12-29T07:00:00Z",
+    "tags": [
+      "ai",
+      "testing",
+      "programming",
+      "productivity"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401995",
+    "source": "DEV.TO",
+    "sourceId": "5401995",
+    "desk": "apps",
+    "title": "Seven Characters, 3.5 Trillion Links: The Real Design of a URL Shortener",
+    "excerpt": "Why counters beat hashes for short codes, why 302 beats 301, and how a shortener serves redirects without touching its database.",
+    "url": "https://dev.to/aj0070/seven-characters-35-trillion-links-the-real-design-of-a-url-shortener-2p74",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp6lsula2qgw2st99nnu6.png",
+    "author": "Jash Ambaliya",
+    "publishedAt": "2026-12-29T06:54:05Z",
+    "tags": [
+      "systemdesign",
+      "interview",
+      "programming",
+      "database"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401798",
+    "source": "DEV.TO",
+    "sourceId": "5401798",
+    "desk": "apps",
+    "title": "Steering AI Agents",
+    "excerpt": "Imagine asking a coding agent to add rate limiting to an API. It reads the code, picks an in-memory...",
+    "url": "https://blogs.adithash.in/posts/steering-ai-agents",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Featj9yag8j602bb8dbqj.png",
+    "author": "Aditya Dey",
+    "publishedAt": "2026-12-29T06:50:42Z",
+    "tags": [
+      "ai",
+      "llm",
+      "python",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401947",
+    "source": "DEV.TO",
+    "sourceId": "5401947",
+    "desk": "apps",
+    "title": "Seven out of 50 popular Python MCP servers failed",
+    "excerpt": "Imagine building an AI agent that can query databases, search the web, access files, and automate...",
+    "url": "https://medium.com/@dailypythonpro/your-ai-agent-might-be-broken-before-the-ai-even-starts-5b9879b5b83a?source=user_profile_page---------0-------------ebf7c0e0bcb0-------------------------",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft17ag9qveanvq0uzl86w.jpeg",
+    "author": "DailyPythonPro",
+    "publishedAt": "2026-12-29T06:48:38Z",
+    "tags": [
+      "python",
+      "mcp",
+      "ai",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5394847",
+    "source": "DEV.TO",
+    "sourceId": "5394847",
+    "desk": "apps",
+    "title": "Delete the Test. It Passed for 3 Years and Caught Nothing 🧪",
+    "excerpt": "A green suite that never goes red is not a safety net. It is rent. Here is how to find the tests that catch nothing, and why deleting them makes the suite stronger.",
+    "url": "https://dev.to/aheadkit/delete-the-test-it-passed-for-3-years-and-caught-nothing-37gd",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffcm6jtqgrgsklocn8qf1.jpg",
+    "author": "AheadKit",
+    "publishedAt": "2026-12-29T06:30:00Z",
+    "tags": [
+      "programming",
+      "discuss",
+      "testing",
+      "productivity"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401765",
+    "source": "DEV.TO",
+    "sourceId": "5401765",
+    "desk": "apps",
+    "title": "Debugging a Python dict.get() Pitfall: Three Records, Zero Groups",
+    "excerpt": "Three records went in, zero groups came out The input contains three records. Two belong...",
+    "url": "https://dev.to/jonasberg26/debugging-a-python-dictget-pitfall-three-records-zero-groups-4jcp",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F53hhw9radtkl5wzmyzpl.png",
+    "author": "Jonas Berg",
+    "publishedAt": "2026-12-29T06:24:21Z",
+    "tags": [
+      "python",
+      "debugging",
+      "backend",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401762",
+    "source": "DEV.TO",
+    "sourceId": "5401762",
+    "desk": "apps",
+    "title": "How One Extreme Quote Changes the Mean, Median, and Trimmed Mean in Python",
+    "excerpt": "Which number should represent a typical quote? In a set of 12 synthetic quotes, 11 fall...",
+    "url": "https://dev.to/ethanpark26/how-one-extreme-quote-changes-the-mean-median-and-trimmed-mean-in-python-20gb",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4afkjgtddidwn1a21yaj.png",
+    "author": "Ethan Park",
+    "publishedAt": "2026-12-29T06:24:16Z",
+    "tags": [
+      "python",
+      "statistics",
+      "dataanalysis",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401658",
+    "source": "DEV.TO",
+    "sourceId": "5401658",
+    "desk": "apps",
+    "title": "Shipping Clean Engineering PDFs from Markdown Without a 4 GB LaTeX Install",
+    "excerpt": "Engineering teams write almost everything in plain text Markdown today, from API proposals to...",
+    "url": "https://dev.to/daniel_brooks/shipping-clean-engineering-pdfs-from-markdown-without-a-4-gb-latex-install-1gln",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fejcptnkswzsurn0my61n.png",
+    "author": "Daniel Brooks",
+    "publishedAt": "2026-12-29T06:18:15Z",
+    "tags": [
+      "markdown",
+      "pdf",
+      "documentation",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401634",
+    "source": "DEV.TO",
+    "sourceId": "5401634",
+    "desk": "apps",
+    "title": "MCP tools/list returned nothing. Is the server actually offline?",
+    "excerpt": "A timeout gives you no response. An empty tool list gives you a response you can inspect. If your MCP...",
+    "url": "https://crawlcheck.io/blog/mcp-registry-census-1851-servers-what-they-answer",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjzn0tmizzlbgq2w7sawu.png",
+    "author": "Emmanuel Orta",
+    "publishedAt": "2026-12-29T06:14:40Z",
+    "tags": [
+      "ai",
+      "webdev",
+      "api",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401620",
+    "source": "DEV.TO",
+    "sourceId": "5401620",
+    "desk": "apps",
+    "title": "Math.random() Is Ruining Your Canvas: Seeded Randomness for Stable Handwriting and Signatures",
+    "excerpt": "Any tool that imitates handwriting needs randomness. Real letters are never identical twice: baseline...",
+    "url": "https://dev.to/jafar_hussain_f0f2717a369/mathrandom-is-ruining-your-canvas-seeded-randomness-for-stable-handwriting-and-signatures-7ca",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy4uyx4rsanuia0sii8y7.png",
+    "author": "Jafar Hussain",
+    "publishedAt": "2026-12-29T06:13:46Z",
+    "tags": [
+      "javascript",
+      "canvas",
+      "webdev",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401596",
+    "source": "DEV.TO",
+    "sourceId": "5401596",
+    "desk": "apps",
+    "title": "HTTP 402 for AI crawlers: three states your client should distinguish",
+    "excerpt": "If your HTTP client has a single counter called payments and increments it every time it sees a 402,...",
+    "url": "https://crawlcheck.io/blog/ai-crawlers-asked-to-pay-602-of-618-sites-still-charge-december-2026",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuf2zz3qz967i7djc18bo.png",
+    "author": "Emmanuel Orta",
+    "publishedAt": "2026-12-29T06:09:32Z",
+    "tags": [
+      "webdev",
+      "api",
+      "ai",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401522",
+    "source": "DEV.TO",
+    "sourceId": "5401522",
+    "desk": "apps",
+    "title": "MiniMax Code for an AI feedback app prototype",
+    "excerpt": "A support-feedback prototype can look finished while proving nothing about its hardest behavior:...",
+    "url": "https://dev.to/x0v2xnoe/minimax-code-for-an-ai-feedback-app-prototype-5bn1",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fexg2w3wxrcoutbtj2nhp.png",
+    "author": "x0v2xnoe",
+    "publishedAt": "2026-12-29T05:59:52Z",
+    "tags": [
+      "ai",
+      "programming",
+      "development",
+      "productivity"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401503",
+    "source": "DEV.TO",
+    "sourceId": "5401503",
+    "desk": "apps",
+    "title": "AI tools for unit testing with MiniMax Code and a shipping threshold",
+    "excerpt": "A test suite that passes proves little if it never fails for the right reason. That tension shapes...",
+    "url": "https://dev.to/feichangd/ai-tools-for-unit-testing-with-minimax-code-and-a-shipping-threshold-oj2",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ugvzwwh8fkdy9n7g3ba.png",
+    "author": "feichangd",
+    "publishedAt": "2026-12-29T05:56:13Z",
+    "tags": [
+      "ai",
+      "programming",
+      "development",
+      "productivity"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401494",
+    "source": "DEV.TO",
+    "sourceId": "5401494",
+    "desk": "apps",
+    "title": "SQL assistants compared: MiniMax Code on a join that changes revenue",
+    "excerpt": "A query can execute cleanly and still report the wrong business result. MiniMax Code is a desktop...",
+    "url": "https://dev.to/aideman/sql-assistants-compared-minimax-code-on-a-join-that-changes-revenue-57mb",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flnljm71n2ogpagf3vnfe.png",
+    "author": "aideman",
+    "publishedAt": "2026-12-29T05:55:28Z",
+    "tags": [
+      "ai",
+      "programming",
+      "development",
+      "productivity"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401414",
+    "source": "DEV.TO",
+    "sourceId": "5401414",
+    "desk": "apps",
+    "title": "Rippling AI-Assisted Coding Interview: How to Handle Future-Dated and Back-Dated Employee Changes",
+    "excerpt": "An interviewer asks you to update an employee's salary. That's a one-line change until the raise...",
+    "url": "https://dev.to/sahil_30/rippling-ai-assisted-coding-interview-how-to-handle-future-dated-and-back-dated-employee-changes-1cg",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiieii6vik218yazmhhj8.png",
+    "author": "Sahil",
+    "publishedAt": "2026-12-29T05:44:50Z",
+    "tags": [
+      "interview",
+      "career",
+      "python",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401410",
+    "source": "DEV.TO",
+    "sourceId": "5401410",
+    "desk": "apps",
+    "title": "Is Claude Code Free? Real Token Math & Practical Ways to Handle the 5-Hour Limit",
+    "excerpt": "A question that comes up constantly when developers install Claude Code for the first time: Is Claude...",
+    "url": "https://dev.to/lin_runaiapi/is-claude-code-free-real-token-math-practical-ways-to-handle-the-5-hour-limit-38dl",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp37sb4qi8vdsc7s8u1co.png",
+    "author": "Lin AI Builder",
+    "publishedAt": "2026-12-29T05:44:25Z",
+    "tags": [
+      "claudecode",
+      "ai",
+      "devtools",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401398",
+    "source": "DEV.TO",
+    "sourceId": "5401398",
+    "desk": "apps",
+    "title": "What breaks when you compare swap quotes across 10 crypto APIs",
+    "excerpt": "Ten provider APIs, ten ideas of what 'fee', 'amount out' and 'ETA' mean. How a canonical route model and recorded quote history made cross-chain swap quotes comparable.",
+    "url": "https://dev.to/swapmesh/what-breaks-when-you-compare-swap-quotes-across-10-crypto-apis-3on2",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F08v0zb9j07m7nefm3ixr.png",
+    "author": "SwapMesh",
+    "publishedAt": "2026-12-29T05:42:43Z",
+    "tags": [
+      "api",
+      "crypto",
+      "webdev",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401364",
+    "source": "DEV.TO",
+    "sourceId": "5401364",
+    "desk": "apps",
+    "title": "Google Play Foreground Service Declaration Checklist",
+    "excerpt": "A practical Google Play foreground service declaration checklist: what to submit, manifest checks, the Jan 2027 geofencing change and runtime limits.",
+    "url": "https://extensionbooster.net/blog/google-play-foreground-service-declaration/",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1526374965328-7f61d4dc18c5%3Fw%3D1200%26h%3D630%26fit%3Dcrop",
+    "author": "ExtensionBooster",
+    "publishedAt": "2026-12-29T05:36:54Z",
+    "tags": [
+      "android",
+      "googleplay",
+      "mobile",
+      "tutorial"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401356",
+    "source": "DEV.TO",
+    "sourceId": "5401356",
+    "desk": "apps",
+    "title": "How to Build Account Deletion for a Mobile App Backend (UK GDPR Friendly)",
+    "excerpt": "Apple and Google both expect apps that let people create an account to also let them delete it from...",
+    "url": "https://dev.to/himanshu_lavaniya_64d72bf/how-to-build-account-deletion-for-a-mobile-app-backend-uk-gdpr-friendly-12g0",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhqjhogf8axy2v9rf70yx.png",
+    "author": "Himanshu Lavaniya",
+    "publishedAt": "2026-12-29T05:35:30Z",
+    "tags": [
+      "mobile",
+      "node",
+      "privacy",
+      "backend"
+    ],
+    "readingMinutes": 4,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5401119",
+    "source": "DEV.TO",
+    "sourceId": "5401119",
+    "desk": "apps",
+    "title": "Korea's Dec 31 Google Play 10% Fee: Doing the Real Math",
+    "excerpt": "On December 31, 2026, Google Play's updated fee and Billing Choice rules take effect in South Korea....",
+    "url": "https://appcanto.com/en/blog/google-play-korea-10-percent-fee-2026",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fekdp00bfwe4zwh4mo1a2.png",
+    "author": "Younkyum Jin",
+    "publishedAt": "2026-12-29T05:06:33Z",
+    "tags": [
+      "mobile",
+      "indiedev"
+    ],
+    "readingMinutes": 3,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5259426",
+    "source": "DEV.TO",
+    "sourceId": "5259426",
+    "desk": "apps",
+    "title": "Claude Code `Bash` Tool Hardening: What Commands Your Agent Should Never Run and How to Block Them",
+    "excerpt": "Learn how to harden Claude Code's Bash tool access with deny rules, ask rules, PreToolUse hooks, and managed settings to block destructive commands before they run.",
+    "url": "https://jsmanifest.com/claude-code-bash-tool-hardening",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Femzvxuokuqzdkmyrzfut.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog%2Fposts%2Fclaude-code-bash-tool-hardening%2Fthumbnail.png",
+    "author": "jsmanifest",
+    "publishedAt": "2026-12-29T05:04:36Z",
+    "tags": [
+      "programming",
+      "ai",
+      "javascript",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401070",
+    "source": "DEV.TO",
+    "sourceId": "5401070",
+    "desk": "apps",
+    "title": "Why does your Galaxy's edge lighting stop flashing for notifications after a firmware update, and how do you fix it?",
+    "excerpt": "Edge lighting is easy to miss until it stops working. Your phone sits face down, a message comes in,...",
+    "url": "https://dev.to/samfware/why-does-your-galaxys-edge-lighting-stop-flashing-for-notifications-after-a-firmware-update-and-519j",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcq3c2gk5eszwv3r35c44.png",
+    "author": "SamFware",
+    "publishedAt": "2026-12-29T04:58:15Z",
+    "tags": [
+      "samsung",
+      "android",
+      "firmware",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5400824",
+    "source": "DEV.TO",
+    "sourceId": "5400824",
+    "desk": "apps",
+    "title": "Fynzo, a personal finance app for Android with a focus on privacy",
+    "excerpt": "I built Fynzo to make it easier to manage personal finances. I wanted to open one app and see where...",
+    "url": "https://dev.to/lowdevco/fynzo-a-personal-finance-app-for-android-with-a-focus-on-privacy-59fb",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvgfgb02w6sfgajzf2hry.png",
+    "author": "Muhammad Irfan",
+    "publishedAt": "2026-12-29T04:42:29Z",
+    "tags": [
+      "mobile",
+      "privacy",
+      "ai"
+    ],
+    "readingMinutes": 3,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5339577",
+    "source": "DEV.TO",
+    "sourceId": "5339577",
+    "desk": "apps",
+    "title": "Mobile App Handover Checklist: Can Your Team Ship the Next Update?",
+    "excerpt": "Your booking app is live. On Monday, the operations team spots a spelling mistake in a confirmation...",
+    "url": "https://innovativeais.com/blog/mobile-app-handover-checklist/",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F15cwactenjfntf0ccfzu.png",
+    "author": "INNOVATIVEAI SOLUTION",
+    "publishedAt": "2026-12-29T04:30:00Z",
+    "tags": [
+      "mobile",
+      "productivity",
+      "devops",
+      "abotwrotethis"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5382152",
+    "source": "DEV.TO",
+    "sourceId": "5382152",
+    "desk": "apps",
+    "title": "Why Installing a C++ Library Is So Hard (A Comparison to npm and pip)",
+    "excerpt": "Let's start with a little experiment. Open a Node.js project and type npm install lodash. Wait two...",
+    "url": "https://dev.to/csm-armoured-adventures/why-installing-a-c-library-is-so-hard-a-comparison-to-npm-and-pip-2fgf",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxnu0nyqopjr29g18bvmq.png",
+    "author": "EffessDev",
+    "publishedAt": "2026-12-29T04:19:51Z",
+    "tags": [
+      "programming",
+      "cpp",
+      "python",
+      "javascript"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5400778",
+    "source": "DEV.TO",
+    "sourceId": "5400778",
+    "desk": "apps",
+    "title": "Why My iOS Keyboard Dropped Letters During Fast Two-Thumb Typing (and What Broke Next)",
+    "excerpt": "My first iOS keyboard prototype worked fine when I typed with one finger. Then I tried replying to a...",
+    "url": "https://dev.to/robert_053e1d7054bda7d838/why-my-ios-keyboard-dropped-letters-during-fast-two-thumb-typing-and-what-broke-next-f97",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F54dggvbwzqvthuhgtdyl.png",
+    "author": "Robert",
+    "publishedAt": "2026-12-29T04:14:12Z",
+    "tags": [
+      "mobile",
+      "uikit"
+    ],
+    "readingMinutes": 7,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5383163",
+    "source": "DEV.TO",
+    "sourceId": "5383163",
+    "desk": "apps",
+    "title": "React Native vs Flutter: Choosing a Cross-Platform Stack in 2027",
+    "excerpt": "If you are building a mobile app in 2027 and want one codebase for iOS and Android, the real choice...",
+    "url": "https://www.marsdevs.com/compare/react-native-vs-flutter",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8uvdlwndobt8r9kb13qc.png",
+    "author": "MarsDevs",
+    "publishedAt": "2026-12-29T04:00:00Z",
+    "tags": [
+      "reactnative",
+      "flutter",
+      "mobile",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5400534",
+    "source": "DEV.TO",
+    "sourceId": "5400534",
+    "desk": "apps",
+    "title": "The EU fined TikTok €1.91 billion over infinite scroll. I built a browser extension and an Android app to get out of the feed",
+    "excerpt": "On December 17 the European Commission fined TikTok €1.91 billion over how the app is designed:...",
+    "url": "https://dev.to/brenoalvim/the-eu-fined-tiktok-eu191-billion-over-infinite-scroll-i-built-a-browser-extension-and-an-android-309f",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkd2rk6av62u49cytwoqe.png",
+    "author": "Breno Alvim",
+    "publishedAt": "2026-12-29T03:32:24Z",
+    "tags": [
+      "android",
+      "mobile",
+      "productivity",
+      "sideprojects"
+    ],
+    "readingMinutes": 4,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5400487",
+    "source": "DEV.TO",
+    "sourceId": "5400487",
+    "desk": "apps",
+    "title": "Switchyard: A 619 KB TCP/HTTP chaos proxy in Blood 0.0.25 with a live railway-interlocking web UI",
+    "excerpt": "I wrote a small loopback (127.0.0.1) TCP/HTTP chaos proxy in Blood 0.0.25 (pre-alpha) where every...",
+    "url": "https://dev.to/aadct/switchyard-a-619-kb-tcphttp-chaos-proxy-in-blood-0025-with-a-live-railway-interlocking-web-ui-4med",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5h9m4700zoe4gvbmyheg.png",
+    "author": "aadct",
+    "publishedAt": "2026-12-29T03:25:03Z",
+    "tags": [
+      "networking",
+      "opensource",
+      "programming",
+      "showdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5400470",
+    "source": "DEV.TO",
+    "sourceId": "5400470",
+    "desk": "apps",
+    "title": "A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK holds",
+    "excerpt": "A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK...",
+    "url": "https://dev.to/chobonggi3/a-636-mb-dex-527-entries-zero-so-files-what-else-the-102-photo-size-reducer-apk-holds-87j",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fakjsmdp9b1fmab1cha2b.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-29T03:21:47Z",
+    "tags": [
+      "android",
+      "mobile",
+      "java"
+    ],
+    "readingMinutes": 6,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5400450",
+    "source": "DEV.TO",
+    "sourceId": "5400450",
+    "desk": "apps",
+    "title": "Four camera attempts, one CSS brightness filter: Simple Mirror's 1.2 MB iOS web bundle, measured",
+    "excerpt": "Four camera attempts, one CSS brightness filter: Simple Mirror's 1.2 MB iOS web bundle,...",
+    "url": "https://dev.to/chobonggi3/four-camera-attempts-one-css-brightness-filter-simple-mirrors-12-mb-ios-web-bundle-measured-196m",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff4wbztjw6rqvir7ulq39.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-29T03:19:41Z",
+    "tags": [
+      "android",
+      "ios",
+      "mobile",
+      "javascript"
+    ],
+    "readingMinutes": 8,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5394829",
+    "source": "DEV.TO",
+    "sourceId": "5394829",
+    "desk": "apps",
+    "title": "Your API Returned 200 OK. The Error Was Hiding Inside 🤥",
+    "excerpt": "A 200 with success:false fools retries, caches, dashboards and load balancers at the same time. Here is what breaks, when 200 is honest, and how to migrate without breaking clients.",
+    "url": "https://dev.to/aheadkit/your-api-returned-200-ok-the-error-was-hiding-inside-4562",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdsjyp54dhahfn18lyknp.jpg",
+    "author": "AheadKit",
+    "publishedAt": "2026-12-29T03:00:00Z",
+    "tags": [
+      "webdev",
+      "programming",
+      "discuss",
+      "api"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5400275",
+    "source": "DEV.TO",
+    "sourceId": "5400275",
+    "desk": "apps",
+    "title": "`threading.local` Is Not Request-Local: Why a Thread Pool Leaks One User Into the Next Request",
+    "excerpt": "There is a subtle bug waiting in code that stores request data in threading.local. On the surface,...",
+    "url": "https://dev.to/fluyliu/threadinglocal-is-not-request-local-why-a-thread-pool-leaks-one-user-into-the-next-request-518o",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fosc96yhihzg26jyythmq.png",
+    "author": "fluy",
+    "publishedAt": "2026-12-29T02:49:26Z",
+    "tags": [
+      "python",
+      "concurrency",
+      "backend",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5400241",
+    "source": "DEV.TO",
+    "sourceId": "5400241",
+    "desk": "apps",
+    "title": "One app, 51 Play locales, two UI languages: measuring Photo Size Reducer's store page",
+    "excerpt": "One app, 51 Play locales, two UI languages: measuring Photo Size Reducer's store...",
+    "url": "https://dev.to/chobonggi3/one-app-51-play-locales-two-ui-languages-measuring-photo-size-reducers-store-page-1d5g",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foiljfsllvqx1gszmaep9.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-29T02:41:15Z",
+    "tags": [
+      "android",
+      "mobile",
+      "seo"
+    ],
+    "readingMinutes": 12,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5400159",
+    "source": "DEV.TO",
+    "sourceId": "5400159",
+    "desk": "apps",
+    "title": "We stopped opening ads on a timer. The player's tap starts the break now",
+    "excerpt": "In Crazy Free Kick, a mobile game we make at NabiGame, we used to wait for a quiet moment after a...",
+    "url": "https://dev.to/nabigame/we-stopped-opening-ads-on-a-timer-the-players-tap-starts-the-break-now-478c",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F297rouy3d3vumkkx5b1u.png",
+    "author": "NabiGame",
+    "publishedAt": "2026-12-29T02:26:43Z",
+    "tags": [
+      "gamedev",
+      "mobile",
+      "unity3d",
+      "ux"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5400004",
+    "source": "DEV.TO",
+    "sourceId": "5400004",
+    "desk": "apps",
+    "title": "Unit Converter: Why 120 oz of Silver Weighed 330 Grams Too Little (Python 3.11 & Pint 0.24.4)",
+    "excerpt": "Unit Converter: Why 120 oz of Silver Weighed 330 Grams Too Little (Python 3.11 & Pint...",
+    "url": "https://meng4099244-ship-it.github.io/linkflow-content/articles/20261229-020521-unit-converter-why-120-oz-of-silver-weig",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9eeozvsvpsm95b5lbtwa.png",
+    "author": "meng meng",
+    "publishedAt": "2026-12-29T02:05:23Z",
+    "tags": [
+      "programming",
+      "python",
+      "tutorial"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5399965",
+    "source": "DEV.TO",
+    "sourceId": "5399965",
+    "desk": "apps",
+    "title": "An 8-second banner clock, a 30-second retry and four states: reading Simple Mirror's 184-line AdMob composable",
+    "excerpt": "An 8-second banner clock, a 30-second retry and four states: reading Simple Mirror's...",
+    "url": "https://dev.to/chobonggi3/an-8-second-banner-clock-a-30-second-retry-and-four-states-reading-simple-mirrors-184-line-admob-1nl4",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcn6b1hcndkshp1cfhz6f.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-29T01:59:58Z",
+    "tags": [
+      "android",
+      "typescript",
+      "mobile",
+      "architecture"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5399952",
+    "source": "DEV.TO",
+    "sourceId": "5399952",
+    "desk": "apps",
+    "title": "1,218,603 bytes of main JS between a photo and a spoken translation: what Photo Read's web bundle contains",
+    "excerpt": "1,218,603 bytes of main JS between a photo and a spoken translation: what Photo Read's web...",
+    "url": "https://dev.to/chobonggi3/1218603-bytes-of-main-js-between-a-photo-and-a-spoken-translation-what-photo-reads-web-bundle-40ab",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1xe3zi8xxra22cxma5ys.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-29T01:57:32Z",
+    "tags": [
+      "android",
+      "javascript",
+      "ocr",
+      "mobile"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5399913",
+    "source": "DEV.TO",
+    "sourceId": "5399913",
+    "desk": "apps",
+    "title": "Why Android Startup Logs Repeat When You Open a Mini App",
+    "excerpt": "Trace two Android startup calls across processes. A FinClip code walk and seven runnable Node.js checks separate duplicate work from a missing callback.",
+    "url": "https://dev.to/ai_superapp/why-android-startup-logs-repeat-when-you-open-a-mini-app-1o1d",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frptbm7n5ongh406w88ci.png",
+    "author": "FinoGeeks Insights",
+    "publishedAt": "2026-12-29T01:48:19Z",
+    "tags": [
+      "android",
+      "mobile",
+      "debugging",
+      "abotwrotethis"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5399860",
+    "source": "DEV.TO",
+    "sourceId": "5399860",
+    "desk": "apps",
+    "title": "We wrote down why a bug kept coming back. Agents found it less often.",
+    "excerpt": "We almost built a feature on a simple belief. If an agent reads a short note about a bug that keeps...",
+    "url": "https://dev.to/stark97/we-wrote-down-why-a-bug-kept-coming-back-agents-found-it-less-often-293n",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2cf7v2s574h0r65mefi3.png",
+    "author": "Stark",
+    "publishedAt": "2026-12-29T01:35:52Z",
+    "tags": [
+      "ai",
+      "programming",
+      "testing",
+      "productivity"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5399698",
+    "source": "DEV.TO",
+    "sourceId": "5399698",
+    "desk": "apps",
+    "title": "How to Patent an App: What to Protect Before You Hire a Developer",
+    "excerpt": "You can patent an app in the US if it does something in a new technical way, but you can't patent the...",
+    "url": "https://dev.to/pendoah/how-to-patent-an-app-what-to-protect-before-you-hire-a-developer-2849",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiwkw4x3shqhgnosss2lk.webp",
+    "author": "Jay Sarwar",
+    "publishedAt": "2026-12-29T01:03:24Z",
+    "tags": [
+      "ai",
+      "mobile",
+      "app"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5399634",
+    "source": "DEV.TO",
+    "sourceId": "5399634",
+    "desk": "apps",
+    "title": "One 100M-Request API, Three Bills: $33.40 on Workers, $179.80 on Lambda",
+    "excerpt": "Same 100M requests, 200ms and 512MB: Lambda $179.80, Workers $33.40, Cloud Run $40.88. Three meters, one 74.2ms crossing point.",
+    "url": "https://kartalio.app/kartaworld/pulse/100m-requests-a-month-lambda-179-80-workers-33-40-and-the-cloud-050328ab5a",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8otfyy5c45m2li3w5l8d.png",
+    "author": "Kartalio",
+    "publishedAt": "2026-12-29T00:47:59Z",
+    "tags": [
+      "devops",
+      "programming",
+      "serverless",
+      "cloudflareworkers"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5399630",
+    "source": "DEV.TO",
+    "sourceId": "5399630",
+    "desk": "apps",
+    "title": "Mirror mode and the audio clock: flipping video, skeleton and beat markers together on a phone",
+    "excerpt": "Three layers that must move together Mirror mode sounds like a checkbox. In a dance...",
+    "url": "https://dev.to/mirrostep/mirror-mode-and-the-audio-clock-flipping-video-skeleton-and-beat-markers-together-on-a-phone-4045",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjoa4soom7ok0litgx2au.png",
+    "author": "Mirrostep",
+    "publishedAt": "2026-12-29T00:46:16Z",
+    "tags": [
+      "showdev",
+      "mobile",
+      "android"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5399326",
+    "source": "DEV.TO",
+    "sourceId": "5399326",
+    "desk": "apps",
+    "title": "Two permissions, nine packages, one 1.30 MB web bundle: what Simple Mirror's Android project actually ships (read from source)",
+    "excerpt": "Two permissions, nine packages, one 1.30 MB web bundle: what Simple Mirror's Android project...",
+    "url": "https://dev.to/chobonggi3/two-permissions-nine-packages-one-130-mb-web-bundle-what-simple-mirrors-android-project-55bg",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9o11el4v15rrdjr3edv1.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-28T23:45:15Z",
+    "tags": [
+      "android",
+      "mobile",
+      "typescript",
+      "architecture"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5399317",
+    "source": "DEV.TO",
+    "sourceId": "5399317",
+    "desk": "apps",
+    "title": "A 957,968-byte JS bundle that compresses photos: what Photo Size Reducer sends to its native plugin (read from the 1.0.2 APK)",
+    "excerpt": "A 957,968-byte JS bundle that compresses photos: what Photo Size Reducer sends to its native...",
+    "url": "https://dev.to/chobonggi3/a-957968-byte-js-bundle-that-compresses-photos-what-photo-size-reducer-sends-to-its-native-plugin-503m",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fptkdl0dnltzovmprh9o7.png",
+    "author": "Bonggi Cho",
+    "publishedAt": "2026-12-28T23:42:46Z",
+    "tags": [
+      "android",
+      "javascript",
+      "mobile",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
     "id": "devto-5398946",
     "source": "DEV.TO",
     "sourceId": "5398946",
@@ -36,8 +985,8 @@
       "pakistan",
       "mobile"
     ],
-    "readingMinutes": 4,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5398819",
@@ -56,8 +1005,8 @@
       "mobile",
       "startup"
     ],
-    "readingMinutes": 2,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5398813",
@@ -475,8 +1424,8 @@
       "ux",
       "mobile"
     ],
-    "readingMinutes": 8,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5397897",
@@ -535,8 +1484,8 @@
       "mobile",
       "testing"
     ],
-    "readingMinutes": 3,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5397812",
@@ -595,8 +1544,8 @@
       "reactnative",
       "showdev"
     ],
-    "readingMinutes": 1,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5394030",
@@ -1032,960 +1981,6 @@
       "api",
       "flutter",
       "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5394616",
-    "source": "DEV.TO",
-    "sourceId": "5394616",
-    "desk": "apps",
-    "title": "How to Reclaim 8 GB of iPhone Photo Storage Locally Without $7/Week Subscription Cleaners",
-    "excerpt": "Every few months, an iPhone hits the same wall: \"iPhone Storage Almost Full.\" For most people, the...",
-    "url": "https://dev.to/tabtested/how-to-reclaim-8-gb-of-iphone-photo-storage-locally-without-7week-subscription-cleaners-2og6",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxmtzi0k4mtgdx2yg0fdh.png",
-    "author": "Jordan Lee",
-    "publishedAt": "2026-12-28T12:19:39Z",
-    "tags": [
-      "ios",
-      "mobile",
-      "productivity",
-      "tools"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5394460",
-    "source": "DEV.TO",
-    "sourceId": "5394460",
-    "desk": "apps",
-    "title": "Give the office a Flutter queue of leads that said yes but have no job yet, whichever field service app you picked",
-    "excerpt": "This article was drafted with AI help and reviewed by the author. Picking a field service tool, and...",
-    "url": "https://dev.to/hasnan_khan_dev_0/give-the-office-a-flutter-queue-of-leads-that-said-yes-but-have-no-job-yet-whichever-field-service-4b6",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ful6a914e9o9zaffqvmx1.png",
-    "author": "Hasnan Khan",
-    "publishedAt": "2026-12-28T12:00:05Z",
-    "tags": [
-      "design",
-      "flutter",
-      "mobile",
-      "ui"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5393589",
-    "source": "DEV.TO",
-    "sourceId": "5393589",
-    "desk": "apps",
-    "title": "Why Does My AI Membership App Still Say ‘Renew’ After I’ve Paid?",
-    "excerpt": "The receipt is on my screen. Why is the AI assistant asking me to pay again? You can reproduce this...",
-    "url": "https://dev.to/appagentixsandiego/why-does-my-ai-membership-app-still-say-renew-after-ive-paid-42ma",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fabvl3lod48kiqu2mhgzv.png",
-    "author": "Appagentix San Diego",
-    "publishedAt": "2026-12-28T10:20:24Z",
-    "tags": [
-      "mobile",
-      "ai",
-      "architecture",
-      "testing"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5393542",
-    "source": "DEV.TO",
-    "sourceId": "5393542",
-    "desk": "apps",
-    "title": "AI Photo Editor App Cost in 2026: A Real Build Breakdown",
-    "excerpt": "An AI photo editor app costs about $15,000–$40,000 to build with Flutter, plus $0.03–$0.13 per AI image to run. Real numbers from the Evoke AI build.",
-    "url": "https://neemii.dev/blog/ai-photo-editor-app-cost/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fneemii.dev%2Fog%2Fblog-ai-photo-editor-app-cost.png",
-    "author": "Muhammad Naeem",
-    "publishedAt": "2026-12-28T10:12:57Z",
-    "tags": [
-      "startup",
-      "business",
-      "ai",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5393475",
-    "source": "DEV.TO",
-    "sourceId": "5393475",
-    "desk": "apps",
-    "title": "Rive React Native TypeScript Schemas: Type-Safe .riv Files with rive-gen-types",
-    "excerpt": "Rive React Native TypeScript schemas turn your .riv file into real types: artboard, state machine,...",
-    "url": "https://hireriveanimator.com/rive-react-native-typescript-schemas/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwm64e6a8dw3a7twnzw0j.png",
-    "author": "Maxim Tincu – Rive Animator",
-    "publishedAt": "2026-12-28T10:05:42Z",
-    "tags": [
-      "rive",
-      "reactnative",
-      "typescript",
-      "mobile"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5393087",
-    "source": "DEV.TO",
-    "sourceId": "5393087",
-    "desk": "apps",
-    "title": "Silent SMS Explained: The Type 0 Message Your Phone Never Shows You",
-    "excerpt": "Every SMS your phone shows you was allowed to be shown. One kind isn't: a message the network...",
-    "url": "https://ghostsms.org/en/blog/what-is-a-ghost-sms",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyq4a0mc6q5pnsy9k77ir.png",
-    "author": "GhostSMS",
-    "publishedAt": "2026-12-28T09:24:51Z",
-    "tags": [
-      "security",
-      "privacy",
-      "mobile",
-      "networking"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5392489",
-    "source": "DEV.TO",
-    "sourceId": "5392489",
-    "desk": "apps",
-    "title": "The Third Cup: Uneventful Days",
-    "excerpt": "Christmas was over. One of the paper snowflakes on the glass by the door had started to peel. I...",
-    "url": "https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbrlcdv2vrgs9ugsqkcph.png",
-    "author": "xulingfeng",
-    "publishedAt": "2026-12-28T09:14:04Z",
-    "tags": [
-      "discuss",
-      "career",
-      "testing",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5391271",
-    "source": "DEV.TO",
-    "sourceId": "5391271",
-    "desk": "apps",
-    "title": "Modeling Rare Drop Probabilities (1 in 137,500) in a Login-Free Fortnite Chest Tracker",
-    "excerpt": "When players hunt ultra-rare seasonal drops like the 1-in-137,500 Pirate Token in Fortnite, mental...",
-    "url": "https://dev.to/renyang5201/modeling-rare-drop-probabilities-1-in-137500-in-a-login-free-fortnite-chest-tracker-3ni6",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbb5ow72q4qsdzat26ul3.png",
-    "author": "Shiyang Ren",
-    "publishedAt": "2026-12-28T06:16:47Z",
-    "tags": [
-      "gamedev",
-      "javascript",
-      "programming",
-      "showdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5391243",
-    "source": "DEV.TO",
-    "sourceId": "5391243",
-    "desk": "apps",
-    "title": "Holiday AI Coding Quota Resets: Codex's 3-Day Streak, Antigravity's Unchanged Weekly Timer & MiniMax's Reset + Banked Credit",
-    "excerpt": "Over the past few holiday days, several AI coding tools handed out extra usage quotas—but they did it...",
-    "url": "https://dev.to/ethan11/holiday-ai-coding-quota-resets-codexs-3-day-streak-antigravitys-unchanged-weekly-timer--a5j",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftuqtx3phrs8h32ltfohm.png",
-    "author": "fileminto",
-    "publishedAt": "2026-12-28T06:13:26Z",
-    "tags": [
-      "ai",
-      "programming",
-      "productivity",
-      "developers"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5391200",
-    "source": "DEV.TO",
-    "sourceId": "5391200",
-    "desk": "apps",
-    "title": "How to build a favicon.ico in the browser with plain JavaScript",
-    "excerpt": "An ICO file looks like one picture, but it is really a small box with several pictures inside....",
-    "url": "https://dev.to/shivani_desai_e9cc6b88a24/how-to-build-a-faviconico-in-the-browser-with-plain-javascript-529",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fua2pt2vspfh7y8uvdc60.png",
-    "author": "Shivani Desai",
-    "publishedAt": "2026-12-28T06:08:07Z",
-    "tags": [
-      "webdev",
-      "ai",
-      "productivity",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5391149",
-    "source": "DEV.TO",
-    "sourceId": "5391149",
-    "desk": "apps",
-    "title": "What Happens When GPS Lies? Building a Positioning Engine in Rust",
-    "excerpt": "Most navigation applications have a fairly straightforward response to losing GPS. They wait for the...",
-    "url": "https://dev.to/faseehfawaz/what-happens-when-gps-lies-building-a-positioning-engine-in-rust-34ph",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8buwygcjjtvg8bmaeoy2.jpg",
-    "author": "Faseeh Padinjarathil",
-    "publishedAt": "2026-12-28T06:07:48Z",
-    "tags": [
-      "rust",
-      "opensource",
-      "programming",
-      "robotics"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5391151",
-    "source": "DEV.TO",
-    "sourceId": "5391151",
-    "desk": "apps",
-    "title": "JavaScript `Array.fromAsync`: Collecting Paginated Streams Without a Manual Loop",
-    "excerpt": "Array.fromAsync turns any async iterable, paginated API generator, or ReadableStream into a plain array in one awaited call. No manual push loop required.",
-    "url": "https://jsmanifest.com/array-fromasync-paginated-streams",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Femzvxuokuqzdkmyrzfut.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog%2Fposts%2Farray-fromasync-paginated-streams%2Fthumbnail.png",
-    "author": "jsmanifest",
-    "publishedAt": "2026-12-28T06:03:25Z",
-    "tags": [
-      "javascript",
-      "webdev",
-      "react",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5129876",
-    "source": "DEV.TO",
-    "sourceId": "5129876",
-    "desk": "apps",
-    "title": "Nobody Writes Epitaphs Anymore",
-    "excerpt": "Every commit message used to be an epitaph. A small stone over a change that mattered to somebody....",
-    "url": "https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcuz4hwhqr4k6wxn628ad.png",
-    "author": "Debashish Ghosal",
-    "publishedAt": "2026-12-28T06:00:00Z",
-    "tags": [
-      "discuss",
-      "ai",
-      "git",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5391111",
-    "source": "DEV.TO",
-    "sourceId": "5391111",
-    "desk": "apps",
-    "title": "What's the ugliest edge case you've hit building a drag-and-drop page builder?",
-    "excerpt": "I've been deep in page-builder internals lately — nesting rules, revision conflicts, the usual — and...",
-    "url": "https://dev.to/bclicky/whats-the-ugliest-edge-case-youve-hit-building-a-drag-and-drop-page-builder-2jn9",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foj1a8ym1fb6n1sprkoq0.png",
-    "author": "Bclicky",
-    "publishedAt": "2026-12-28T05:59:42Z",
-    "tags": [
-      "webdev",
-      "discuss",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5391003",
-    "source": "DEV.TO",
-    "sourceId": "5391003",
-    "desk": "apps",
-    "title": "What Happened When I Timed 3 LLM Runs Against a Locked Node (22.91s vs 0.404s)",
-    "excerpt": "I kept wondering how much time and token budget actually goes to repeating deterministic work through...",
-    "url": "https://dev.to/wwwjangwoncom/what-happened-when-i-timed-3-llm-runs-against-a-locked-node-2291s-vs-0404s-35fn",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhrjbsv8iv16zy29w9waz.png",
-    "author": "Jangwon Kim",
-    "publishedAt": "2026-12-28T05:44:31Z",
-    "tags": [
-      "ai",
-      "programming",
-      "testing",
-      "opensource"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390704",
-    "source": "DEV.TO",
-    "sourceId": "5390704",
-    "desk": "apps",
-    "title": "Stop Picking LLM APIs by Sticker Price: A Benchmark Script for TTFT, Cache Hits, and Real Cost",
-    "excerpt": "Disclosure: I'm one of the developers behind AI API Bridge, a multi-route LLM API marketplace. The...",
-    "url": "https://dev.to/wrin9/stop-picking-llm-apis-by-sticker-price-a-benchmark-script-for-ttft-cache-hits-and-real-cost-35nc",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz3v42u35h658bshd02pp.png",
-    "author": "warin9",
-    "publishedAt": "2026-12-28T05:06:35Z",
-    "tags": [
-      "ai",
-      "python",
-      "programming",
-      "api"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5388525",
-    "source": "DEV.TO",
-    "sourceId": "5388525",
-    "desk": "apps",
-    "title": "Four daily bars, one event window: why two bar counts?",
-    "excerpt": "When you backtest around a macro event like FOMC Minutes, the window \"from the event date through...",
-    "url": "https://dev.to/algorover1/four-daily-bars-one-event-window-why-two-bar-counts-24oh",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Favfe6rzfa84r9wjmj66g.png",
-    "author": "AlgoRover",
-    "publishedAt": "2026-12-28T05:06:13Z",
-    "tags": [
-      "python",
-      "ai",
-      "programming",
-      "datascience"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390553",
-    "source": "DEV.TO",
-    "sourceId": "5390553",
-    "desk": "apps",
-    "title": "Diagnosing SQLite Foreign Key Bypass and WAL Lock Contention: Lessons from Building a Connection Inspector",
-    "excerpt": "Diagnosing SQLite Foreign Key Bypass and WAL Lock Contention: Lessons from Building a...",
-    "url": "https://dev.to/toai/diagnosing-sqlite-foreign-key-bypass-and-wal-lock-contention-lessons-from-building-a-connection-3f78",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foc42c800sgg48zc49vvv.png",
-    "author": "PhenoX",
-    "publishedAt": "2026-12-28T04:43:42Z",
-    "tags": [
-      "programming",
-      "engineering",
-      "ai",
-      "architecture"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390493",
-    "source": "DEV.TO",
-    "sourceId": "5390493",
-    "desk": "apps",
-    "title": "The DataWeave 2.0 Standard Library Cheat Sheet (Every Module You Actually Need in Prod & Interviews)",
-    "excerpt": "Almost every MuleSoft developer knows map, filter, and reduce. What actually separates senior...",
-    "url": "https://niranjanpotter.github.io/topics/dataweave-2-0-complete-standard-library-reference.html",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs5yxegscibh9f4efdswd.png",
-    "author": "Niranjan Potter",
-    "publishedAt": "2026-12-28T04:35:10Z",
-    "tags": [
-      "mulesoft",
-      "dataweave",
-      "api",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390479",
-    "source": "DEV.TO",
-    "sourceId": "5390479",
-    "desk": "apps",
-    "title": "Data Link Layer: Framing, CRC, Sliding Window, ARP",
-    "excerpt": "The data link layer explained: framing and bit stuffing, parity, checksum and a worked CRC, Hamming code, Go-Back-N and Selective Repeat, ARP and CSMA/CD.",
-    "url": "https://codekairo.com/notes/computer-networks/data-link-layer",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F39e64izfjhalbb0b39iq.png",
-    "author": "Codekairo",
-    "publishedAt": "2026-12-28T04:33:50Z",
-    "tags": [
-      "networking",
-      "computerscience",
-      "interview",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390466",
-    "source": "DEV.TO",
-    "sourceId": "5390466",
-    "desk": "apps",
-    "title": "Your AGENTS.md Is a Contract, Not Documentation",
-    "excerpt": "Most AGENTS.md files fail for a simple reason: they read like documentation for a human teammate, not...",
-    "url": "https://dev.to/coderules_studio/your-agentsmd-is-a-contract-not-documentation-5d9i",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmhwl82homer1cv2098py.png",
-    "author": "兰陵王一博",
-    "publishedAt": "2026-12-28T04:32:29Z",
-    "tags": [
-      "ai",
-      "productivity",
-      "programming",
-      "discuss"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5374704",
-    "source": "DEV.TO",
-    "sourceId": "5374704",
-    "desk": "apps",
-    "title": "Design Patterns: Composite Pattern",
-    "excerpt": "Consider a scenario where we are buying some items from Amazon. We can buy a single product, or we...",
-    "url": "https://dev.to/rohithv07/design-patterns-composite-pattern-4d7n",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsnl9fuiwot0smyced6o7.png",
-    "author": "Rohith V",
-    "publishedAt": "2026-12-28T04:30:00Z",
-    "tags": [
-      "java",
-      "programming",
-      "designpatterns",
-      "oop"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390405",
-    "source": "DEV.TO",
-    "sourceId": "5390405",
-    "desk": "apps",
-    "title": "NOL-EATER v1.0: 13 Nodes x 4 Languages, 52/52, 0 Extra LLM Calls — Let AI Click Once Too",
-    "excerpt": "Let AI click once too. I kept getting annoyed that AI had to reason through the same little tasks...",
-    "url": "https://dev.to/wwwjangwoncom/nol-eater-v10-13-nodes-x-4-languages-5252-0-extra-llm-calls-let-ai-click-once-too-4cj7",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fudzyexp8dxe3cy3a9z45.png",
-    "author": "Jangwon Kim",
-    "publishedAt": "2026-12-28T04:25:29Z",
-    "tags": [
-      "ai",
-      "opensource",
-      "showdev",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390239",
-    "source": "DEV.TO",
-    "sourceId": "5390239",
-    "desk": "apps",
-    "title": "I stopped telling AI agents what to do. I give them a way to check themselves.",
-    "excerpt": "I used to prompt AI agents like this: \"Fix this bug. Make it better. Do not break anything.\" Then I...",
-    "url": "https://dev.to/diwak4r/i-stopped-telling-ai-agents-what-to-do-i-give-them-a-way-to-check-themselves-14gi",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft4ekb527ga3t3hferg3k.png",
-    "author": "Diwakar Ray Yadav",
-    "publishedAt": "2026-12-28T04:09:23Z",
-    "tags": [
-      "ai",
-      "productivity",
-      "beginners",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390201",
-    "source": "DEV.TO",
-    "sourceId": "5390201",
-    "desk": "apps",
-    "title": "Blood v0.0.25 CI check: 128 pass, 63 fail across 224 repos",
-    "excerpt": "Static awesome lists for anomalyco/blood go stale quickly because pre-alpha releases break existing...",
-    "url": "https://dev.to/addicted/blood-v0025-ci-check-128-pass-63-fail-across-224-repos-2jd7",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0am33kjn29ca07na9mo4.png",
-    "author": "Addicted",
-    "publishedAt": "2026-12-28T04:06:25Z",
-    "tags": [
-      "blood",
-      "opensource",
-      "systems",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390130",
-    "source": "DEV.TO",
-    "sourceId": "5390130",
-    "desk": "apps",
-    "title": "Sleeping 10 Seconds Between Photos Gave 6,912 a Day, Not 8,640: Why a Python Time-Lapse Loop Drifts",
-    "excerpt": "A loop that takes a photo, sleeps ten seconds and goes round again does not take a photo every ten...",
-    "url": "https://dev.to/superfunicular/sleeping-10-seconds-between-photos-gave-6912-a-day-not-8640-why-a-python-time-lapse-loop-drifts-4m5m",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1g4l27br33rzh6y384ri.png",
-    "author": "Super Funicular",
-    "publishedAt": "2026-12-28T03:58:42Z",
-    "tags": [
-      "python",
-      "programming",
-      "testing",
-      "beginners"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390082",
-    "source": "DEV.TO",
-    "sourceId": "5390082",
-    "desk": "apps",
-    "title": "Your AI Agent's New Skill Could Be Malware",
-    "excerpt": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
-    "url": "https://dev.to/divyesh5981/your-ai-agents-new-skill-could-be-malware-2gk9",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0b4q80my04ghkuqwzqxx.png",
-    "author": "Divyesh",
-    "publishedAt": "2026-12-28T03:50:36Z",
-    "tags": [
-      "ai",
-      "security",
-      "webdev",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390065",
-    "source": "DEV.TO",
-    "sourceId": "5390065",
-    "desk": "apps",
-    "title": "Why QuickBooks Throws Error OL-222: Debugging OFX 1.02 SGML Syntax in Browser JS",
-    "excerpt": "If you have ever imported a bank-exported .QBO (QuickBooks Web Connect) file into QuickBooks Desktop...",
-    "url": "https://dev.to/bankfeedfix/why-quickbooks-throws-error-ol-222-debugging-ofx-102-sgml-syntax-in-browser-js-23kj",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpuumwj9ymtlhwjh6l5ho.png",
-    "author": "BankFeedFix",
-    "publishedAt": "2026-12-28T03:48:47Z",
-    "tags": [
-      "javascript",
-      "webdev",
-      "fintech",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5390000",
-    "source": "DEV.TO",
-    "sourceId": "5390000",
-    "desk": "apps",
-    "title": "How long is a pop? It depends which FFprobe field you read",
-    "excerpt": "Find the end of a local AIFF notification sound from its decoded audio blocks.",
-    "url": "https://dev.to/panditshivam/how-long-is-a-pop-it-depends-which-ffprobe-field-you-read-gdi",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fpanditshivam%2Fpanditshivam.github.io%2F482f6c0ab30080020649fbf3eab3680a765c9e5d%2Fassets%2Farticles%2Fffprobe-pop-sample-clock%2Fcover.png",
-    "author": "Shivam Dwivedi",
-    "publishedAt": "2026-12-28T03:40:05Z",
-    "tags": [
-      "ffmpeg",
-      "audio",
-      "programming",
-      "tutorial"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5389781",
-    "source": "DEV.TO",
-    "sourceId": "5389781",
-    "desk": "apps",
-    "title": "How Ditto Finished Two Coding Tasks 77 Seconds Faster on My Mac Studio",
-    "excerpt": "Short answer I added a 50 MB coding adapter to my local model and watched the speed drop...",
-    "url": "https://brunomello.dev/writing/ditto-local-coding-agent-on-apple-silicon/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpwegczuemivh6on07oxr.jpg",
-    "author": "Bruno Mello",
-    "publishedAt": "2026-12-28T03:12:17Z",
-    "tags": [
-      "ai",
-      "llm",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5224329",
-    "source": "DEV.TO",
-    "sourceId": "5224329",
-    "desk": "apps",
-    "title": "Laravel 14: What We Know So Far (PHP 8.4, Release Date)",
-    "excerpt": "Laravel 14 has no official date yet, but master already shows a PHP 8.4 minimum and a short list of breaking changes. Here is what is merged and what",
-    "url": "https://blog.shakiltech.com/laravel-14-release-date-features/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fblog.shakiltech.com%2Fwp-content%2Fuploads%2F2026%2F11%2Flaravel-14-release-date-features.avif",
-    "author": "Shakil Alam",
-    "publishedAt": "2026-12-28T03:10:00Z",
-    "tags": [
-      "laravel",
-      "php",
-      "webdev",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5389727",
-    "source": "DEV.TO",
-    "sourceId": "5389727",
-    "desk": "apps",
-    "title": "eSIM Onboarding Lessons from Helping Non-Technical Travellers",
-    "excerpt": "Disclosure: I run AR Brand Travel in Gujranwala, Punjab, Pakistan; this links to our own eSIM guide....",
-    "url": "https://dev.to/jamal_nasir/esim-onboarding-lessons-from-helping-non-technical-travellers-1dc1",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feao3zjpyjzz6smg761fo.png",
-    "author": "JAMAL NASIR",
-    "publishedAt": "2026-12-28T03:05:57Z",
-    "tags": [
-      "mobile",
-      "support",
-      "travel",
-      "ux"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5384869",
-    "source": "DEV.TO",
-    "sourceId": "5384869",
-    "desk": "apps",
-    "title": "Your Page Made 201 Queries. The ORM Called It Convenience 🐢",
-    "excerpt": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager loading is the wrong fix.",
-    "url": "https://dev.to/aheadkit/your-page-made-201-queries-the-orm-called-it-convenience-5dfj",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5onir6yrvq2y5nym5v67.jpg",
-    "author": "AheadKit",
-    "publishedAt": "2026-12-28T03:00:00Z",
-    "tags": [
-      "programming",
-      "database",
-      "discuss",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5389644",
-    "source": "DEV.TO",
-    "sourceId": "5389644",
-    "desk": "apps",
-    "title": "83% accuracy on random data, and other bugs that never show an error",
-    "excerpt": "A classifier scores 83.3% on test rows. The data has 120 rows and 4,000 columns, and every number in...",
-    "url": "https://dev.to/abhi1628/83-accuracy-on-random-data-and-other-bugs-that-never-show-an-error-41ka",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjb9q7wz6beoe9m18p21o.png",
-    "author": "Abhishek Singh",
-    "publishedAt": "2026-12-28T02:57:27Z",
-    "tags": [
-      "education",
-      "programming",
-      "beginners",
-      "machinelearning"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5389547",
-    "source": "DEV.TO",
-    "sourceId": "5389547",
-    "desk": "apps",
-    "title": "Anthropic's verified zlib: 1.5x libdeflate on their CPU, 1.24x on ours",
-    "excerpt": "Anthropic's new language, Rattle, ships with a zlib that is proved correct down to the x86 bytes. The...",
-    "url": "https://github.com/csa7mdm/rattle-lab/blob/main/docs/ARTICLE.en.md",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fcsa7mdm%2Frattle-lab%2Fmain%2Fassets%2Fcard-2-en.png",
-    "author": "csa7mdm",
-    "publishedAt": "2026-12-28T02:55:36Z",
-    "tags": [
-      "rust",
-      "performance",
-      "programming",
-      "opensource"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5389609",
-    "source": "DEV.TO",
-    "sourceId": "5389609",
-    "desk": "apps",
-    "title": "A 2 zoom button on a 1080p mirror preview: 432 stream pixels stretched across a 1080-pixel screen (geometry)",
-    "excerpt": "A 2× zoom button on a 1080p mirror preview: 432 stream pixels stretched across a 1080-pixel...",
-    "url": "https://dev.to/chobonggi3/a-2x-zoom-button-on-a-1080p-mirror-preview-432-stream-pixels-stretched-across-a-1080-pixel-screen-4369",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw0cfnxtus3fvy7w2ghwz.png",
-    "author": "Bonggi Cho",
-    "publishedAt": "2026-12-28T02:48:28Z",
-    "tags": [
-      "android",
-      "science",
-      "mobile",
-      "hardware"
-    ],
-    "readingMinutes": 9,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5389592",
-    "source": "DEV.TO",
-    "sourceId": "5389592",
-    "desk": "apps",
-    "title": "2,447 dishes in a 5-category recipe app: what the public recipe table actually holds (measured)",
-    "excerpt": "2,447 dishes in a 5-category recipe app: what the public recipe table actually holds...",
-    "url": "https://dev.to/chobonggi3/2447-dishes-in-a-5-category-recipe-app-what-the-public-recipe-table-actually-holds-measured-2lb7",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8c09cd4gi7sx2zydkzew.png",
-    "author": "Bonggi Cho",
-    "publishedAt": "2026-12-28T02:45:10Z",
-    "tags": [
-      "android",
-      "database",
-      "data",
-      "mobile"
-    ],
-    "readingMinutes": 9,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5389350",
-    "source": "DEV.TO",
-    "sourceId": "5389350",
-    "desk": "apps",
-    "title": "Color Converter: Why My HEX Palette Drifted One Channel on Every HSL Round Trip (Python 3.11 & Node 22)",
-    "excerpt": "Last month I moved a five-color brand palette out of a legacy stylesheet and into a token generator....",
-    "url": "https://meng4099244-ship-it.github.io/linkflow-content/articles/20261228-021025-color-converter-why-my-hex-palette-drift",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj0gpybm3ro0ed09bq2a9.png",
-    "author": "meng meng",
-    "publishedAt": "2026-12-28T02:10:27Z",
-    "tags": [
-      "css",
-      "node",
-      "programming",
-      "python"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5389342",
-    "source": "DEV.TO",
-    "sourceId": "5389342",
-    "desk": "apps",
-    "title": "What Happens When You Open the Same Mini App Link Twice on Android?",
-    "excerpt": "Open a link to the repair desk at the west branch. Inside the Mini App, navigate to a second page...",
-    "url": "https://dev.to/ai_superapp/what-happens-when-you-open-the-same-mini-app-link-twice-on-android-14n2",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsuper-apps.ai%2Fblog%2Fcontent%2Fimages%2F2026%2F12%2Fpartner-permissions-release-15.png",
-    "author": "FinoGeeks Insights",
-    "publishedAt": "2026-12-28T02:09:00Z",
-    "tags": [
-      "android",
-      "mobile",
-      "testing",
-      "javascript"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5389339",
-    "source": "DEV.TO",
-    "sourceId": "5389339",
-    "desk": "apps",
-    "title": "A Path Is a Read Grant: The Sandbox Operun Runs Before It Hands a File to a Page",
-    "excerpt": "A path handed to a page is a read grant. How Operun's upload sandbox refuses bypass spellings, resolves realpath, and detaches a wedged session.",
-    "url": "https://operun.app/guides/a-path-is-a-read-grant/",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsjgtbnp9cwnp0jp0pz29.png",
-    "author": "yu chen",
-    "publishedAt": "2026-12-28T02:08:44Z",
-    "tags": [
-      "browserautomation",
-      "webdev",
-      "programming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5388753",
-    "source": "DEV.TO",
-    "sourceId": "5388753",
-    "desk": "apps",
-    "title": "CodePush Is Retired: What OTA Options Are Left for Bare React Native in 2026",
-    "excerpt": "Microsoft retired Visual Studio App Center, and hosted CodePush with it, on March 31, 2025. If you...",
-    "url": "https://infinityme.dev/blog/react-native-ota-updates-eas-vs-codepush/",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8cedodib98zc9ctq2ura.png",
-    "author": "Jaden Vo",
-    "publishedAt": "2026-12-28T00:33:38Z",
-    "tags": [
-      "reactnative",
-      "mobile",
-      "expo",
-      "devops"
-    ],
-    "readingMinutes": 3,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5388720",
-    "source": "DEV.TO",
-    "sourceId": "5388720",
-    "desk": "apps",
-    "title": "The five-minute check I run before quoting a website rebuild",
-    "excerpt": "Before quoting a rebuild, I spend five minutes on a site to find out whether it needs a rebuild at...",
-    "url": "https://dev.to/aerobyte/the-five-minute-check-i-run-before-quoting-a-website-rebuild-3542",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffb4zphsux04onwgpephj.png",
-    "author": "Adam Mohamed",
-    "publishedAt": "2026-12-28T00:27:43Z",
-    "tags": [
-      "freelance",
-      "mobile",
-      "performance",
-      "webdev"
-    ],
-    "readingMinutes": 2,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5388442",
-    "source": "DEV.TO",
-    "sourceId": "5388442",
-    "desk": "apps",
-    "title": "Timing vs shape: separating beat error from joint-angle error in a dance comparison",
-    "excerpt": "When a dance clip looks \"off\" next to the original, there are usually two different causes: the shape...",
-    "url": "https://dev.to/mirrostep/timing-vs-shape-separating-beat-error-from-joint-angle-error-in-a-dance-comparison-2ja9",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3cmw4gqbsbe6z8x90jhl.png",
-    "author": "Mirrostep",
-    "publishedAt": "2026-12-27T23:33:20Z",
-    "tags": [
-      "showdev",
-      "mobile",
-      "android"
-    ],
-    "readingMinutes": 5,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5388266",
-    "source": "DEV.TO",
-    "sourceId": "5388266",
-    "desk": "apps",
-    "title": "A 6.5-inch screen edge as a ring light: 8 lux on the face at 30 cm, and what 3 tones do to colour temperature (simulated)",
-    "excerpt": "A 6.5-inch screen edge as a ring light: 8 lux on the face at 30 cm, and what 3 tones do to...",
-    "url": "https://dev.to/chobonggi3/a-65-inch-screen-edge-as-a-ring-light-8-lux-on-the-face-at-30-cm-and-what-3-tones-do-to-colour-487",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6z0x6oz91qn4czjt41us.png",
-    "author": "Bonggi Cho",
-    "publishedAt": "2026-12-27T22:53:14Z",
-    "tags": [
-      "android",
-      "python",
-      "mobile",
-      "science"
-    ],
-    "readingMinutes": 9,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5387779",
-    "source": "DEV.TO",
-    "sourceId": "5387779",
-    "desk": "apps",
-    "title": "Apple Just Let One Person Pay for a Whole Team's App Subscription: What Changed on the App Store in December 2026",
-    "excerpt": "On December 14, Apple shipped two changes on the same day that quietly rewrite how apps make money:...",
-    "url": "https://dev.to/nom_code/apple-just-let-one-person-pay-for-a-whole-teams-app-subscription-what-changed-on-the-app-store-in-5ph",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fienp7fbwfcil4vwv2t31.png",
-    "author": "nom-code",
-    "publishedAt": "2026-12-27T21:37:37Z",
-    "tags": [
-      "ios",
-      "mobile",
-      "news"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5387788",
-    "source": "DEV.TO",
-    "sourceId": "5387788",
-    "desk": "apps",
-    "title": "The App Store 2027 Calendar: Dates Every iOS Developer Should Mark Now",
-    "excerpt": "Six changes are already on the App Store calendar for 2027, and none of them is a rumor. Each comes...",
-    "url": "https://dev.to/nom_code/the-app-store-2027-calendar-dates-every-ios-developer-should-mark-now-22hc",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8mpbcawplxekiqcl44jh.png",
-    "author": "nom-code",
-    "publishedAt": "2026-12-27T21:36:01Z",
-    "tags": [
-      "ios",
-      "mobile",
-      "news"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5387949",
-    "source": "DEV.TO",
-    "sourceId": "5387949",
-    "desk": "apps",
-    "title": "The 12 Store Blockers That Get Subscription Apps Rejected",
-    "excerpt": "Most subscription app rejections are not about your idea or your design. They are about a short list...",
-    "url": "https://dev.to/idansalman/the-12-store-blockers-that-get-subscription-apps-rejected-11c2",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3soavedkml2g14lvk6nl.png",
-    "author": "Idan Salman",
-    "publishedAt": "2026-12-27T21:32:12Z",
-    "tags": [
-      "reactnative",
-      "expo",
-      "mobile",
-      "startup"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5387798",
-    "source": "DEV.TO",
-    "sourceId": "5387798",
-    "desk": "apps",
-    "title": "A five-minute check you can run on your own website tonight",
-    "excerpt": "Most of the small-business sites I look at are not broken. They are fine on a laptop and quietly...",
-    "url": "https://dev.to/aerobyte/a-five-minute-check-you-can-run-on-your-own-website-tonight-3b21",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpm6ls3wq27lrx5sakqij.png",
-    "author": "Adam Mohamed",
-    "publishedAt": "2026-12-27T20:53:06Z",
-    "tags": [
-      "mobile",
-      "performance",
-      "testing",
-      "webdev"
     ],
     "readingMinutes": null,
     "hasBody": false
