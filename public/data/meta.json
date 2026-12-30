@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-30T06:37:39.900Z",
+  "generatedAt": "2026-12-30T23:43:30.218Z",
   "sources": [
     {
       "name": "Dev.to (ai)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Dev.to (machinelearning)",
       "ok": true,
       "count": 30
     },
@@ -17,27 +22,17 @@
       "count": 30
     },
     {
-      "name": "Dev.to (machinelearning)",
-      "ok": true,
-      "count": 30
-    },
-    {
       "name": "Dev.to (programming)",
       "ok": true,
       "count": 30
     },
     {
       "name": "Dev.to (javascript)",
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Dev.to (react)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Hacker News (mobile development)",
       "ok": true,
       "count": 30
     },
@@ -47,17 +42,22 @@
       "count": 30
     },
     {
-      "name": "Hacker News (developer tools)",
-      "ok": true,
-      "count": 30
-    },
-    {
       "name": "Hacker News (web development)",
       "ok": true,
       "count": 30
     },
     {
+      "name": "Hacker News (mobile development)",
+      "ok": true,
+      "count": 30
+    },
+    {
       "name": "Hacker News (machine learning)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (developer tools)",
       "ok": true,
       "count": 30
     },
@@ -72,12 +72,22 @@
       "count": 30
     },
     {
-      "name": "Eurogamer",
+      "name": "What Hi-Fi",
       "ok": true,
       "count": 40
     },
     {
-      "name": "What Hi-Fi",
+      "name": "Headfonics",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Engadget Audio",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Eurogamer",
       "ok": true,
       "count": 40
     },
@@ -87,19 +97,9 @@
       "count": 20
     },
     {
-      "name": "Headfonics",
-      "ok": false,
-      "count": 0
-    },
-    {
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 40
-    },
-    {
-      "name": "Engadget Audio",
-      "ok": false,
-      "count": 0
     },
     {
       "name": "Remotive",
