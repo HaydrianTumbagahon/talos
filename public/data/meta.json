@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-29T20:01:10.339Z",
+  "generatedAt": "2026-12-30T06:37:39.900Z",
   "sources": [
     {
       "name": "Dev.to (ai)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Dev.to (mobile)",
       "ok": true,
       "count": 30
     },
@@ -17,6 +22,11 @@
       "count": 30
     },
     {
+      "name": "Dev.to (programming)",
+      "ok": true,
+      "count": 30
+    },
+    {
       "name": "Dev.to (javascript)",
       "ok": true,
       "count": 30
@@ -27,54 +37,39 @@
       "count": 30
     },
     {
-      "name": "Dev.to (mobile)",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "Dev.to (programming)",
+      "name": "Hacker News (mobile development)",
       "ok": true,
       "count": 30
     },
     {
       "name": "Hacker News (artificial intelligence)",
-      "ok": false,
-      "count": 0
-    },
-    {
-      "name": "Hacker News (web development)",
-      "ok": false,
-      "count": 0
-    },
-    {
-      "name": "Hacker News (mobile development)",
-      "ok": false,
-      "count": 0
-    },
-    {
-      "name": "Hacker News (machine learning)",
-      "ok": false,
-      "count": 0
-    },
-    {
-      "name": "Hacker News (javascript)",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 30
     },
     {
       "name": "Hacker News (developer tools)",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (web development)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (machine learning)",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Hacker News (javascript)",
+      "ok": true,
+      "count": 30
     },
     {
       "name": "Hacker News (browser)",
-      "ok": false,
-      "count": 0
-    },
-    {
-      "name": "What Hi-Fi",
       "ok": true,
-      "count": 40
+      "count": 30
     },
     {
       "name": "Eurogamer",
@@ -82,9 +77,9 @@
       "count": 40
     },
     {
-      "name": "Headfonics",
-      "ok": false,
-      "count": 0
+      "name": "What Hi-Fi",
+      "ok": true,
+      "count": 40
     },
     {
       "name": "Ars Technica Gaming",
@@ -92,7 +87,7 @@
       "count": 20
     },
     {
-      "name": "Engadget Audio",
+      "name": "Headfonics",
       "ok": false,
       "count": 0
     },
@@ -100,6 +95,11 @@
       "name": "Rock Paper Shotgun",
       "ok": true,
       "count": 40
+    },
+    {
+      "name": "Engadget Audio",
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Remotive",
@@ -114,9 +114,9 @@
   ],
   "stale": true,
   "counts": {
-    "ai": 58,
-    "web": 76,
-    "apps": 59,
+    "ai": 100,
+    "web": 100,
+    "apps": 100,
     "audio": 40,
     "gaming": 100
   },
