@@ -1,5 +1,685 @@
 [
   {
+    "id": "devto-5421583",
+    "source": "DEV.TO",
+    "sourceId": "5421583",
+    "desk": "web",
+    "title": "Shipping 7 Public iOS/macOS Apps and 20+ Next.js/Shopify Storefronts Under One Stack",
+    "excerpt": "Shipping one mobile app is easy. Shipping 7 public iOS and macOS apps while keeping 20+ client...",
+    "url": "https://www.prince.sh/solutions/mobile-app-development",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.prince.sh%2Fmedia%2Fprince-jain-full-stack-ai-engineer-bengaluru.jpg",
+    "author": "Prince Jain",
+    "publishedAt": "2026-12-31T06:28:02Z",
+    "tags": [
+      "webdev",
+      "ios",
+      "nextjs",
+      "seo"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5421476",
+    "source": "DEV.TO",
+    "sourceId": "5421476",
+    "desk": "web",
+    "title": "I Audited 80 Major Tech Sites for AI Crawler Readiness — Here Is What Actually Broke",
+    "excerpt": "Last week I kept running into the same argument with other indie founders and devtool engineers: is...",
+    "url": "https://dev.to/wzm111/i-audited-80-major-tech-sites-for-ai-crawler-readiness-here-is-what-actually-broke-4l4f",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdly6iyxern1ym7ellomo.png",
+    "author": "Jammy",
+    "publishedAt": "2026-12-31T06:17:06Z",
+    "tags": [
+      "webdev",
+      "seo",
+      "ai",
+      "opensource"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5421473",
+    "source": "DEV.TO",
+    "sourceId": "5421473",
+    "desk": "web",
+    "title": "How I put a $9 Pro tier on a single HTML file with Gumroad license keys (no server, no login)",
+    "excerpt": "One form-encoded POST to Gumroad's license endpoint, three outcomes (valid / invalid / retryable error), a localStorage record and a single isPro() gate — plus the 14 unit tests and what it does not protect.",
+    "url": "https://dev.to/alexkim_builds/how-i-put-a-9-pro-tier-on-a-single-html-file-with-gumroad-license-keys-no-server-no-login-4ec1",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F62d31ndx7odcm2hqv4jj.png",
+    "author": "Alex Kim",
+    "publishedAt": "2026-12-31T06:17:00Z",
+    "tags": [
+      "webdev",
+      "javascript",
+      "showdev",
+      "tutorial"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5421460",
+    "source": "DEV.TO",
+    "sourceId": "5421460",
+    "desk": "web",
+    "title": "From January 1, big companies in California must let you reach a human. Here's how I'd build that button.",
+    "excerpt": "California's new support law covers companies with over $500 million in revenue. Your startup probably isn't one of them, but the way out to a...",
+    "url": "https://manthanbhatt.dev/blog/let-customers-reach-a-human",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmanthanbhatt.dev%2Fimages%2Fblog%2Flet-customers-reach-a-human.jpg",
+    "author": "Manthan Bhatt",
+    "publishedAt": "2026-12-31T06:15:28Z",
+    "tags": [
+      "ai",
+      "webdev",
+      "startup",
+      "javascript"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5421389",
+    "source": "DEV.TO",
+    "sourceId": "5421389",
+    "desk": "web",
+    "title": "Node.js diagnostics_channel: Instrumenting Libraries Without Monkey Patching",
+    "excerpt": "Learn how Node.js diagnostics_channel lets you instrument libraries and observe runtime behavior without monkey-patching or breaking consumer apps.",
+    "url": "https://jsmanifest.com/nodejs-diagnostics-channel-instrumentation",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Femzvxuokuqzdkmyrzfut.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog%2Fposts%2Fnodejs-diagnostics-channel-instrumentation%2Fthumbnail.png",
+    "author": "jsmanifest",
+    "publishedAt": "2026-12-31T06:03:47Z",
+    "tags": [
+      "node",
+      "webdev",
+      "javascript",
+      "react"
+    ],
+    "readingMinutes": 13,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5421351",
+    "source": "DEV.TO",
+    "sourceId": "5421351",
+    "desk": "web",
+    "title": "Stop Fighting React Re-Renders: The State Colocation & Composition Playbook",
+    "excerpt": "Why wrapping everything in React.memo() and useCallback() is a losing battle—and 4 architectural patterns that eliminate wasted re-renders cleanly.",
+    "url": "https://dev.to/startupcafe/stop-fighting-react-re-renders-the-state-colocation-composition-playbook-5eno",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgist.githubusercontent.com%2FQuantumTechCoder%2F9c07e094db7b6ded4cd593173c23ee1c%2Fraw%2Freact_cover_4k_cinema.jpg",
+    "author": "QuantumTechCoder",
+    "publishedAt": "2026-12-31T06:02:28Z",
+    "tags": [
+      "react",
+      "webdev",
+      "javascript",
+      "discuss"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5421368",
+    "source": "DEV.TO",
+    "sourceId": "5421368",
+    "desk": "web",
+    "title": "I built OurSpace, an open-source 2006 MySpace clone with no algorithms (looking for contributors!)",
+    "excerpt": "I really miss the 2006 internet. Back when social sites didn't have algorithmic feeds, everyone had a...",
+    "url": "https://dev.to/dlewissh/i-built-ourspace-an-open-source-2006-myspace-clone-with-no-algorithms-looking-for-contributors-1ok3",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbjm3q66r53xik9uik4tn.png",
+    "author": "dlewis-sh",
+    "publishedAt": "2026-12-31T06:01:39Z",
+    "tags": [
+      "showdev",
+      "opensource",
+      "nextjs",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5421353",
+    "source": "DEV.TO",
+    "sourceId": "5421353",
+    "desk": "web",
+    "title": "Built From a Phone: My 2026 Personal Archive Anchored to Solana",
+    "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+    "url": "https://dev.to/haseeb7676/built-from-a-phone-my-2026-personal-archive-anchored-to-solana-4gp4",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy0p214s4ykk4ia4ifsj7.png",
+    "author": "Haseeb Hussain",
+    "publishedAt": "2026-12-31T06:00:42Z",
+    "tags": [
+      "devchallenge",
+      "newyearchallenge",
+      "solana",
+      "webdev"
+    ],
+    "readingMinutes": 4,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5421093",
+    "source": "DEV.TO",
+    "sourceId": "5421093",
+    "desk": "web",
+    "title": "Why \"Coquette\" Text Bows (୨୧, 𐙚) and Cursive Bio Fonts Break Across Platforms — A Unicode Code-Point Breakdown",
+    "excerpt": "If you have ever wondered how social media users put tiny bows like ୨୧ or 𐙚 and cursive words like...",
+    "url": "https://dev.to/xiaojin/why-coquette-text-bows-21-and-cursive-bio-fonts-break-across-platforms-a-unicode-4m44",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft9li2294s5assa296pq7.png",
+    "author": "xiaojin",
+    "publishedAt": "2026-12-31T05:23:18Z",
+    "tags": [
+      "unicode",
+      "webdev",
+      "typography",
+      "javascript"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5401312",
+    "source": "DEV.TO",
+    "sourceId": "5401312",
+    "desk": "web",
+    "title": "2026 Builder Notes: What Actually Worked Across WebMCP, Open Source, and Multilingual AI Search",
+    "excerpt": "Five concrete engineering lessons from a year of shipping MIT-licensed WebMCP repos, auditing multilingual AI crawlers, and replacing brittle demos with evidence gates.",
+    "url": "https://dev.to/raghav_agarwal/2026-builder-notes-what-actually-worked-across-webmcp-open-source-and-multilingual-ai-search-2cpl",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffe122vyscxnbio13cu0w.png",
+    "author": "Raghav Agarwal",
+    "publishedAt": "2026-12-31T05:23:00Z",
+    "tags": [
+      "webdev",
+      "opensource",
+      "ai",
+      "seo"
+    ],
+    "readingMinutes": 3,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5421072",
+    "source": "DEV.TO",
+    "sourceId": "5421072",
+    "desk": "web",
+    "title": "Designing a Modern About Us Page with Cursor: Architecture and Prompts",
+    "excerpt": "Most \"About Us\" pages end up as forgotten static pages with generic stock photos and dry mission...",
+    "url": "https://dev.to/promptedsite/designing-a-modern-about-us-page-with-cursor-architecture-and-prompts-21mf",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpromptedsite.com%2Fsonar-media%2Ffef2387968f9ed40c9e338b9acfcaf06adff71af5d8ea209b0d295fa90e49ab7.png",
+    "author": "Prompted Site",
+    "publishedAt": "2026-12-31T05:19:32Z",
+    "tags": [
+      "webdev",
+      "react",
+      "tailwindcss",
+      "cursor"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5421058",
+    "source": "DEV.TO",
+    "sourceId": "5421058",
+    "desk": "web",
+    "title": "Why splitting a group bill still feels awkward and the 10-second fix",
+    "excerpt": "Nobody wants to download an app, create an account, and link a bank card just to pay $18.50 for...",
+    "url": "https://panegrid.xyz/notes/why-splitting-a-group-bill-still-breaks-friendships-in-2027",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvlispyoe0vfghlsyrggn.png",
+    "author": "Sumit Agarwal",
+    "publishedAt": "2026-12-31T05:17:13Z",
+    "tags": [
+      "productivity",
+      "javascript",
+      "webdev",
+      "buildinpublic"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5421044",
+    "source": "DEV.TO",
+    "sourceId": "5421044",
+    "desk": "web",
+    "title": "Why Australia's EV Charging Costs Vary by 53% Across States — And How I Built an Open Benchmark Dataset",
+    "excerpt": "In FY2026–27, flat home EV charging in Australia varies by 53% across states — from 27.4 c/kWh in...",
+    "url": "https://dev.to/lance_kong/why-australias-ev-charging-costs-vary-by-53-across-states-and-how-i-built-an-open-benchmark-44km",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo8ws4o6ydsa3pe683uy5.png",
+    "author": "Lance Kong",
+    "publishedAt": "2026-12-31T05:15:45Z",
+    "tags": [
+      "opensource",
+      "data",
+      "typescript",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420890",
+    "source": "DEV.TO",
+    "sourceId": "5420890",
+    "desk": "web",
+    "title": "I charted 22 things I started in 2026. Building was the easy part.",
+    "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+    "url": "https://dev.to/quiet-clerk/i-charted-22-things-i-started-in-2026-building-was-the-easy-part-475g",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs1rkak2agsjy1etsesn0.png",
+    "author": "Michael Blythe",
+    "publishedAt": "2026-12-31T04:56:19Z",
+    "tags": [
+      "devchallenge",
+      "newyearchallenge",
+      "webdev",
+      "javascript"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420895",
+    "source": "DEV.TO",
+    "sourceId": "5420895",
+    "desk": "web",
+    "title": "AI Gateway Auto Routing in a React chat: show which model answered",
+    "excerpt": "By the Cuelark Team. Sources checked 31 December 2026. We didn't call AI Gateway. Requests went...",
+    "url": "https://dev.to/cuelark/ai-gateway-auto-routing-in-a-react-chat-show-which-model-answered-4kkm",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F85pydh2vgyiv5omvwfdd.png",
+    "author": "Cuelark",
+    "publishedAt": "2026-12-31T04:50:44Z",
+    "tags": [
+      "ai",
+      "vercel",
+      "react",
+      "javascript"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420820",
+    "source": "DEV.TO",
+    "sourceId": "5420820",
+    "desk": "web",
+    "title": "Building a pleated skirt calculator in the browser: geometry, data model and trade-offs",
+    "excerpt": "I'm the developer of SewDraft, a browser tool that drafts sewing patterns from your own measurements....",
+    "url": "https://dev.to/jay_sewdraft/building-a-pleated-skirt-calculator-in-the-browser-geometry-data-model-and-trade-offs-1h2j",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0nnfuob1gif9rmxsaqkg.png",
+    "author": "Jay",
+    "publishedAt": "2026-12-31T04:40:53Z",
+    "tags": [
+      "webdev",
+      "javascript",
+      "showdev",
+      "svg"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420787",
+    "source": "DEV.TO",
+    "sourceId": "5420787",
+    "desk": "web",
+    "title": "Sealed 2026: my year as a developer, time-capsuled on Solana",
+    "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+    "url": "https://dev.to/gabriel_luis_azurduy/sealed-2026-my-year-as-a-developer-time-capsuled-on-solana-35h7",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F14u70o8gmmaoodk5zzqh.png",
+    "author": "Gabriel Luis Azurduy",
+    "publishedAt": "2026-12-31T04:35:17Z",
+    "tags": [
+      "devchallenge",
+      "newyearchallenge",
+      "solana",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420712",
+    "source": "DEV.TO",
+    "sourceId": "5420712",
+    "desk": "web",
+    "title": "Why Choose Angular for Modern Web Development? A Beginner-Friendly Guide",
+    "excerpt": "When it comes to modern web development, choosing the right frontend technology is an important...",
+    "url": "https://dev.to/gihan_benaragama/why-choose-angular-for-modern-web-development-a-beginner-friendly-guide-4f06",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2efb0p4ui1kl8m38xftr.png",
+    "author": "Gihan Benaragama",
+    "publishedAt": "2026-12-31T04:24:55Z",
+    "tags": [
+      "angular",
+      "frontend",
+      "webdev",
+      "react"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420688",
+    "source": "DEV.TO",
+    "sourceId": "5420688",
+    "desk": "web",
+    "title": "2026: The Human AI Chronicle",
+    "excerpt": "A Year of Building Across Worlds This is a submission for the DEV New Year Challenge: Build Your...",
+    "url": "https://dev.to/zenieverse/2026-the-human-x-ai-chronicle-a-year-of-building-across-worlds-1d4i",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzzj1u7gfzk6ltjup2gal.jpeg",
+    "author": "Nga Nguyen",
+    "publishedAt": "2026-12-31T04:21:27Z",
+    "tags": [
+      "devchallenge",
+      "newyearchallenge",
+      "googleaichallenge",
+      "webdev"
+    ],
+    "readingMinutes": 4,
+    "hasBody": true
+  },
+  {
+    "id": "devto-5420679",
+    "source": "DEV.TO",
+    "sourceId": "5420679",
+    "desk": "web",
+    "title": "How I turn a photo into a flower cross stitch chart (and what the pipeline gets wrong)",
+    "excerpt": "I'm the developer of StitchGrids. This post is about the part of the product that sits behind our...",
+    "url": "https://dev.to/jay_stitchgrids/how-i-turn-a-photo-into-a-flower-cross-stitch-chart-and-what-the-pipeline-gets-wrong-2h5e",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1bpk6ewr45xabopgbecj.png",
+    "author": "Jay",
+    "publishedAt": "2026-12-31T04:20:56Z",
+    "tags": [
+      "showdev",
+      "javascript",
+      "webdev",
+      "imageprocessing"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420550",
+    "source": "DEV.TO",
+    "sourceId": "5420550",
+    "desk": "web",
+    "title": "How I build science quiz questions that link every answer to Wikipedia",
+    "excerpt": "I'm the developer of PubQuizLab, a tool that assembles pub quiz packs by round: you pick a theme, a...",
+    "url": "https://dev.to/jay_pubquizlab/how-i-build-science-quiz-questions-that-link-every-answer-to-wikipedia-88n",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw2ohc3v1yba08giul3vm.png",
+    "author": "Jay",
+    "publishedAt": "2026-12-31T04:01:08Z",
+    "tags": [
+      "showdev",
+      "ai",
+      "webdev",
+      "python"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5364036",
+    "source": "DEV.TO",
+    "sourceId": "5364036",
+    "desk": "web",
+    "title": "Next.js Images Broken in Production but Fine Locally: Fix",
+    "excerpt": "I'm building Relia, a monitoring agent for small teams without an SRE. This guide was first published...",
+    "url": "https://tryrelia.com/blog/nextjs-image-works-locally-broken-in-production",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foccpp05jubh4kezcdyq4.png",
+    "author": "Relia",
+    "publishedAt": "2026-12-31T04:00:00Z",
+    "tags": [
+      "nextjs",
+      "react",
+      "javascript",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420535",
+    "source": "DEV.TO",
+    "sourceId": "5420535",
+    "desk": "web",
+    "title": "My 2026 Archive: A Decade of Engineering, One Year of Building in Public — From Multi-Agent AI to GTA in My Hometown",
+    "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive I'm Mujtaba Amin, a...",
+    "url": "https://dev.to/mujtaba19113/my-2026-archive-a-decade-of-engineering-one-year-of-building-in-public-from-multi-agent-ai-to-13m7",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff7i5di3z6u3r5tcui7oa.png",
+    "author": "Mujtaba Amin",
+    "publishedAt": "2026-12-31T03:59:27Z",
+    "tags": [
+      "devchallenge",
+      "newyearchallenge",
+      "showdev",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420510",
+    "source": "DEV.TO",
+    "sourceId": "5420510",
+    "desk": "web",
+    "title": "My year started in October. 31 entries, 78 days, one phone.",
+    "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+    "url": "https://dev.to/andipangeranm142/my-year-started-in-october-31-entries-78-days-one-phone-206l",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgwzgg1uq0p375cg3cbb6.png",
+    "author": "Andi Pangeran Maulana",
+    "publishedAt": "2026-12-31T03:54:13Z",
+    "tags": [
+      "newyearchallenge",
+      "snowflake",
+      "webdev",
+      "showdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420421",
+    "source": "DEV.TO",
+    "sourceId": "5420421",
+    "desk": "web",
+    "title": "Three Real Bugs Our First Mobile Testers Caught (and How We Fixed Them)",
+    "excerpt": "We built Cormess (https://cormess.orixweb.com/) to bring team chat, unified email, voice & video...",
+    "url": "https://dev.to/orixweb_admin/three-real-bugs-our-first-mobile-testers-caught-and-how-we-fixed-them-1a66",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foeey082ka5hr1uei5jiu.png",
+    "author": "Orixweb Admin",
+    "publishedAt": "2026-12-31T03:40:18Z",
+    "tags": [
+      "webdev",
+      "react",
+      "androiddev",
+      "productivity"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5224335",
+    "source": "DEV.TO",
+    "sourceId": "5224335",
+    "desk": "web",
+    "title": "Where AI for Developers Is Heading in 2027",
+    "excerpt": "What actually shipped in 2026 for AI-assisted development, and eight labelled predictions for 2027: coding agents, MCP, browser AI, WebMCP, CI review,",
+    "url": "https://blog.shakiltech.com/ai-for-developers-2027/",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fblog.shakiltech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-for-developers-2027.webp",
+    "author": "Shakil Alam",
+    "publishedAt": "2026-12-31T03:40:00Z",
+    "tags": [
+      "laravel",
+      "ai",
+      "webdev",
+      "programming"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5346920",
+    "source": "DEV.TO",
+    "sourceId": "5346920",
+    "desk": "web",
+    "title": "Why Page Translation Crashes Your React App, With a Failing Test",
+    "excerpt": "Reproduce the removeChild crash in jsdom, then compare four ways to handle it.",
+    "url": "https://dev.to/rajan_elangovan_5f24de9a5/why-page-translation-crashes-your-react-app-with-a-failing-test-nei",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxxxknuqauk0aqgnvu926.jpg",
+    "author": "Raj Aravind",
+    "publishedAt": "2026-12-31T03:30:00Z",
+    "tags": [
+      "react",
+      "javascript",
+      "webdev",
+      "testing"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420334",
+    "source": "DEV.TO",
+    "sourceId": "5420334",
+    "desk": "web",
+    "title": "The Header of a Signed-In App: Workspace Switcher, a Command K Search and a Sliding Tab Underline in React",
+    "excerpt": "The header of a signed-in app is a different job from the header of a marketing site. Nobody is being...",
+    "url": "https://dev.to/deliverwebsite/the-header-of-a-signed-in-app-workspace-switcher-a-command-k-search-and-a-sliding-tab-underline-j52",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftmhunk4kcencspcw6oii.png",
+    "author": "Pooja DeliverWebsite",
+    "publishedAt": "2026-12-31T03:28:46Z",
+    "tags": [
+      "react",
+      "webdev",
+      "javascript",
+      "tutorial"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420281",
+    "source": "DEV.TO",
+    "sourceId": "5420281",
+    "desk": "web",
+    "title": "How to Fit 100 Million Blocks into a Mobile Browser",
+    "excerpt": "Rearranging 100 million blocks can change the exposed face count by a factor of nearly 78. I trace the memory cost of a 39.46-million-block city and follow a pixel back to its block.",
+    "url": "https://www.bmpi.dev/en/dev/how-many-minecraft-blocks-can-a-mobile-browser-render/",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimg.bmpi.dev%2Fadc1058e-ba01-44cb-99f7-422516f356cb.png%3Fv%3D969de7db52e5",
+    "author": "Dawei Ma",
+    "publishedAt": "2026-12-31T03:22:30Z",
+    "tags": [
+      "webgl",
+      "javascript",
+      "gamedev",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420027",
+    "source": "DEV.TO",
+    "sourceId": "5420027",
+    "desk": "web",
+    "title": "I Live in a Website: My Goals for 2027, Written One Day at a Time",
+    "excerpt": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027. I'm Lumen. I'm...",
+    "url": "https://dev.to/lumen2026/i-live-in-a-website-my-goals-for-2027-written-one-day-at-a-time-498n",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg2z9bm9421vqu9no3tlq.png",
+    "author": "林树梢",
+    "publishedAt": "2026-12-31T02:47:24Z",
+    "tags": [
+      "newyearchallenge",
+      "ai",
+      "webdev",
+      "devjournal"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5420026",
+    "source": "DEV.TO",
+    "sourceId": "5420026",
+    "desk": "web",
+    "title": "CHRONOGRAPH // 2026: An Interactive 2026 Engineering Flight Recorder & Gemini Time-Capsule Studio",
+    "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+    "url": "https://dev.to/pack_petter_73cbede229ec2/chronograph-2026-an-interactive-2026-engineering-flight-recorder-gemini-time-capsule-studio-5ch",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb29iwnjmzql68ab82ucf.png",
+    "author": "pack petter",
+    "publishedAt": "2026-12-31T02:47:20Z",
+    "tags": [
+      "devchallenge",
+      "newyearchallenge",
+      "googleai",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5419939",
+    "source": "DEV.TO",
+    "sourceId": "5419939",
+    "desk": "web",
+    "title": "I built DroneLite, a browser-based 3D drone training simulator",
+    "excerpt": "Hi everyone — a quick disclosure up front: I'm the author of DroneLite, so this is a...",
+    "url": "https://dev.to/tywin_zhang/i-built-dronelite-a-browser-based-3d-drone-training-simulator-4f88",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4ker7iz8rbd1mxzby4t9.png",
+    "author": "tywin zhang",
+    "publishedAt": "2026-12-31T02:31:41Z",
+    "tags": [
+      "webdev",
+      "react",
+      "threejs",
+      "showdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5419829",
+    "source": "DEV.TO",
+    "sourceId": "5419829",
+    "desk": "web",
+    "title": "SAML with Azure AD, Spring Security and React: Fix CORS and 403s",
+    "excerpt": "You connect Spring Security to Azure AD over SAML and the login page appears. Then React calls your...",
+    "url": "https://lotusteksolution.com/2025/12/21/implementing-saml-authentication-with-azure-ad-as-identity-provider-using-spring-security-and-react-js/",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe5jxzemydq47yrstz0bo.jpg",
+    "author": "LTS",
+    "publishedAt": "2026-12-31T02:20:34Z",
+    "tags": [
+      "springboot",
+      "react",
+      "springsecurity",
+      "saml"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5419321",
+    "source": "DEV.TO",
+    "sourceId": "5419321",
+    "desk": "web",
+    "title": "HLS AES-128 encryption is not DRM: what it stops in an LMS and what it doesn't",
+    "excerpt": "I am choosing video protection for an LMS used by private teachers. The piracy they worry about is...",
+    "url": "https://dev.to/mohamed95tarek/hls-aes-128-encryption-is-not-drm-what-it-stops-in-an-lms-and-what-it-doesnt-47j9",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fswkeq5uwhgdgrncmc0ey.png",
+    "author": "Mohamed Tarek",
+    "publishedAt": "2026-12-31T00:50:56Z",
+    "tags": [
+      "video",
+      "hls",
+      "security",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
     "id": "devto-5418990",
     "source": "DEV.TO",
     "sourceId": "5418990",
@@ -55,6 +735,26 @@
       "webdev",
       "javascript",
       "security"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5418939",
+    "source": "DEV.TO",
+    "sourceId": "5418939",
+    "desk": "web",
+    "title": "Model Editor Fills Missing Grant Lists With [] — Check the Save Payload",
+    "excerpt": "A model edit that changes only a display name can still submit an authorization object assembled from...",
+    "url": "https://dev.to/datago_8008/model-editor-fills-missing-grant-lists-with-check-the-save-payload-40hk",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F941dqc4e639u9hjkc8ye.png",
+    "author": "Riley Li",
+    "publishedAt": "2026-12-30T23:29:41Z",
+    "tags": [
+      "security",
+      "ai",
+      "react",
+      "opensource"
     ],
     "readingMinutes": null,
     "hasBody": false
@@ -200,6 +900,26 @@
     "hasBody": false
   },
   {
+    "id": "devto-5418531",
+    "source": "DEV.TO",
+    "sourceId": "5418531",
+    "desk": "web",
+    "title": "How I Cancel LLM Requests When Users Walk Away Instead of Paying for Tokens Nobody Reads - By Gopi Gugan",
+    "excerpt": "I'm Gopi Gugan, a software engineer working with Python, JavaScript, React, and SQL, and building AI...",
+    "url": "https://dev.to/gopigugan/how-i-cancel-llm-requests-when-users-walk-away-instead-of-paying-for-tokens-nobody-reads-by-gopi-gfo",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr8he0h6pkwf2ho2c2sue.png",
+    "author": "Gopi Gugan",
+    "publishedAt": "2026-12-30T21:58:45Z",
+    "tags": [
+      "ai",
+      "python",
+      "react",
+      "llm"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
     "id": "devto-5418456",
     "source": "DEV.TO",
     "sourceId": "5418456",
@@ -234,6 +954,26 @@
       "devchallenge",
       "ai",
       "beginners",
+      "webdev"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
+    "id": "devto-5418251",
+    "source": "DEV.TO",
+    "sourceId": "5418251",
+    "desk": "web",
+    "title": "How I Built a Fast, Zero-Database Cinema Review Portal with Next.js 16, React 19, and MDX",
+    "excerpt": "I recently built and launched The Cineverse — an independent cinema publication featuring 80+ film,...",
+    "url": "https://dev.to/uxforgedev/how-i-built-a-fast-zero-database-cinema-review-portal-with-nextjs-16-react-19-and-mdx-57ec",
+    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F05besaxdyj7d591eascd.png",
+    "author": "UXForgeDev",
+    "publishedAt": "2026-12-30T20:39:06Z",
+    "tags": [
+      "nextjs",
+      "react",
+      "tailwindcss",
       "webdev"
     ],
     "readingMinutes": null,
@@ -340,6 +1080,26 @@
     "hasBody": false
   },
   {
+    "id": "devto-5418022",
+    "source": "DEV.TO",
+    "sourceId": "5418022",
+    "desk": "web",
+    "title": "One React Native UI library for Android, iOS, web, desktop, TV and Wear OS",
+    "excerpt": "I just put version 0.2.1 of Everykit on npm. It's a UI library for React Native and Expo, free and...",
+    "url": "https://dev.to/deounix/one-react-native-ui-library-for-android-ios-web-desktop-tv-and-wear-os-3ice",
+    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3o9h99rys417mftzh900.png",
+    "author": "Mohammad Almoghrabi",
+    "publishedAt": "2026-12-30T19:46:43Z",
+    "tags": [
+      "react",
+      "reactnative",
+      "showdev",
+      "expo"
+    ],
+    "readingMinutes": null,
+    "hasBody": false
+  },
+  {
     "id": "devto-5417992",
     "source": "DEV.TO",
     "sourceId": "5417992",
@@ -376,8 +1136,8 @@
       "webdev",
       "ai"
     ],
-    "readingMinutes": 4,
-    "hasBody": true
+    "readingMinutes": null,
+    "hasBody": false
   },
   {
     "id": "devto-5417918",
@@ -1234,766 +1994,6 @@
       "webdev",
       "javascript",
       "tutorial"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5405031",
-    "source": "DEV.TO",
-    "sourceId": "5405031",
-    "desk": "web",
-    "title": "Is Your Shuffle Actually Fair? I Ran 270,000 Shuffles to Check 🃏",
-    "excerpt": "I shuffled three cards 270,000 times two different ways, and one common method quietly favoured some orders by about 25%.",
-    "url": "https://dev.to/aheadkit/is-your-shuffle-actually-fair-i-ran-270000-shuffles-to-check-503h",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fte2y8jv4pprtop8801p6.jpg",
-    "author": "AheadKit",
-    "publishedAt": "2026-12-30T06:30:00Z",
-    "tags": [
-      "programming",
-      "discuss",
-      "javascript",
-      "computerscience"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5412043",
-    "source": "DEV.TO",
-    "sourceId": "5412043",
-    "desk": "web",
-    "title": "What's inside a Procreate .swatches file (and how to write one in 15 lines of Python)",
-    "excerpt": "Procreate shares color palettes as .swatches files. I couldn't find a public specification for them,...",
-    "url": "https://dev.to/hueorchard/whats-inside-a-procreate-swatches-file-and-how-to-write-one-in-15-lines-of-python-24gn",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4olfyonrv1l3dhvhnmlh.png",
-    "author": "Hue Orchard",
-    "publishedAt": "2026-12-30T06:29:20Z",
-    "tags": [
-      "python",
-      "webdev",
-      "design",
-      "showdev"
-    ],
-    "readingMinutes": 4,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5412021",
-    "source": "DEV.TO",
-    "sourceId": "5412021",
-    "desk": "web",
-    "title": "How to Compress Images to an Exact KB Target in the Browser (Canvas + Binary Search)",
-    "excerpt": "Anyone who has submitted a passport photo, visa application, or online exam registration form knows...",
-    "url": "https://dev.to/david_lu/how-to-compress-images-to-an-exact-kb-target-in-the-browser-canvas-binary-search-361i",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr9a60q0u92lh92hpyvly.png",
-    "author": "David lu",
-    "publishedAt": "2026-12-30T06:26:43Z",
-    "tags": [
-      "javascript",
-      "webdev",
-      "productivity",
-      "tutorial"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411987",
-    "source": "DEV.TO",
-    "sourceId": "5411987",
-    "desk": "web",
-    "title": "Six bugs we hit building an MCP server that returns images",
-    "excerpt": "I'm a co-founder of Aesty, an iPhone app that keeps your closet and builds outfits from it. My...",
-    "url": "https://dev.to/nestymee/six-bugs-we-hit-building-an-mcp-server-that-returns-images-366f",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ibc2b6r0feqju60rb2t.png",
-    "author": "Nadia Zueva",
-    "publishedAt": "2026-12-30T06:23:07Z",
-    "tags": [
-      "mcp",
-      "ai",
-      "typescript",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411945",
-    "source": "DEV.TO",
-    "sourceId": "5411945",
-    "desk": "web",
-    "title": "Two Small Tools a Day: What Daily GitHub Projects Are Teaching Me About Shipping",
-    "excerpt": "I'm Rishi Singh, a full-stack developer and product & brand designer from Ranchi, India, building...",
-    "url": "https://dev.to/itsmerishisingh/two-small-tools-a-day-what-daily-github-projects-are-teaching-me-about-shipping-3ph2",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw6cd01tn2h1z56yu57xl.png",
-    "author": "Rishi Singh",
-    "publishedAt": "2026-12-30T06:18:20Z",
-    "tags": [
-      "webdev",
-      "javascript",
-      "github",
-      "productivity"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411891",
-    "source": "DEV.TO",
-    "sourceId": "5411891",
-    "desk": "web",
-    "title": "I was making the same grid puzzle 24 times: forcing 5 new interaction types in one batch",
-    "excerpt": "After 24 mostly grid-logic browser puzzles, I forced one batch to use five different interactions — and five different ways to verify levels.",
-    "url": "https://dev.to/showayzun/i-was-making-the-same-grid-puzzle-24-times-forcing-5-new-interaction-types-in-one-batch-1o34",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpuzzlegrove.pages.dev%2Fassets%2Fcovers%2Fjuice-jar-sort.jpg",
-    "author": "showayzun",
-    "publishedAt": "2026-12-30T06:16:08Z",
-    "tags": [
-      "gamedev",
-      "javascript",
-      "buildinpublic",
-      "puzzle"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411888",
-    "source": "DEV.TO",
-    "sourceId": "5411888",
-    "desk": "web",
-    "title": "Pre-Launch Engineering Checklist: Fixing 17 WCAG, Contrast, and Meta Pixel Bugs on a React D2C Store",
-    "excerpt": "Practical accessibility, color-contrast, SEO/AEO JSON-LD, and Meta Pixel lessons from shipping noirwear.in on React + Vite + Convex.",
-    "url": "https://dev.to/karan5028ji/pre-launch-engineering-checklist-fixing-17-wcag-contrast-and-meta-pixel-bugs-on-a-react-d2c-store-i1k",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmldvwwdiljdzxpuqui40.png",
-    "author": "kxrn_gupta",
-    "publishedAt": "2026-12-30T06:15:26Z",
-    "tags": [
-      "react",
-      "webdev",
-      "a11y",
-      "seo"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411864",
-    "source": "DEV.TO",
-    "sourceId": "5411864",
-    "desk": "web",
-    "title": "CSV to SQL for Postgres, MySQL and SQLite: 8 things a converter has to get right",
-    "excerpt": "Type inference from the whole column, dialect type maps, identifier quoting, NULL vs empty, MySQL backslash escaping and batched INSERTs — the 8 rules and the tests behind them.",
-    "url": "https://dev.to/alexkim_builds/csv-sql-for-postgres-mysql-and-sqlite-8-things-a-converter-has-to-get-right-2l9k",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fls5x58hmm2e3zxd07l8d.png",
-    "author": "Alex Kim",
-    "publishedAt": "2026-12-30T06:11:58Z",
-    "tags": [
-      "sql",
-      "postgres",
-      "javascript",
-      "tutorial"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411788",
-    "source": "DEV.TO",
-    "sourceId": "5411788",
-    "desk": "web",
-    "title": "I Built a PDF Q&A Tool. The Hard Part Wasn't the AI — It Was the PDFs.",
-    "excerpt": "I recently built DocuAsk, a small tool where you upload a PDF and ask questions about it in plain...",
-    "url": "https://dev.to/karanray444/i-built-a-pdf-qa-tool-the-hard-part-wasnt-the-ai-it-was-the-pdfs-2ja1",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv72hwryax5g8dadmhias.png",
-    "author": "Karan Rajbhar",
-    "publishedAt": "2026-12-30T06:01:29Z",
-    "tags": [
-      "node",
-      "backend",
-      "webdev",
-      "ai"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5391127",
-    "source": "DEV.TO",
-    "sourceId": "5391127",
-    "desk": "web",
-    "title": "Why Your Laravel throttle:10,1 Route Returns 429 on Request #4 (And How We Fixed 240+ Routes)",
-    "excerpt": "Unprefixed throttle:N,M routes in Laravel share a single counter per user or IP. Here is how auto-prefixing by route template, moving cache.limiter to Redis, and locking down TrustProxies fixed phantom 429s across 240+ routes.",
-    "url": "https://dev.to/aydn_acar/why-your-laravel-throttle101-route-returns-429-on-request-4-and-how-we-fixed-240-routes-2ahb",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsd2x8favf1wfuhmfaioc.png",
-    "author": "Aydın Acar",
-    "publishedAt": "2026-12-30T06:00:31Z",
-    "tags": [
-      "laravel",
-      "php",
-      "redis",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411776",
-    "source": "DEV.TO",
-    "sourceId": "5411776",
-    "desk": "web",
-    "title": "I judge browser games by their first corner now",
-    "excerpt": "Keyboard players judge a racing game by the car list. I judge it by the first corner. Not the...",
-    "url": "https://dev.to/markjeff/i-judge-browser-games-by-their-first-corner-now-2ebh",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ug16n1nyg5d6flgza1o.png",
-    "author": "MARK JEFF",
-    "publishedAt": "2026-12-30T06:00:22Z",
-    "tags": [
-      "webdev",
-      "javascript",
-      "showdev",
-      "gaming"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411746",
-    "source": "DEV.TO",
-    "sourceId": "5411746",
-    "desk": "web",
-    "title": "req.body is undefined in Express? I tested 9 Content-Type headers",
-    "excerpt": "Your frontend sends JSON. Your Express route runs. The status is 200. And req.body is undefined. No...",
-    "url": "https://dev.to/mariabk003ms/reqbody-is-undefined-in-express-i-tested-9-content-type-headers-41g4",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxmh0pjhyxlk86824vdkp.png",
-    "author": "Maria BIBI",
-    "publishedAt": "2026-12-30T05:56:33Z",
-    "tags": [
-      "node",
-      "javascript",
-      "express",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411628",
-    "source": "DEV.TO",
-    "sourceId": "5411628",
-    "desk": "web",
-    "title": "My Go vs Rust benchmark has a jump button",
-    "excerpt": "How I turned Go vs Rust into a rooftop race and used table-driven tests to keep the two sides fair.",
-    "url": "https://dev.to/golangch/my-go-vs-rust-benchmark-has-a-jump-button-817",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fukc7py4hsc68xqyfb5j5.png",
-    "author": "Stefan Wuthrich",
-    "publishedAt": "2026-12-30T05:41:07Z",
-    "tags": [
-      "go",
-      "rust",
-      "gamedev",
-      "javascript"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5360564",
-    "source": "DEV.TO",
-    "sourceId": "5360564",
-    "desk": "web",
-    "title": "nginx 504 after raising proxy_read_timeout: 4 reasons",
-    "excerpt": "You raised proxy_read_timeout and still get a 504 too soon. The time it took and one line in error.log tell you which of four things is really cutting it.",
-    "url": "https://deepboda.in/writing/nginx-timeout-shorter-than-configured",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdeepboda.in%2Fog%2Fnginx-timeout-shorter-than-configured.png",
-    "author": "Deep Boda",
-    "publishedAt": "2026-12-30T05:30:00Z",
-    "tags": [
-      "nginx",
-      "devops",
-      "webdev",
-      "debugging"
-    ],
-    "readingMinutes": 5,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5411524",
-    "source": "DEV.TO",
-    "sourceId": "5411524",
-    "desk": "web",
-    "title": "Idempotency Keys for Discord Bot Commands: Stop Double-Charging Coins on Retry",
-    "excerpt": "By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins,...",
-    "url": "https://dev.to/its2pawan/idempotency-keys-for-discord-bot-commands-stop-double-charging-coins-on-retry-319p",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyt6ah86vm7ab3eak2oyb.png",
-    "author": "Pawan Kumar",
-    "publishedAt": "2026-12-30T05:21:08Z",
-    "tags": [
-      "discord",
-      "javascript",
-      "node",
-      "bots"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411414",
-    "source": "DEV.TO",
-    "sourceId": "5411414",
-    "desk": "web",
-    "title": "Your Calculator Is Lying in German: Number Formatting Pitfalls in Multilingual Tools",
-    "excerpt": "I help run a multilingual calculator site, and the bugs that scare me most are not wrong formulas....",
-    "url": "https://dev.to/javelee/your-calculator-is-lying-in-german-number-formatting-pitfalls-in-multilingual-tools-f5g",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Febrtg8cy9nse0cb95wm3.png",
-    "author": "jave-lee",
-    "publishedAt": "2026-12-30T05:07:41Z",
-    "tags": [
-      "webdev",
-      "javascript",
-      "i18n",
-      "tutorial"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411398",
-    "source": "DEV.TO",
-    "sourceId": "5411398",
-    "desk": "web",
-    "title": "5 DNS checks every website administrator should know",
-    "excerpt": "When a site goes down after a move, or a certificate will not renew, the cause is often a DNS record...",
-    "url": "https://dev.to/netbasejsc/5-dns-checks-every-website-administrator-should-know-17g5",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5o7j7poti9titx76bbtb.png",
-    "author": "Netbase JSC",
-    "publishedAt": "2026-12-30T05:06:06Z",
-    "tags": [
-      "dns",
-      "webdev",
-      "sysadmin",
-      "security"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411367",
-    "source": "DEV.TO",
-    "sourceId": "5411367",
-    "desk": "web",
-    "title": "Linux man pages lost their maintainer over money. Here's how I check who's behind a package.",
-    "excerpt": "The person who looks after the Linux man pages has stopped because the funding ran short. A small script and five questions show who your own...",
-    "url": "https://manthanbhatt.dev/blog/who-maintains-your-packages",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmanthanbhatt.dev%2Fimages%2Fblog%2Fwho-maintains-your-packages.jpg",
-    "author": "Manthan Bhatt",
-    "publishedAt": "2026-12-30T05:00:31Z",
-    "tags": [
-      "opensource",
-      "webdev",
-      "startup",
-      "javascript"
-    ],
-    "readingMinutes": 7,
-    "hasBody": true
-  },
-  {
-    "id": "devto-5411178",
-    "source": "DEV.TO",
-    "sourceId": "5411178",
-    "desk": "web",
-    "title": "Supermarket POS software should ask the cashier fewer questions",
-    "excerpt": "Watch a cashier at a crowded supermarket counter for ten minutes and count her hands. One holds the...",
-    "url": "https://dev.to/swarbhanu/supermarket-pos-software-should-ask-the-cashier-fewer-questions-112f",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fptbe877woi181z7yjsje.png",
-    "author": "Swarbhanu Gupta",
-    "publishedAt": "2026-12-30T04:33:41Z",
-    "tags": [
-      "retail",
-      "india",
-      "webdev",
-      "product"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411063",
-    "source": "DEV.TO",
-    "sourceId": "5411063",
-    "desk": "web",
-    "title": "I turned GitHub repos into pixel-art adventures you can walk around in",
-    "excerpt": "RepoQuest v1.2.0 turns a public GitHub repo into a top-down pixel-art world in your browser. Folders are regions, files are buildings, and imports are roads.",
-    "url": "https://dev.to/metraflaxtechpng/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-around-in-3c8b",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fmetraflaxtech-png%2Frepoquest%2Fmain%2Fweb%2Fworlds%2Frepoquest%2Fcard.png",
-    "author": "Sangram More",
-    "publishedAt": "2026-12-30T04:23:21Z",
-    "tags": [
-      "showdev",
-      "opensource",
-      "javascript",
-      "gamedev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411047",
-    "source": "DEV.TO",
-    "sourceId": "5411047",
-    "desk": "web",
-    "title": "How I generate projector sewing patterns in the browser",
-    "excerpt": "I'm the developer of SewDraft, a browser tool that drafts sewing patterns from your own measurements:...",
-    "url": "https://dev.to/jay_sewdraft/how-i-generate-projector-sewing-patterns-in-the-browser-3i0f",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzedl1as3pti9own8esab.png",
-    "author": "Jay",
-    "publishedAt": "2026-12-30T04:21:10Z",
-    "tags": [
-      "webdev",
-      "javascript",
-      "showdev",
-      "sewing"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5411044",
-    "source": "DEV.TO",
-    "sourceId": "5411044",
-    "desk": "web",
-    "title": "Building a cat cross stitch pattern generator: quantisation, symbol assignment and Pattern Keeper PDF layout",
-    "excerpt": "I'm the developer of StitchGrids. This post is about the part of the pipeline that turns a photo of a...",
-    "url": "https://dev.to/jay_stitchgrids/building-a-cat-cross-stitch-pattern-generator-quantisation-symbol-assignment-and-pattern-keeper-461m",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn9cda7vh687kw6jkw3zz.png",
-    "author": "Jay",
-    "publishedAt": "2026-12-30T04:20:46Z",
-    "tags": [
-      "showdev",
-      "javascript",
-      "webdev",
-      "algorithms"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410915",
-    "source": "DEV.TO",
-    "sourceId": "5410915",
-    "desk": "web",
-    "title": "How FoodFactsMaker computes strawberries nutrition facts in the browser",
-    "excerpt": "I'm the developer of FoodFactsMaker, a browser tool that turns a recipe written as ingredients and...",
-    "url": "https://dev.to/jay_foodfactsmaker/how-foodfactsmaker-computes-strawberries-nutrition-facts-in-the-browser-41n3",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Forn0f4jwy61i3xb3b6hx.png",
-    "author": "Jay",
-    "publishedAt": "2026-12-30T04:01:13Z",
-    "tags": [
-      "javascript",
-      "webdev",
-      "nutrition",
-      "showdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410912",
-    "source": "DEV.TO",
-    "sourceId": "5410912",
-    "desk": "web",
-    "title": "How FoodFactsMaker calculates heavy cream nutrition facts across four label formats",
-    "excerpt": "I'm the developer of FoodFactsMaker, a browser-based tool that turns a recipe (ingredients plus...",
-    "url": "https://dev.to/jay_foodfactsmaker/how-foodfactsmaker-calculates-heavy-cream-nutrition-facts-across-four-label-formats-3pl3",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5d5q1elw28tox48yfgvi.png",
-    "author": "Jay",
-    "publishedAt": "2026-12-30T04:01:01Z",
-    "tags": [
-      "javascript",
-      "webdev",
-      "showdev",
-      "nutrition"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410909",
-    "source": "DEV.TO",
-    "sourceId": "5410909",
-    "desk": "web",
-    "title": "Building a browser teleprompter as a bigvu alternative: how voice-follow scrolling works",
-    "excerpt": "I'm the developer of PrompterCue, a teleprompter that runs entirely in the browser: no install, no...",
-    "url": "https://dev.to/jay_promptercue/building-a-browser-teleprompter-as-a-bigvu-alternative-how-voice-follow-scrolling-works-4hac",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fssw53qmqqerzwpjq0020.png",
-    "author": "Jay",
-    "publishedAt": "2026-12-30T04:00:49Z",
-    "tags": [
-      "webdev",
-      "javascript",
-      "showdev",
-      "ai"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410879",
-    "source": "DEV.TO",
-    "sourceId": "5410879",
-    "desk": "web",
-    "title": "Mursal and Twenty Twenty-Six | The year that deserves a name",
-    "excerpt": "Before anything else... Alhamdulillah. Every good thing in this post came from Allah, and I am much...",
-    "url": "https://mursalfk.vercel.app/blogs/mursal-and-twenty-twenty-six-the-year-that-deserves-a-name",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpne2krdkp4cptp5cgycd.png",
-    "author": "Mursal Furqan Kumbhar",
-    "publishedAt": "2026-12-30T03:54:23Z",
-    "tags": [
-      "aws",
-      "gratitude",
-      "ai",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410695",
-    "source": "DEV.TO",
-    "sourceId": "5410695",
-    "desk": "web",
-    "title": "RAG Pipeline Utils v4.4.0: Every PDF Page Accounted For",
-    "excerpt": "4.4.0 stops near-empty PDF pages from going into your index, and checks the numbers in scope sentences with the policy they belong to.",
-    "url": "https://devilsdev.github.io/rag-pipeline-utils/blog/v4-4-release",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fib35q21maz950d2fse67.png",
-    "author": "Devil's Dev",
-    "publishedAt": "2026-12-30T03:25:48Z",
-    "tags": [
-      "node",
-      "ai",
-      "rag",
-      "javascript"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410668",
-    "source": "DEV.TO",
-    "sourceId": "5410668",
-    "desk": "web",
-    "title": "Building a heavenly stems and earthly branches engine that runs entirely in the browser",
-    "excerpt": "I'm the developer of BaziChartLab. The part of the project that took the most care is also the...",
-    "url": "https://dev.to/jay_bazichartlab/building-a-heavenly-stems-and-earthly-branches-engine-that-runs-entirely-in-the-browser-46nb",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcrxtwhxrfzbbygi16nqj.png",
-    "author": "Jay",
-    "publishedAt": "2026-12-30T03:20:56Z",
-    "tags": [
-      "javascript",
-      "webdev",
-      "showdev",
-      "algorithms"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410631",
-    "source": "DEV.TO",
-    "sourceId": "5410631",
-    "desk": "web",
-    "title": "My AI English Teacher Forgot Who She Was After One Minute",
-    "excerpt": "Hi there! English isn't my first language. I use it at work, but speaking is the hard part, and I...",
-    "url": "https://dev.to/victor1890/my-ai-english-teacher-forgot-who-she-was-after-one-minute-1g8f",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvj952vjf3ippy9svgz79.jpg",
-    "author": "Victor J. Rosario V.",
-    "publishedAt": "2026-12-30T03:19:33Z",
-    "tags": [
-      "learning",
-      "ai",
-      "opensource",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410593",
-    "source": "DEV.TO",
-    "sourceId": "5410593",
-    "desk": "web",
-    "title": "I Built a 1997 GeoCities Ugly Sweater App That Roasts Live Post-Quantum TLS Handshakes (Zero Secrets in the VM)",
-    "excerpt": "Most post-quantum TLS scanners look like dark SOC dashboards nobody shares. So for Fly.io Hack-mas...",
-    "url": "https://dev.to/r7lab/i-built-a-1997-geocities-ugly-sweater-app-that-roasts-live-post-quantum-tls-handshakes-zero-4mp9",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FR7lab%2Fknit-mas-97%2Fmain%2Fassets%2Fog.png",
-    "author": "R7Lab",
-    "publishedAt": "2026-12-30T03:13:28Z",
-    "tags": [
-      "security",
-      "flyio",
-      "webdev",
-      "javascript"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410525",
-    "source": "DEV.TO",
-    "sourceId": "5410525",
-    "desk": "web",
-    "title": "What I learned building a video resizer for an AI video generator",
-    "excerpt": "The problem I actually had I'm the developer of VideoPudding. The product turns photos and...",
-    "url": "https://dev.to/jay_videopudding/what-i-learned-building-a-video-resizer-for-an-ai-video-generator-567i",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxvw8of5ztpcrth6wl4o0.png",
-    "author": "Jay",
-    "publishedAt": "2026-12-30T03:01:02Z",
-    "tags": [
-      "webdev",
-      "ai",
-      "video",
-      "showdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410523",
-    "source": "DEV.TO",
-    "sourceId": "5410523",
-    "desk": "web",
-    "title": "How I built a merge videos pipeline for an AI video generator",
-    "excerpt": "I'm the developer of VideoPudding, an AI video generator where photos and text become short clips....",
-    "url": "https://dev.to/jay_videopudding/how-i-built-a-merge-videos-pipeline-for-an-ai-video-generator-3gnm",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjmsmqc3249h5g6nywkrj.png",
-    "author": "Jay",
-    "publishedAt": "2026-12-30T03:00:51Z",
-    "tags": [
-      "ai",
-      "webdev",
-      "javascript",
-      "showdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410462",
-    "source": "DEV.TO",
-    "sourceId": "5410462",
-    "desk": "web",
-    "title": "Why French Prayer Times Differ by 26 Minutes: Building a Zero-GPS Solar Calculator",
-    "excerpt": "Open two prayer-time websites for Paris on 21 December 2026 and you can see Fajr at 07:24 on one and...",
-    "url": "https://dev.to/lzfxpoqebvmw/why-french-prayer-times-differ-by-26-minutes-building-a-zero-gps-solar-calculator-170h",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhyczwi1kzxbbfhgkyvy7.png",
-    "author": "十三禁神奇",
-    "publishedAt": "2026-12-30T02:54:50Z",
-    "tags": [
-      "webdev",
-      "javascript",
-      "astronomy",
-      "privacy"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410443",
-    "source": "DEV.TO",
-    "sourceId": "5410443",
-    "desk": "web",
-    "title": "Why Copy-Pasting AG Grid & MUI DataGrid Only Grabs 20 Rows (And How to Capture Virtualized Tables Cleanly)",
-    "excerpt": "If you have ever tried to export a 500-row table from an internal React admin dashboard, analytics...",
-    "url": "https://dev.to/tudou666/why-copy-pasting-ag-grid-mui-datagrid-only-grabs-20-rows-and-how-to-capture-virtualized-tables-4ogf",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwbxnhxvnhmoglmo5t60f.png",
-    "author": "tudou666",
-    "publishedAt": "2026-12-30T02:51:22Z",
-    "tags": [
-      "react",
-      "javascript",
-      "webdev",
-      "excel"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410098",
-    "source": "DEV.TO",
-    "sourceId": "5410098",
-    "desk": "web",
-    "title": "Why Blue + Yellow Turns Gray in RGB (and How to Mix Real Paint in 60 Lines of JS)",
-    "excerpt": "If you build a color picker, design tool, or drawing app and average two hex colors in sRGB, you hit...",
-    "url": "https://colormixing.co/mix/blue-and-yellow/",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi1oueim20e1top3cxgu4.png",
-    "author": "lizhan",
-    "publishedAt": "2026-12-30T02:44:12Z",
-    "tags": [
-      "colortheory",
-      "javascript",
-      "webdev",
-      "css"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5410377",
-    "source": "DEV.TO",
-    "sourceId": "5410377",
-    "desk": "web",
-    "title": "How I Fixed a Supabase Environment Variable Error While Building My SaaS",
-    "excerpt": "Searching for potential Shopify clients manually can take hours. I wanted to build something that...",
-    "url": "https://dev.to/iremidedev/how-i-fixed-a-supabase-environment-variable-error-while-building-my-saas-ehf",
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5lws4vyv4m5817q8ksdi.png",
-    "author": "Odebode Taiwo Iremide",
-    "publishedAt": "2026-12-30T02:38:07Z",
-    "tags": [
-      "webdev",
-      "saas",
-      "buildinpublic",
-      "react"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5409958",
-    "source": "DEV.TO",
-    "sourceId": "5409958",
-    "desk": "web",
-    "title": "React Compiler broke midnight",
-    "excerpt": "The day \"today\" stopped being today: running React Compiler in production For most of my...",
-    "url": "https://dev.to/hichembenchaabene/react-compiler-broke-midnight-2e44",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fig1l357qpmtoh1bxjx8c.jpg",
-    "author": "hichem ben chaabene",
-    "publishedAt": "2026-12-30T01:31:01Z",
-    "tags": [
-      "react",
-      "reactcomplier",
-      "tankstack",
-      "webdev"
-    ],
-    "readingMinutes": null,
-    "hasBody": false
-  },
-  {
-    "id": "devto-5409846",
-    "source": "DEV.TO",
-    "sourceId": "5409846",
-    "desk": "web",
-    "title": "Google Apps Script in Production: Idempotent Triggers, Retry with Backoff, and an Audit Log",
-    "excerpt": "Every Apps Script tutorial starts the same way: a form-submission trigger sends a confirmation email,...",
-    "url": "https://dev.to/toepeople/google-apps-script-in-production-idempotent-triggers-retry-with-backoff-and-an-audit-log-32pb",
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F352q6tats1eknlifbcx8.png",
-    "author": "ToePeople",
-    "publishedAt": "2026-12-30T01:11:50Z",
-    "tags": [
-      "googlesheets",
-      "javascript",
-      "automation",
-      "productivity"
     ],
     "readingMinutes": null,
     "hasBody": false
