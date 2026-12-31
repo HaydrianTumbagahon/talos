@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T06:31:44.609Z",
+  "generatedAt": "2026-12-31T19:54:38.085Z",
   "sources": [
     {
-      "name": "Dev.to (mobile)",
+      "name": "Dev.to (webdev)",
       "ok": true,
       "count": 30
     },
@@ -12,14 +12,14 @@
       "count": 30
     },
     {
-      "name": "Dev.to (webdev)",
+      "name": "Dev.to (javascript)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (javascript)",
-      "ok": false,
-      "count": 0
+      "name": "Dev.to (mobile)",
+      "ok": true,
+      "count": 30
     },
     {
       "name": "Dev.to (machinelearning)",
@@ -27,12 +27,12 @@
       "count": 30
     },
     {
-      "name": "Dev.to (programming)",
+      "name": "Dev.to (react)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Dev.to (react)",
+      "name": "Dev.to (programming)",
       "ok": true,
       "count": 30
     },
@@ -52,12 +52,12 @@
       "count": 30
     },
     {
-      "name": "Hacker News (machine learning)",
+      "name": "Hacker News (developer tools)",
       "ok": true,
       "count": 30
     },
     {
-      "name": "Hacker News (developer tools)",
+      "name": "Hacker News (machine learning)",
       "ok": true,
       "count": 30
     },
@@ -72,9 +72,19 @@
       "count": 30
     },
     {
+      "name": "Eurogamer",
+      "ok": true,
+      "count": 40
+    },
+    {
       "name": "What Hi-Fi",
       "ok": true,
       "count": 40
+    },
+    {
+      "name": "Ars Technica Gaming",
+      "ok": true,
+      "count": 20
     },
     {
       "name": "Headfonics",
@@ -82,19 +92,9 @@
       "count": 0
     },
     {
-      "name": "Eurogamer",
-      "ok": true,
-      "count": 40
-    },
-    {
       "name": "Engadget Audio",
       "ok": false,
       "count": 0
-    },
-    {
-      "name": "Ars Technica Gaming",
-      "ok": true,
-      "count": 20
     },
     {
       "name": "Rock Paper Shotgun",
@@ -104,7 +104,7 @@
     {
       "name": "Remotive",
       "ok": true,
-      "count": 10
+      "count": 9
     },
     {
       "name": "Arbeitnow",
